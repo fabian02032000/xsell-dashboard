@@ -741,6 +741,22 @@
   </section>
 
   <section>
+    <div class="section-head"><h2>Embudo: de registro a lead</h2><span class="hint">Cuántos registros del SEM llevamos este mes contra la meta · calidad, reuniones y ventas según lo que tipifica Ingrid en HubSpot</span></div>
+    <div class="chart-card">
+      <div class="mf-head">
+        <span class="tile-label" style="margin:0;">Meta del mes</span>
+        <div class="mf-nav">
+          <button type="button" class="filter-btn" id="gaMPrev" aria-label="Mes anterior">‹</button>
+          <strong id="gaMLabel"></strong>
+          <button type="button" class="filter-btn" id="gaMNext" aria-label="Mes siguiente">›</button>
+        </div>
+      </div>
+      <div id="gaMRows"></div>
+      <p class="mf-sub" id="gaMFoot"></p>
+    </div>
+  </section>
+
+  <section>
     <div class="section-head"><h2>Resultados del período</h2><span class="hint">Siguen las fechas de arriba</span></div>
     <div class="chart-card">
       <div class="kpi-row" id="gaKpis"></div>
@@ -4962,8 +4978,52 @@
     return 'cerca';
   }
 
+  // ---- Meta del mes por semana (igual que el embudo de la pestaña Meta Ads) ----
+  let mIdx = null;
+  const mfG = x => x >= 10 ? n0(x) : (Math.round(x * 10) / 10).toString().replace('.', ',');
+  const mfTone = p => p >= 100 ? 'var(--good)' : (p >= 70 ? 'var(--warning)' : 'var(--critical)');
+  const limaHoy = () => new Date(Date.now() - 5 * 3600 * 1000).toISOString().slice(0, 10);
+  function mfSeg(name, vals, goal, today, weeks){
+    const wg = goal / 4, total = vals.reduce((a, b) => a + b, 0), p = goal ? total / goal * 100 : 0;
+    const segs = weeks.map((w, i) => {
+      const started = w.start <= today, done = w.end < today, a = vals[i], sp = wg ? a / wg * 100 : 0;
+      let mark = '', ref = sp;
+      if (started && !done){
+        const el = (Number(today.slice(8, 10)) - Number(w.start.slice(8, 10)) + 1) / w.days, ex = wg * el;
+        ref = ex > 0 ? a / ex * 100 : sp;
+        mark = `<div class="mf-mark" style="left:${Math.min(100, el * 100)}%" title="Esperado a hoy: ${mfG(ex)}"></div>`;
+      }
+      return `<div class="mf-seg${started ? '' : ' future'}"><div class="mf-track"><div class="mf-fill" style="width:${started ? Math.min(100, sp) : 0}%; background:${mfTone(ref)};"></div>${mark}</div><div class="mf-cap">S${i + 1} · <b>${started ? n0(a) : '—'}</b> / ${mfG(wg)}${started ? ` · <b>${Math.round(sp)}%</b>` : ''}</div></div>`;
+    }).join('');
+    return `<div class="mf-line"><span class="mf-name">${name}</span><div class="mf-segs">${segs}</div><span class="mf-val">${n0(total)} / ${n0(goal)}</span><span class="mf-pct">${Math.round(p)}%</span></div>`;
+  }
+  function drawMes(){
+    if (!D || !$('gaMRows')) return;
+    const M0 = window.__METAS || {}, M = {registros: M0.registros || GOALS.registros || 400, leads_calidad: M0.leads_calidad || GOALS.leads_calidad || 120, reuniones: M0.reuniones || GOALS.reuniones || 12, ventas_min: M0.ventas_min || 1, ventas_max: M0.ventas_max || GOALS.ventas || 2, abandono: M0.abandono};
+    const today = limaHoy(), cur = today.slice(0, 7), first = D.campanas_dia.reduce((m, r) => r[0] < m ? r[0] : m, today).slice(0, 7);
+    let [y, m] = first.split('-').map(Number); const [ty, tm] = cur.split('-').map(Number), months = [];
+    while (y < ty || (y === ty && m <= tm)){ months.push(`${y}-${String(m).padStart(2, '0')}`); m++; if (m > 12){ m = 1; y++; } }
+    if (mIdx == null || mIdx >= months.length) mIdx = months.length - 1;
+    const ym = months[mIdx], isCur = ym === cur, [yy, mm] = ym.split('-').map(Number), dim = new Date(yy, mm, 0).getDate();
+    const dd = d => `${ym}-${String(d).padStart(2, '0')}`;
+    const weeks = [[1, 7], [8, 14], [15, 21], [22, dim]].map(([a, b]) => ({start: dd(a), end: dd(b), days: b - a + 1}));
+    $('gaMLabel').textContent = new Date(dd(1) + 'T12:00:00').toLocaleDateString('es-PE', {month:'long', year:'numeric'}).replace(/^./, c => c.toUpperCase());
+    $('gaMPrev').disabled = mIdx === 0; $('gaMNext').disabled = mIdx === months.length - 1;
+    const hs = LEADS.filter(r => /^Google Ads/.test(r.origen || ''));
+    const inW = (f, w) => f >= w.start && f <= w.end;
+    const reg = weeks.map(w => D.campanas_dia.filter(r => inW(r[0], w)).reduce((s, r) => s + (+r[5] || 0), 0));
+    const cal = weeks.map(w => hs.filter(r => inW(r.fecha, w) && r.calidad === 'calidad').length);
+    const reu = weeks.map(w => hs.filter(r => inW(r.fecha, w) && r.reunion).length);
+    const ventas = hs.filter(r => r.fecha >= dd(1) && r.fecha <= dd(dim) && r.venta).length;
+    const vTone = ventas >= M.ventas_min ? 'var(--good)' : 'var(--warning)';
+    $('gaMRows').innerHTML = mfSeg('Registros', reg, M.registros, today, weeks) + mfSeg('Leads de calidad', cal, M.leads_calidad, today, weeks) + mfSeg('Reuniones', reu, M.reuniones, today, weeks) +
+      `<div class="mf-line"><span class="mf-name">Ventas</span><div class="mf-track"><div class="mf-fill" style="width:${ventas ? Math.min(100, ventas / M.ventas_max * 100) : 0}%; background:${vTone};"></div></div><span class="mf-val">${n0(ventas)} / ${M.ventas_min}–${M.ventas_max}</span><span class="mf-pct"></span></div>`;
+    $('gaMFoot').textContent = `Cada barra es una semana del mes (S1: 1–7, S2: 8–14, S3: 15–21, S4: 22–${dim}). Metas totales de Xsell por mes, de todas las fuentes; aquí se ve lo que aporta el SEM. Meta semanal: ${mfG(M.registros / 4)} registros.` + (isCur ? ' La marca vertical indica lo esperado a hoy en la semana actual.' : '');
+  }
+
   function render(){
     if (!D) return;
+    drawMes();
     const from = $('gaFrom').value, to = $('gaTo').value;
     const t = group(D.campanas_dia, [], 2, from, to)[0] || {imp:0, clk:0, cost:0, conv:0};
 
@@ -5029,7 +5089,9 @@
     // ---- 2. Búsquedas ----
     const ss = group(D.busquedas_dia, [1], 3, from, to).map(a => Object.assign(a, {st: status(a.key[0])})).sort((a, b) => b.imp - a.imp);
     const cnt = {all: ss.length, lista: 0, exc: 0, no: 0}; ss.forEach(a => cnt[a.st]++);
-    document.querySelectorAll('[data-gas]').forEach(b => {
+    $('gaMPrev').addEventListener('click', () => { if (mIdx > 0){ mIdx--; drawMes(); } });
+  $('gaMNext').addEventListener('click', () => { mIdx++; drawMes(); });
+  document.querySelectorAll('[data-gas]').forEach(b => {
       b.classList.toggle('active', b.dataset.gas === sFilter);
       const base = b.dataset.gas === 'all' ? 'Todas' : b.dataset.gas === 'lista' ? 'Ya tenemos la palabra' : b.dataset.gas === 'exc' ? 'Excluidas' : 'No las estamos considerando';
       b.textContent = base + ' (' + cnt[b.dataset.gas] + ')';
