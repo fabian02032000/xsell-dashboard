@@ -2,6 +2,71 @@
  "nota": "Palabras que bloqueamos en Google Ads para no gastar en búsquedas que no son de Xsell. Para agregar una, suma una fila con su fecha.",
  "palabras": [
   {
+   "palabra": "vendo business",
+   "fecha": "2026-12-02",
+   "motivo": "Búsquedas de cursos o venta personal, no de empresas"
+  },
+  {
+   "palabra": "high ticket",
+   "fecha": "2026-12-02",
+   "motivo": "Búsquedas de cursos o venta personal, no de empresas"
+  },
+  {
+   "palabra": "closer",
+   "fecha": "2026-12-02",
+   "motivo": "Búsquedas de cursos o venta personal, no de empresas"
+  },
+  {
+   "palabra": "teleperformance",
+   "fecha": "2026-12-02",
+   "motivo": "Nombre de la competencia: no es cliente"
+  },
+  {
+   "palabra": "atento",
+   "fecha": "2026-12-02",
+   "motivo": "Nombre de la competencia: no es cliente"
+  },
+  {
+   "palabra": "inverpoint",
+   "fecha": "2026-12-02",
+   "motivo": "Nombre de la competencia: no es cliente"
+  },
+  {
+   "palabra": "coronado",
+   "fecha": "2026-12-02",
+   "motivo": "Nombre de la competencia: no es cliente"
+  },
+  {
+   "palabra": "agile bpo",
+   "fecha": "2026-12-02",
+   "motivo": "Nombre de la competencia: no es cliente"
+  },
+  {
+   "palabra": "gss",
+   "fecha": "2026-12-02",
+   "motivo": "Nombre de la competencia: no es cliente"
+  },
+  {
+   "palabra": "konecta",
+   "fecha": "2026-12-02",
+   "motivo": "Nombre de la competencia: no es cliente"
+  },
+  {
+   "palabra": "callcenter",
+   "fecha": "2026-12-02",
+   "motivo": "Imagen de call center: Xsell no es call center"
+  },
+  {
+   "palabra": "contact center",
+   "fecha": "2026-12-02",
+   "motivo": "Imagen de call center: Xsell no es call center"
+  },
+  {
+   "palabra": "call center",
+   "fecha": "2026-12-02",
+   "motivo": "Imagen de call center: Xsell no es call center"
+  },
+  {
    "palabra": "software",
    "fecha": "2026-11-24",
    "motivo": "Configuración inicial de la campaña"
