@@ -716,11 +716,18 @@
 
   <!-- #region google-ads-panel -->
   <div class="tab-panel" id="tab-google">
+
   <section>
     <div class="section-head">
-      <h2>SEM (Google Ads, pagado) · Rango de fechas</h2>
+      <h2>SEM (Google Ads) · ¿Vamos bien con los registros?</h2>
       <span class="hint" id="gaUpdated">Esperando la primera actualización de Google Ads.</span>
     </div>
+    <div class="chart-card" id="gaMeta"></div>
+    <div id="gaChoque"></div>
+  </section>
+
+  <section>
+    <div class="section-head"><h2>Resultados del período</h2><span class="hint">Cambia las fechas y todo lo de abajo se recalcula</span></div>
     <div class="chart-card">
       <div class="date-filter-bar">
         <div class="date-filter-presets" id="gaPresets">
@@ -735,45 +742,46 @@
         </div>
       </div>
       <div class="kpi-row" id="gaKpis" style="margin-top:16px;"></div>
+      <div id="gaChart" style="margin-top:8px;"></div>
+      <p class="hint" style="margin-top:6px;">Barras: gasto por día · puntos naranja: registros (formularios enviados desde un anuncio).</p>
     </div>
   </section>
 
   <section>
-    <div class="section-head"><h2>Gasto y leads por día</h2><span class="hint">Barras: gasto · puntos: leads (formularios de la Fotografía Comercial)</span></div>
-    <div class="chart-card"><div id="gaChart"></div></div>
-  </section>
-
-  <section>
-    <div class="section-head"><h2>Por sector</h2><span class="hint">Cada grupo de anuncios es un sector</span></div>
+    <div class="section-head"><h2>1 · Las palabras clave que usamos</h2><span class="hint" id="gaKwHint">Lo que le pedimos a Google que muestre nuestro anuncio</span></div>
     <div class="chart-card"><div class="table-wrap"><table>
-      <thead><tr><th>Sector</th><th>Impresiones</th><th>Clics</th><th>CTR</th><th>Gasto</th><th>Leads</th><th>Costo por lead</th></tr></thead>
-      <tbody id="gaGroups"></tbody></table></div></div>
-  </section>
-
-  <section>
-    <div class="section-head"><h2>Campañas</h2><span class="hint">Estado y presupuesto de hoy · números del rango elegido</span></div>
-    <div class="chart-card"><div class="table-wrap"><table>
-      <thead><tr><th>Campaña</th><th>Estado</th><th>Presupuesto diario</th><th>Gasto</th><th>Clics</th><th>Leads</th><th>Costo por lead</th></tr></thead>
-      <tbody id="gaCampaigns"></tbody></table></div></div>
-  </section>
-
-  <section>
-    <div class="grid-2">
-      <div>
-        <div class="section-head"><h2>Palabras clave</h2><span class="hint">Las 15 con más clics</span></div>
-        <div class="chart-card"><div class="table-wrap"><table class="compact">
-          <thead><tr><th>Palabra clave</th><th>Clics</th><th>Gasto</th><th>Leads</th></tr></thead>
-          <tbody id="gaKeywords"></tbody></table></div></div>
-      </div>
-      <div>
-        <div class="section-head"><h2>Lo que buscó la gente</h2><span class="hint">Búsquedas reales que mostraron tu anuncio</span></div>
-        <div class="chart-card"><div class="table-wrap scroll-y"><table class="compact">
-          <thead><tr><th>Búsqueda</th><th>Impr.</th><th>Clics</th><th>Gasto</th><th>Leads</th></tr></thead>
-          <tbody id="gaSearches"></tbody></table></div></div>
-      </div>
+      <thead><tr><th>Palabra clave</th><th>Cómo coincide</th><th>Impr.</th><th>Clics</th><th>Gasto</th><th>Registros</th><th>Costo por registro</th><th>Veredicto</th></tr></thead>
+      <tbody id="gaKeywords"></tbody></table></div>
+      <p class="hint" style="margin-top:10px;"><b>Exacta</b>: solo esa búsqueda · <b>Frase</b>: esa frase con otras palabras alrededor · <b>Amplia</b>: Google decide qué se parece.</p>
     </div>
-    <p class="hint" style="margin-top:10px;">Los leads son los que Google Ads cuenta cuando alguien que llegó por un anuncio envía el formulario de la web. La calidad de cada lead se ve en la pestaña de Meta Ads (registros de HubSpot).</p>
   </section>
+
+  <section>
+    <div class="section-head"><h2>2 · Lo que realmente buscó la gente</h2><span class="hint" id="gaSearchHint">Búsquedas reales que mostraron nuestro anuncio</span></div>
+    <div class="chart-card">
+      <div class="date-filter-presets" id="gaSFilter" style="margin-bottom:12px;">
+        <button type="button" class="filter-btn active" data-gas="all">Todas</button>
+        <button type="button" class="filter-btn" data-gas="lista">Ya tenemos la palabra</button>
+        <button type="button" class="filter-btn" data-gas="exc">Excluidas</button>
+        <button type="button" class="filter-btn" data-gas="no">No las estamos considerando</button>
+      </div>
+      <div class="table-wrap scroll-y"><table class="compact">
+        <thead><tr><th>Búsqueda</th><th>Qué pasa con ella</th><th>Impr.</th><th>Clics</th><th>Gasto</th><th>Registros</th></tr></thead>
+        <tbody id="gaSearches"></tbody></table></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="section-head"><h2>3 · Palabras que excluimos</h2><span class="hint" id="gaNegHint"></span></div>
+    <div class="chart-card"><div id="gaNeg"></div></div>
+  </section>
+
+  <section>
+    <div class="section-head"><h2>4 · Búsquedas que todavía no estamos considerando</h2><span class="hint">Aparecen en Google pero no están ni en la lista de palabras ni en las excluidas</span></div>
+    <div class="chart-card"><div id="gaNo"></div></div>
+  </section>
+
+  <p class="hint" style="margin:0 0 16px;">Los registros son los que Google Ads cuenta cuando alguien que llegó por un anuncio envía el formulario de la web. La meta es la <b>total de Xsell por mes</b> (viene de todas las fuentes, no solo de Google); aquí se ve cuánto aporta el SEM. La calidad de cada registro se ve en la pestaña de Meta Ads (HubSpot).</p>
   </div>
   <!-- #endregion google-ads-panel -->
 
@@ -4848,8 +4856,30 @@
 <style>
   .ga-chart svg{width:100%; height:auto; display:block;}
   .ga-empty{color:var(--text-muted); font-size:13px; margin:0;}
-  .ga-pill{display:inline-block; padding:2px 8px; border-radius:999px; font-size:11px; font-weight:700;}
-  .ga-on{color:var(--good); background:rgba(46,204,113,.12);} .ga-off{color:var(--text-muted); background:rgba(156,147,181,.12);}
+  .ga-pill{display:inline-block; padding:2px 9px; border-radius:999px; font-size:11px; font-weight:700; white-space:nowrap;}
+  .ga-good{color:var(--good); background:rgba(46,204,113,.12);}
+  .ga-warn{color:var(--warning); background:rgba(250,178,25,.12);}
+  .ga-bad{color:var(--critical); background:rgba(255,92,92,.12);}
+  .ga-mute{color:var(--text-muted); background:rgba(156,147,181,.14);}
+  .ga-steps{display:grid; grid-template-columns:repeat(auto-fit, minmax(150px,1fr)); gap:12px; margin-top:18px;}
+  .ga-step{background:var(--surface-2); border:1px solid var(--border); border-radius:12px; padding:14px;}
+  .ga-step .n{font-size:26px; font-weight:800; line-height:1.1;}
+  .ga-step .t{font-size:12px; color:var(--text-muted); margin-top:4px;}
+  .ga-step.first{border-color:var(--orange);}
+  .ga-hero{display:flex; flex-wrap:wrap; align-items:baseline; gap:10px 18px; margin-bottom:12px;}
+  .ga-hero .big{font-size:40px; font-weight:800; color:var(--orange-2); line-height:1;}
+  .ga-hero .of{font-size:15px; color:var(--text-muted);}
+  .ga-alert{background:rgba(250,178,25,.08); border:1px solid rgba(250,178,25,.35); border-radius:12px; padding:14px 16px; margin-top:14px; font-size:13px; line-height:1.5;}
+  .ga-alert b{color:var(--warning);}
+  .ga-themes{display:grid; grid-template-columns:repeat(auto-fit, minmax(260px,1fr)); gap:14px;}
+  .ga-theme{background:var(--surface-2); border:1px solid var(--border); border-radius:12px; padding:14px;}
+  .ga-theme h4{margin:0 0 2px; font-size:14px;}
+  .ga-theme .sub{font-size:12px; color:var(--text-muted); margin:0 0 10px;}
+  .ga-chips{display:flex; flex-wrap:wrap; gap:6px;}
+  .ga-chip{font-size:12px; padding:3px 9px; border-radius:8px; background:rgba(255,255,255,.06); border:1px solid var(--border); color:var(--text-primary);}
+  .ga-chip i{font-style:normal; color:var(--text-muted); margin-left:5px;}
+  .ga-chip.back{text-decoration:line-through; color:var(--text-muted);}
+  .ga-sugg{margin:10px 0 0; font-size:12px; color:var(--orange-2);}
 </style>
 <script>
 (function(){
@@ -4861,7 +4891,9 @@
   const cpl = (c, l) => l ? money(c / l) : '—';
   const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
   const iso = d => d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
-  let D = null;
+  const pill = (cls, t) => `<span class="ga-pill ${cls}">${t}</span>`;
+  const MATCH = {EXACT:'Exacta', PHRASE:'Frase', BROAD:'Amplia'};
+  let D = null, NEG = {palabras:[], quitadas:[]}, GOALS = {registros:400, leads_calidad:120, reuniones:12, ventas:2}, sFilter = 'all';
 
   function setRange(p){
     const today = new Date(); let from;
@@ -4877,7 +4909,7 @@
   function group(rows, keys, o, from, to){
     const m = new Map();
     rows.forEach(r => {
-      if (r[0] < from || r[0] > to) return;
+      if (from && (r[0] < from || r[0] > to)) return;
       const key = keys.map(i => r[i]), k = key.join('\u0001');
       const a = m.get(k) || {key, imp:0, clk:0, cost:0, conv:0};
       a.imp += +r[o] || 0; a.clk += +r[o+1] || 0; a.cost += +r[o+2] || 0; a.conv += +r[o+3] || 0;
@@ -4885,61 +4917,140 @@
     });
     return [...m.values()];
   }
-
   function kpi(label, value, sub){ return `<div class="tile"><p class="tile-label">${label}</p><p class="tile-value">${value}</p>${sub ? `<p class="tile-sub">${sub}</p>` : ''}</div>`; }
   function empty(id, cols, txt){ $(id).innerHTML = `<tr><td colspan="${cols}" class="table-sub">${txt}</td></tr>`; }
+
+  // ---- Clasificación de búsquedas ----
+  const norm = s => ' ' + String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9ñ ]+/g, ' ').replace(/\s+/g, ' ').trim() + ' ';
+  function kwList(){ return [...new Set(D.palabras_dia.map(r => r[2]))]; }
+  function status(t){
+    const n = norm(t);
+    if (NEG.palabras.some(x => n.includes(norm(x.palabra)))) return 'exc';
+    const w = new Set(n.trim().split(' '));
+    if (kwList().some(k => norm(k).trim().split(' ').every(x => w.has(x)))) return 'lista';
+    return 'no';
+  }
+  const has = (n, arr) => arr.some(k => n.includes(' ' + k));
+  const COMP = ['konecta','teleperformance','covisian','sieger','allmark','apex','talent hunters','concentrix','genesys','qubos','a365','panorama','magnex','grupo llama','llamaperu','xtendo','accion global','allied global','ancoma','alto contacto','agile','hi people','go for world','prospectia','ngrowth','red volution','trade india','global sources','sales partners','buro servicios','inverpoint','phenomenal','freshdi','gi coronado','foundever','gescob','serlefin','leveris','salesland','estradicall','dtel','t comunica','we are','enginy','globy','vcz','customer priority','empresa rom'];
+  const THEMES = [
+    ['cerca', 'Cercanas a lo que vendemos', 'Parecen empresas que buscan lo que ofrecemos.', 'Sugerencia: agregarlas como palabras clave.'],
+    ['otras', 'Nombres de otras empresas', 'Buscan a la competencia o a otra empresa por su nombre.', 'Sugerencia: excluir los nombres que sean competencia.'],
+    ['tiendas', 'Tiendas grandes', 'Búsquedas de B2B con el nombre de una tienda o cadena.', 'Sugerencia: revisar; suelen ser proveedores que buscan vender a esa tienda, no empresas que nos contratan.'],
+    ['compra', 'Compra y venta de empresas', 'Quieren comprar o vender una empresa, no contratar ventas.', 'Sugerencia: excluir.'],
+    ['como', 'Cómo vender (estudiantes y curiosos)', 'Buscan consejos o estrategias, no un proveedor.', 'Sugerencia: excluir, o crear contenido para ellas.'],
+    ['call', 'Call center', 'Nos llegan por nuestras palabras de call center.', 'Sugerencia: decidir si vendemos call center; hoy está excluida.']
+  ];
+  function theme(t){
+    const n = norm(t);
+    if (has(n, ['cencosud','cencoline','oechsle','alicorp'])) return 'tiendas';
+    if (has(n, ['empresa en venta','empresas en venta','se vende','venta de empresas','venta empresa','vendo empresa','empresas de compra','venta de empresa','compra y venta','cencosud venta'])) return 'compra';
+    if (has(n, ['como ','estrategias','tecnicas','metodo','motivar','promocionar','que debe','cuantas estrategias','organizacion de'])) return 'como';
+    if (has(n, COMP)) return 'otras';
+    if (n.includes(' call center') || n.includes(' contact center') || n.includes(' contac center') || n.includes('cobranzas')) return 'call';
+    return 'cerca';
+  }
 
   function render(){
     if (!D) return;
     const from = $('gaFrom').value, to = $('gaTo').value;
     const t = group(D.campanas_dia, [], 2, from, to)[0] || {imp:0, clk:0, cost:0, conv:0};
+
+    // ---- Meta del mes (siempre el mes actual) ----
+    const today = new Date(), mFrom = iso(new Date(today.getTime() - 29 * 86400000)), mTo = iso(today);
+    const m = group(D.campanas_dia, [], 2, mFrom, mTo)[0] || {imp:0, clk:0, cost:0, conv:0};
+    const cm = group(D.campanas_dia, [], 2, iso(new Date(today.getFullYear(), today.getMonth(), 1)), mTo)[0] || {conv:0, cost:0};
+    const meta = GOALS.registros || 400, ratio = Math.min(m.conv / meta, 1);
+    const mesNom = today.toLocaleDateString('es-PE', {month:'long'});
+    $('gaMeta').innerHTML =
+      `<div class="ga-hero"><span class="big">${n0(m.conv)}</span><span class="of">registros del SEM en los últimos 30 días · la meta total de Xsell es <b>${n0(meta)}</b> al mes (${pct(m.conv, meta)} con Google Ads)</span></div>` +
+      `<div class="meter"><div class="meter-fill" style="width:${Math.max(ratio * 100, m.conv ? 1.5 : 0)}%; background:linear-gradient(90deg,var(--purple-2),var(--orange));"></div></div>` +
+      `<div class="meter-labels"><span>0</span><span>Gastado en 30 días: ${money(m.cost)} · costo por registro ${cpl(m.cost, m.conv)} · en ${esc(mesNom)} van ${n0(cm.conv)}</span><span>${n0(meta)}</span></div>` +
+      `<div class="ga-steps">` +
+        `<div class="ga-step first"><div class="n">${n0(meta)}</div><div class="t">Registros al mes<br><b style="color:var(--orange-2)">SEM aporta ${n0(m.conv)}</b></div></div>` +
+        `<div class="ga-step"><div class="n">${n0(GOALS.leads_calidad)}</div><div class="t">Leads de calidad</div></div>` +
+        `<div class="ga-step"><div class="n">${n0(GOALS.reuniones)}</div><div class="t">Reuniones</div></div>` +
+        `<div class="ga-step"><div class="n">${n0(GOALS.ventas)}</div><div class="t">Ventas</div></div>` +
+      `</div>` +
+      `<p class="hint" style="margin-top:10px;">Metas totales de Xsell por mes, vengan de Meta, la web o Google. Los pasos de calidad, reuniones y ventas se miden en HubSpot.</p>`;
+
+    // ---- KPIs y gráfico ----
     $('gaKpis').innerHTML =
       kpi('Gasto', money(t.cost)) + kpi('Clics', n0(t.clk), 'CPC promedio ' + (t.clk ? money(t.cost / t.clk) : '—')) +
-      kpi('Impresiones', n0(t.imp), 'CTR ' + pct(t.clk, t.imp)) + kpi('Leads', n0(t.conv), 'Formularios enviados') +
-      kpi('Costo por lead', cpl(t.cost, t.conv));
-
-    // Gráfico diario
+      kpi('Impresiones', n0(t.imp), 'CTR ' + pct(t.clk, t.imp)) + kpi('Registros', n0(t.conv), 'Formularios enviados') +
+      kpi('Costo por registro', cpl(t.cost, t.conv));
     const days = []; for (let d = new Date(from + 'T00:00:00'); iso(d) <= to; d = new Date(d.getTime() + 86400000)) days.push(iso(d));
     const byDay = new Map(group(D.campanas_dia, [0], 2, from, to).map(a => [a.key[0], a]));
     if (!days.length || !byDay.size){ $('gaChart').innerHTML = '<p class="ga-empty">Todavía no hay gasto en este rango.</p>'; }
     else {
-      const W = 900, H = 220, P = 30, bw = (W - P * 2) / days.length;
+      const W = 900, H = 200, P = 30, bw = (W - P * 2) / days.length;
       const maxC = Math.max(...days.map(d => (byDay.get(d) || {}).cost || 0), 1), maxL = Math.max(...days.map(d => (byDay.get(d) || {}).conv || 0), 1);
-      let s = `<svg viewBox="0 0 ${W} ${H + 24}" class="ga-chart" role="img" aria-label="Gasto y leads por día">`;
+      let s = `<svg viewBox="0 0 ${W} ${H + 24}" class="ga-chart" role="img" aria-label="Gasto y registros por día">`;
       days.forEach((d, i) => {
         const a = byDay.get(d) || {cost:0, conv:0}, h = a.cost / maxC * (H - P), x = P + i * bw;
-        s += `<rect x="${x + bw * .15}" y="${H - h}" width="${bw * .7}" height="${h}" rx="3" fill="var(--purple-2)"><title>${d}: ${money(a.cost)} · ${n0(a.conv)} leads</title></rect>`;
-        if (a.conv) s += `<circle cx="${x + bw / 2}" cy="${H - a.conv / maxL * (H - P)}" r="5" fill="var(--orange)"><title>${d}: ${n0(a.conv)} leads</title></circle>`;
+        s += `<rect x="${x + bw * .15}" y="${H - h}" width="${bw * .7}" height="${h}" rx="3" fill="var(--purple-2)"><title>${d}: ${money(a.cost)} · ${n0(a.conv)} registros</title></rect>`;
+        if (a.conv) s += `<circle cx="${x + bw / 2}" cy="${H - a.conv / maxL * (H - P)}" r="5" fill="var(--orange)"><title>${d}: ${n0(a.conv)} registros</title></circle>`;
         if (days.length <= 31 && (i % Math.ceil(days.length / 10) === 0)) s += `<text x="${x + bw / 2}" y="${H + 16}" fill="var(--text-muted)" font-size="11" text-anchor="middle">${d.slice(8)}/${d.slice(5,7)}</text>`;
       });
       $('gaChart').innerHTML = s + '</svg>';
     }
 
-    // Sectores
-    const g = group(D.grupos_dia, [2], 3, from, to).sort((a, b) => b.cost - a.cost);
-    g.length ? $('gaGroups').innerHTML = g.map(a => `<tr><td class="table-name">${esc(a.key[0])}</td><td>${n0(a.imp)}</td><td>${n0(a.clk)}</td><td>${pct(a.clk, a.imp)}</td><td>${money(a.cost)}</td><td>${n0(a.conv)}</td><td>${cpl(a.cost, a.conv)}</td></tr>`).join('') : empty('gaGroups', 7, 'Sin datos en este rango.');
+    // ---- 1. Palabras clave ----
+    const ks = group(D.palabras_dia, [2, 3], 4, from, to).sort((a, b) => b.cost - a.cost || b.imp - a.imp);
+    $('gaKwHint').textContent = ks.length + ' palabras clave activas en el período · ordenadas por gasto';
+    ks.length ? $('gaKeywords').innerHTML = ks.map(a => {
+      const v = a.conv > 0 ? pill('ga-good', 'Trae registros') : a.cost >= 15 ? pill('ga-bad', 'Gasta sin registros') : a.clk > 0 ? pill('ga-warn', 'Clics sin registros') : pill('ga-mute', 'Aún sin clics');
+      return `<tr><td class="table-name">${esc(a.key[0])}</td><td>${MATCH[a.key[1]] || esc(a.key[1])}</td><td>${n0(a.imp)}</td><td>${n0(a.clk)}</td><td>${money(a.cost)}</td><td>${n0(a.conv)}</td><td>${cpl(a.cost, a.conv)}</td><td>${v}</td></tr>`;
+    }).join('') : empty('gaKeywords', 8, 'Sin datos en este rango.');
 
-    // Campañas
-    const cm = new Map(group(D.campanas_dia, [1], 2, from, to).map(a => [a.key[0], a]));
-    const camps = (D.campanas || []).map(c => ({name:c[0], status:c[1], budget:c[3], m: cm.get(c[0]) || {cost:0, clk:0, conv:0}}));
-    camps.length ? $('gaCampaigns').innerHTML = camps.map(c => `<tr><td class="table-name">${esc(c.name)}</td><td><span class="ga-pill ${c.status === 'ENABLED' ? 'ga-on' : 'ga-off'}">${c.status === 'ENABLED' ? 'Activa' : 'En pausa'}</span></td><td>${money(c.budget)}</td><td>${money(c.m.cost)}</td><td>${n0(c.m.clk)}</td><td>${n0(c.m.conv)}</td><td>${cpl(c.m.cost, c.m.conv)}</td></tr>`).join('') : empty('gaCampaigns', 7, 'Sin campañas.');
+    // Choque: palabras clave que contienen una excluida
+    const chocan = kwList().map(k => ({k, neg:(NEG.palabras.find(x => norm(k).includes(norm(x.palabra))) || {}).palabra})).filter(x => x.neg);
+    if (chocan.length){
+      const cost = ks.filter(a => chocan.some(c => c.k === a.key[0])).reduce((s, a) => s + a.cost, 0);
+      $('gaChoque').innerHTML = `<div class="ga-alert"><b>Ojo, hay un choque:</b> excluimos «${esc([...new Set(chocan.map(c => c.neg))].join('», «'))}» pero seguimos pagando por ${chocan.map(c => '«' + esc(c.k) + '»').join(' y ')}. Esas palabras han gastado ${money(cost)} en el período elegido. Conviene decidir una de las dos: o dejamos de pagar por ellas o quitamos la exclusión.</div>`;
+    } else $('gaChoque').innerHTML = '';
 
-    // Palabras clave
-    const kw = group(D.palabras_dia, [1, 2, 3], 4, from, to).sort((a, b) => b.clk - a.clk || b.imp - a.imp).slice(0, 15);
-    const mt = {EXACT:'exacta', PHRASE:'frase', BROAD:'amplia'};
-    kw.length ? $('gaKeywords').innerHTML = kw.map(a => `<tr><td class="table-name">${esc(a.key[1])} <span class="table-sub">· ${mt[a.key[2]] || esc(a.key[2])}</span></td><td>${n0(a.clk)}</td><td>${money(a.cost)}</td><td>${n0(a.conv)}</td></tr>`).join('') : empty('gaKeywords', 4, 'Sin datos en este rango.');
+    // ---- 2. Búsquedas ----
+    const ss = group(D.busquedas_dia, [1], 3, from, to).map(a => Object.assign(a, {st: status(a.key[0])})).sort((a, b) => b.imp - a.imp);
+    const cnt = {all: ss.length, lista: 0, exc: 0, no: 0}; ss.forEach(a => cnt[a.st]++);
+    document.querySelectorAll('[data-gas]').forEach(b => {
+      b.classList.toggle('active', b.dataset.gas === sFilter);
+      const base = b.dataset.gas === 'all' ? 'Todas' : b.dataset.gas === 'lista' ? 'Ya tenemos la palabra' : b.dataset.gas === 'exc' ? 'Excluidas' : 'No las estamos considerando';
+      b.textContent = base + ' (' + cnt[b.dataset.gas] + ')';
+    });
+    $('gaSearchHint').textContent = ss.length + ' búsquedas distintas en el período';
+    const lab = {lista:pill('ga-good', 'Ya tenemos la palabra'), exc:pill('ga-mute', 'Excluida'), no:pill('ga-warn', 'No la consideramos')};
+    const shown = ss.filter(a => sFilter === 'all' || a.st === sFilter);
+    shown.length ? $('gaSearches').innerHTML = shown.map(a => `<tr><td class="table-name">${esc(a.key[0])}</td><td>${lab[a.st]}</td><td>${n0(a.imp)}</td><td>${n0(a.clk)}</td><td>${money(a.cost)}</td><td>${n0(a.conv)}</td></tr>`).join('') : empty('gaSearches', 6, 'Sin búsquedas de este tipo en el rango.');
 
-    // Búsquedas
-    const st = group(D.busquedas_dia, [1], 3, from, to).sort((a, b) => b.imp - a.imp).slice(0, 50);
-    st.length ? $('gaSearches').innerHTML = st.map(a => `<tr><td class="table-name">${esc(a.key[0])}</td><td>${n0(a.imp)}</td><td>${n0(a.clk)}</td><td>${money(a.cost)}</td><td>${n0(a.conv)}</td></tr>`).join('') : empty('gaSearches', 5, 'Sin búsquedas en este rango.');
+    // ---- 3. Excluidas ----
+    const byM = new Map(); NEG.palabras.forEach(x => { const a = byM.get(x.motivo) || []; a.push(x); byM.set(x.motivo, a); });
+    const fmtF = f => new Date(f + 'T12:00:00').toLocaleDateString('es-PE', {day:'numeric', month:'short'});
+    const nq = (NEG.quitadas || []).length;
+    $('gaNegHint').textContent = NEG.palabras.length + ' palabras bloqueadas' + (nq ? ' · tachadas: las que volvimos a permitir' : '');
+    $('gaNeg').innerHTML = NEG.palabras.length ? `<div class="ga-themes">` + [...byM.entries()].sort((a, b) => b[1].length - a[1].length).map(([mot, arr]) => {
+      const fechas = [...new Set(arr.map(x => x.fecha))].sort(); const f = fechas.length === 1 ? fmtF(fechas[0]) : fmtF(fechas[0]) + ' – ' + fmtF(fechas[fechas.length - 1]);
+      return `<div class="ga-theme"><h4>${esc(mot)}</h4><p class="sub">${arr.length} palabras · ${f}</p><div class="ga-chips">${arr.map(x => `<span class="ga-chip" title="${fmtF(x.fecha)}">${esc(x.palabra)}</span>`).join('')}</div></div>`;
+    }).join('') + (nq ? `<div class="ga-theme"><h4>Las que volvimos a permitir</h4><p class="sub">Estaban excluidas y se quitaron</p><div class="ga-chips">${NEG.quitadas.map(x => `<span class="ga-chip back" title="${esc(x.motivo)}">${esc(x.palabra)}</span>`).join('')}</div><p class="sub" style="margin-top:10px;">${esc(NEG.quitadas[0].motivo)}</p></div>` : '') + `</div>` : '<p class="ga-empty">Sin lista de exclusiones todavía.</p>';
+
+    // ---- 4. No consideradas ----
+    const no = ss.filter(a => a.st === 'no'), g = {};
+    no.forEach(a => { (g[theme(a.key[0])] = g[theme(a.key[0])] || []).push(a); });
+    $('gaNo').innerHTML = no.length ? `<div class="ga-themes">` + THEMES.filter(x => g[x[0]]).map(([id, name, desc, sug]) => {
+      const arr = g[id], imp = arr.reduce((s, a) => s + a.imp, 0), cost = arr.reduce((s, a) => s + a.cost, 0);
+      return `<div class="ga-theme"><h4>${name}</h4><p class="sub">${arr.length} búsquedas · ${n0(imp)} impresiones · ${money(cost)} gastados<br>${desc}</p><div class="ga-chips">${arr.slice(0, 14).map(a => `<span class="ga-chip">${esc(a.key[0])}<i>${n0(a.imp)}</i></span>`).join('')}${arr.length > 14 ? `<span class="ga-chip">+${arr.length - 14} más</span>` : ''}</div><p class="ga-sugg">${sug}</p></div>`;
+    }).join('') + `</div>` : '<p class="ga-empty">No hay búsquedas sin tratar en este rango.</p>';
   }
 
   document.querySelectorAll('[data-gapreset]').forEach(b => b.addEventListener('click', () => setRange(b.dataset.gapreset)));
   ['gaFrom', 'gaTo'].forEach(id => $(id).addEventListener('change', () => { document.querySelectorAll('[data-gapreset]').forEach(b => b.classList.remove('active')); render(); }));
+  document.querySelectorAll('[data-gas]').forEach(b => b.addEventListener('click', () => { sFilter = b.dataset.gas; render(); }));
 
-  fetch('./google_ads_data.json?_=' + Date.now()).then(r => r.ok ? r.json() : null).catch(() => null).then(j => {
-    if (!j || !j.updated_at){ $('gaKpis').innerHTML = '<p class="ga-empty">Esperando la primera actualización de Google Ads (se actualiza cada hora).</p>'; return; }
-    D = j; ['campanas_dia','grupos_dia','palabras_dia','busquedas_dia','campanas'].forEach(k => D[k] = D[k] || []);
+  const getJ = u => fetch(u + '?_=' + Date.now()).then(r => r.ok ? r.json() : null).catch(() => null);
+  Promise.all([getJ('./google_ads_data.json'), getJ('./negativas.json'), getJ('./web_goals.json')]).then(([j, neg, goals]) => {
+    if (neg) NEG = {palabras:neg.palabras || [], quitadas:neg.quitadas || []};
+    if (goals && goals.registros) GOALS = goals;
+    if (!j || !j.updated_at){ $('gaMeta').innerHTML = '<p class="ga-empty">Todavía no hay datos de Google Ads. Se llenan solos cuando corre la actualización por hora.</p>'; return; }
+    D = j; ['campanas_dia', 'grupos_dia', 'palabras_dia', 'busquedas_dia'].forEach(k => D[k] = D[k] || []);
     $('gaUpdated').textContent = 'Actualizado: ' + new Date(j.updated_at).toLocaleString('es-PE', {dateStyle:'medium', timeStyle:'short'}) + ' · se actualiza cada hora';
     setRange('7');
   });
