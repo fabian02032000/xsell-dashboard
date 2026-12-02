@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T09:32:19.639783+00:00",
+  "updated_at": "2026-12-02T14:19:13.654061+00:00",
   "campaign_start": "2026-07-25",
   "monthly_goal": 74.0,
   "weekly_goal": 17.3,
@@ -615,13 +615,13 @@
       "created_date": "2026-11-18",
       "created_hour": 4,
       "has_deal": true,
-      "deal_stage": "Prospectos Contactados",
+      "deal_stage": "Descartada",
       "deal_name": "PINEDA AUTOMOTRIZ SAC",
       "deal_id": "68148112015",
       "deal_note": null,
       "estadio_lead": null,
       "nivel_urgencia": null,
-      "discard_reason": null,
+      "discard_reason": "Nunca respondió llamada y WhatsApp",
       "lead_quality": null
     },
     {
@@ -633,13 +633,13 @@
       "created_date": "2026-11-17",
       "created_hour": 1,
       "has_deal": true,
-      "deal_stage": "Prospectos Contactados",
+      "deal_stage": "Descartada",
       "deal_name": "Kuadrante",
       "deal_id": "68034136108",
       "deal_note": null,
       "estadio_lead": null,
       "nivel_urgencia": null,
-      "discard_reason": null,
+      "discard_reason": "Nunca respondió llamada y WhatsApp",
       "lead_quality": null
     },
     {
@@ -669,13 +669,13 @@
       "created_date": "2026-11-17",
       "created_hour": 6,
       "has_deal": true,
-      "deal_stage": "Prospectos Contactados",
+      "deal_stage": "Descartada",
       "deal_name": "Almajer global sac",
       "deal_id": "68035845702",
       "deal_note": null,
       "estadio_lead": null,
       "nivel_urgencia": null,
-      "discard_reason": null,
+      "discard_reason": "Nunca respondió llamada y WhatsApp",
       "lead_quality": null
     },
     {
@@ -705,13 +705,13 @@
       "created_date": "2026-11-17",
       "created_hour": 19,
       "has_deal": true,
-      "deal_stage": "Prospectos Contactados",
+      "deal_stage": "Descartada",
       "deal_name": "Indianorg ",
       "deal_id": "68156697717",
       "deal_note": null,
       "estadio_lead": null,
       "nivel_urgencia": null,
-      "discard_reason": null,
+      "discard_reason": "Nunca respondió llamada y WhatsApp",
       "lead_quality": null
     },
     {
@@ -723,13 +723,13 @@
       "created_date": "2026-11-17",
       "created_hour": 21,
       "has_deal": true,
-      "deal_stage": "Prospectos Contactados",
+      "deal_stage": "Descartada",
       "deal_name": "Neuma Perú ",
       "deal_id": "68147677856",
       "deal_note": null,
       "estadio_lead": null,
       "nivel_urgencia": null,
-      "discard_reason": null,
+      "discard_reason": "Nunca respondió llamada y WhatsApp",
       "lead_quality": null
     },
     {
@@ -885,13 +885,13 @@
       "created_date": "2026-11-16",
       "created_hour": 20,
       "has_deal": true,
-      "deal_stage": "Prospectos Contactados",
+      "deal_stage": "Descartada",
       "deal_name": "LukiCat",
       "deal_id": "67997174164",
       "deal_note": null,
       "estadio_lead": null,
       "nivel_urgencia": null,
-      "discard_reason": null,
+      "discard_reason": "Nunca respondió llamada y WhatsApp",
       "lead_quality": null
     },
     {
@@ -903,13 +903,13 @@
       "created_date": "2026-11-16",
       "created_hour": 21,
       "has_deal": true,
-      "deal_stage": "Prospectos Contactados",
+      "deal_stage": "Descartada",
       "deal_name": "edvapi eirl",
       "deal_id": "68034134096",
       "deal_note": null,
       "estadio_lead": null,
       "nivel_urgencia": null,
-      "discard_reason": null,
+      "discard_reason": "Nunca respondió llamada y WhatsApp",
       "lead_quality": null
     },
     {
@@ -7505,11 +7505,11 @@
   "leads_status_breakdown": [
     {
       "label": "Descartada",
-      "count": 356
+      "count": 363
     },
     {
       "label": "Prospectos Contactados",
-      "count": 19
+      "count": 12
     },
     {
       "label": "Reunión Agendadas",
