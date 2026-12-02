@@ -36,6 +36,10 @@ def tipo(msg):
         return "Descargó su PDF", 2
     if "DESBLOQUEÓ" in m or "DESBLOQUEO" in m:
         return "Vio su diagnóstico", 1
+    if "TERMINÓ Y VIO" in m or "TERMINO Y VIO" in m:
+        return "Vio su diagnóstico", 1
+    if "EMPEZÓ EL DIAGNÓSTICO" in m or "EMPEZO EL DIAGNOSTICO" in m:
+        return "Empezó el diagnóstico", 0
     if "CHAT" in m:
         return "Escribió en el chat", 0
     return "Otro", 0
