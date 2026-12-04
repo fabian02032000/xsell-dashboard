@@ -4990,7 +4990,7 @@
   const iso = d => d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
   const pill = (cls, t) => `<span class="ga-pill ${cls}">${t}</span>`;
   const MATCH = {EXACT:'Exacta', PHRASE:'Frase', BROAD:'Amplia'};
-  let D = null, LEADS = [], NEG = {palabras:[], quitadas:[]}, GOALS = {registros:400, leads_calidad:120, reuniones:12, ventas:2}, sFilter = 'all';
+  let WEB = null, D = null, LEADS = [], NEG = {palabras:[], quitadas:[]}, GOALS = {registros:400, leads_calidad:120, reuniones:12, ventas:2}, sFilter = 'all';
 
   function setRange(p){
     const today = new Date(); let from;
@@ -5100,9 +5100,16 @@
     const prorr = key => { const mm = +GOALS[key] || 0; return days0.reduce((s, d) => s + mm / new Date(d.getFullYear(), d.getMonth() + 1, 0).getDate(), 0); };
     const fm = v => v < 10 ? (Math.round(v * 10) / 10).toLocaleString('es-PE') : n0(v);
     const hs = LEADS.filter(r => r.fecha >= from && r.fecha <= to && /^Google Ads/.test(r.origen || ''));
+    // Web (Google Analytics), solo tráfico que llegó desde Google Ads
+    const esG = (src, med) => String(src || '').toLowerCase() === 'google' && /cpc|paid|ppc/.test(String(med || '').toLowerCase());
+    let visG = 0, abiertosG = 0;
+    ((WEB && WEB.origen) || []).forEach(r => { if (r[0] >= from && r[0] <= to && esG(r[1], r[2])) visG += +r[4] || 0; });
+    ((WEB && WEB.eventos_origen) || []).forEach(r => { if (r[0] >= from && r[0] <= to && r[1] === 'diagnostico_abierto' && esG(r[2], r[3])) abiertosG += +r[4] || 0; });
     const steps = [
       ['Impresiones', 'veces que se mostró el anuncio', t.imp, null, 'p'],
       ['Clics', 'entraron a la web desde el anuncio', t.clk, null, 'p'],
+      ['Visitas a la web', 'según Google Analytics, origen Google Ads', visG, null, 'p'],
+      ['Abrieron el diagnóstico', 'Fotografía Comercial gratis', abiertosG, null, 'p'],
       ['Registros', 'formularios enviados (Google Ads)', t.conv, 'registros', 'o'],
       ['Leads de calidad', 'tipificados en HubSpot', hs.filter(r => r.calidad === 'calidad').length, 'leads_calidad', 'o'],
       ['Reuniones', 'agendadas desde estos leads', hs.filter(r => r.reunion).length, 'reuniones', 'o'],
@@ -5128,7 +5135,7 @@
     // ---- KPIs y gráfico ----
     $('gaKpis').innerHTML =
       kpi('Gasto', money(t.cost)) + kpi('Clics', n0(t.clk), 'CPC promedio ' + (t.clk ? money(t.cost / t.clk) : '—')) +
-      kpi('Impresiones', n0(t.imp), 'CTR ' + pct(t.clk, t.imp)) + kpi('Registros', n0(t.conv), 'Formularios enviados') +
+      kpi('Impresiones', n0(t.imp), 'CTR ' + pct(t.clk, t.imp)) + kpi('Abrieron el diagnóstico', n0(abiertosG), pct(abiertosG, visG) + ' de las visitas') + kpi('Registros', n0(t.conv), 'Formularios enviados') +
       kpi('Costo por registro', cpl(t.cost, t.conv));
     const days = []; for (let d = new Date(from + 'T00:00:00'); iso(d) <= to; d = new Date(d.getTime() + 86400000)) days.push(iso(d));
     const byDay = new Map(group(D.campanas_dia, [0], 2, from, to).map(a => [a.key[0], a]));
@@ -5193,8 +5200,8 @@
   document.querySelectorAll('[data-gas]').forEach(b => b.addEventListener('click', () => { sFilter = b.dataset.gas; render(); }));
 
   const getJ = u => fetch(u + '?_=' + Date.now()).then(r => r.ok ? r.json() : null).catch(() => null);
-  Promise.all([getJ('./google_ads_data.json'), getJ('./negativas.json'), getJ('./web_goals.json'), getJ('./web_leads.json')]).then(([j, neg, goals, wl]) => {
-    LEADS = (wl && wl.registros) || [];
+  Promise.all([getJ('./google_ads_data.json'), getJ('./negativas.json'), getJ('./web_goals.json'), getJ('./web_leads.json'), getJ('./web_data.json')]).then(([j, neg, goals, wl, wd]) => {
+    LEADS = (wl && wl.registros) || []; WEB = wd;
     if (neg) NEG = {palabras:neg.palabras || [], quitadas:neg.quitadas || []};
     if (goals && goals.registros) GOALS = goals;
     if (!j || !j.updated_at){ $('gaFunnel').innerHTML = '<p class="ga-empty">Todavía no hay datos de Google Ads. Se llenan solos cuando corre la actualización por hora.</p>'; return; }
