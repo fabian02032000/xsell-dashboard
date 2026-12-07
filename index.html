@@ -5146,7 +5146,7 @@ window.PLAN_GOAL = function(canal, key, ym){
       let side;
       if (key){
         const mt = prorr(key), ok = mt && v >= mt;
-        side = `<b>Meta ${fm(mt)}</b> · llevamos ${n0(v)} · ` + (mt ? pill(ok ? 'ga-good' : v > 0 ? 'ga-warn' : 'ga-bad', Math.round(v / mt * 100) + '%') : '');
+        side = `<b>Meta ${fm(mt)}</b> · llevamos ${n0(v)} · ` + (mt ? pill(ok ? 'ga-good' : v > 0 ? 'ga-warn' : 'ga-bad', Math.round(v / mt * 100) + '%') : '') + (prev != null ? `<br><b>${prev > 0 ? pct(v, prev) : '—'}</b> del paso anterior` : '');
       } else side = prev != null && prev > 0 ? `<b>${pct(v, prev)}</b> del paso anterior` : '';
       fh += `<div class="ga-frow"><div class="ga-flbl"><b>${lbl}</b><span>${sub}</span></div><div class="ga-ftrack"><div class="ga-ffill ${c}" style="width:${Math.max(w, 6)}%">${n0(v)}</div></div><div class="ga-fside">${side}</div></div>`;
       prev = v;
@@ -5373,7 +5373,7 @@ window.PLAN_GOAL = function(canal, key, ym){
       let side;
       if (key){
         const mt = prorr(key), ok = mt && v >= mt;
-        side = `<b>Meta ${fm(mt)}</b> · llevamos ${n0(v)} · ` + (mt ? pill(ok ? 'ga-good' : v > 0 ? 'ga-warn' : 'ga-bad', Math.round(v / mt * 100) + '%') : '');
+        side = `<b>Meta ${fm(mt)}</b> · llevamos ${n0(v)} · ` + (mt ? pill(ok ? 'ga-good' : v > 0 ? 'ga-warn' : 'ga-bad', Math.round(v / mt * 100) + '%') : '') + (prev != null ? `<br><b>${prev > 0 ? pct(v, prev) : '—'}</b> del paso anterior` : '');
       } else side = prev != null && prev > 0 ? `<b>${pct(v, prev)}</b> del paso anterior` : '';
       fh += `<div class="ga-frow"><div class="ga-flbl"><b>${lbl}</b><span>${sub}</span></div><div class="ga-ftrack"><div class="ga-ffill ${c}" style="width:${Math.max(w, 6)}%">${n0(v)}</div></div><div class="ga-fside">${side}</div></div>`;
       prev = v;
@@ -6119,10 +6119,10 @@ window.PLAN_GOAL = function(canal, key, ym){
       let side = '';
       if (pl != null){
         side += `Plan <b>${fm(pl)}</b> · real <b>${fm(re)}</b>` + (ratio != null ? ` <span class="ga-pill ${pillCls(toneRatio == null ? ratio : toneRatio)}">${Math.round(ratio * 100)}%</span>` : '');
-        if (prevP && prevR != null && re != null && prevR > 0) side += `<br>del paso anterior: real ${FMT.pct(re / prevR)} · plan ${FMT.pct(pl / prevP)}`;
+        if (prevP != null) side += `<br>del paso anterior: <b>real ${prevR && re != null ? FMT.pct(re / prevR) : '—'}</b> · plan ${prevP ? FMT.pct(pl / prevP) : '—'}`;
       } else {
         side += `Real <b>${fm(re)}</b>` + (x.realOnly ? '<br>el plan no tiene este paso' : (hasPlan ? '' : '<br>el plan empieza en enero 2027'));
-        if (prevR && re != null && prevR > 0) side += `<br>del paso anterior: ${FMT.pct(re / prevR)}`;
+        if (prevR != null) side += `<br>del paso anterior: <b>${prevR > 0 && re != null ? FMT.pct(re / prevR) : '—'}</b>`;
       }
       h += `<div class="pl-row"><div class="pl-lbl"><b>${esc(x.label)}</b><span>${esc(x.sub)}</span></div><div class="pl-track">${bar}</div><div class="pl-side">${side}</div></div>`;
       if (!x.realOnly){ prevP = pl; prevR = re; } else { /* no rompe la cadena */ }
