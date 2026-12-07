@@ -1,0 +1,147 @@
+{
+ "_nota": "Datos reales que todavía no llegan solos. Reemplaza null por el número del mes (sin comillas). LinkedIn: publicaciones, impresiones (de las publicaciones), invitaciones enviadas, aceptan, registros (formulario en la web) y leads (de calidad). Webinar: inversion (S/), inscritos, ingresan (conectados en vivo) y leads (de calidad). Si dejas null el dashboard muestra un guion.",
+ "linkedin": {
+  "2026-12": {
+   "publicaciones": null,
+   "impresiones": null,
+   "invitaciones": null,
+   "aceptan": null,
+   "registros": null,
+   "leads": null
+  },
+  "2027-01": {
+   "publicaciones": null,
+   "impresiones": null,
+   "invitaciones": null,
+   "aceptan": null,
+   "registros": null,
+   "leads": null
+  },
+  "2027-02": {
+   "publicaciones": null,
+   "impresiones": null,
+   "invitaciones": null,
+   "aceptan": null,
+   "registros": null,
+   "leads": null
+  },
+  "2027-03": {
+   "publicaciones": null,
+   "impresiones": null,
+   "invitaciones": null,
+   "aceptan": null,
+   "registros": null,
+   "leads": null
+  },
+  "2027-04": {
+   "publicaciones": null,
+   "impresiones": null,
+   "invitaciones": null,
+   "aceptan": null,
+   "registros": null,
+   "leads": null
+  },
+  "2027-05": {
+   "publicaciones": null,
+   "impresiones": null,
+   "invitaciones": null,
+   "aceptan": null,
+   "registros": null,
+   "leads": null
+  },
+  "2027-06": {
+   "publicaciones": null,
+   "impresiones": null,
+   "invitaciones": null,
+   "aceptan": null,
+   "registros": null,
+   "leads": null
+  },
+  "2027-07": {
+   "publicaciones": null,
+   "impresiones": null,
+   "invitaciones": null,
+   "aceptan": null,
+   "registros": null,
+   "leads": null
+  },
+  "2027-08": {
+   "publicaciones": null,
+   "impresiones": null,
+   "invitaciones": null,
+   "aceptan": null,
+   "registros": null,
+   "leads": null
+  },
+  "2027-09": {
+   "publicaciones": null,
+   "impresiones": null,
+   "invitaciones": null,
+   "aceptan": null,
+   "registros": null,
+   "leads": null
+  },
+  "2027-10": {
+   "publicaciones": null,
+   "impresiones": null,
+   "invitaciones": null,
+   "aceptan": null,
+   "registros": null,
+   "leads": null
+  },
+  "2027-11": {
+   "publicaciones": null,
+   "impresiones": null,
+   "invitaciones": null,
+   "aceptan": null,
+   "registros": null,
+   "leads": null
+  },
+  "2027-12": {
+   "publicaciones": null,
+   "impresiones": null,
+   "invitaciones": null,
+   "aceptan": null,
+   "registros": null,
+   "leads": null
+  }
+ },
+ "webinar": {
+  "2027-01": {
+   "inversion": null,
+   "inscritos": null,
+   "ingresan": null,
+   "leads": null
+  },
+  "2027-03": {
+   "inversion": null,
+   "inscritos": null,
+   "ingresan": null,
+   "leads": null
+  },
+  "2027-05": {
+   "inversion": null,
+   "inscritos": null,
+   "ingresan": null,
+   "leads": null
+  },
+  "2027-07": {
+   "inversion": null,
+   "inscritos": null,
+   "ingresan": null,
+   "leads": null
+  },
+  "2027-09": {
+   "inversion": null,
+   "inscritos": null,
+   "ingresan": null,
+   "leads": null
+  },
+  "2027-11": {
+   "inversion": null,
+   "inscritos": null,
+   "ingresan": null,
+   "leads": null
+  }
+ }
+}

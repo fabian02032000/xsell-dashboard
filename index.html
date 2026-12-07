@@ -545,15 +545,20 @@
   </header>
 
   <div class="tab-nav">
-    <button class="tab-btn active" data-tab="leads">Meta Ads</button>
+    <button class="tab-btn active" data-tab="resumen">Resumen</button>
+    <button class="tab-btn" data-tab="leads">Meta Ads</button>
     <button class="tab-btn" data-tab="google">SEM · Google Ads</button>
     <button class="tab-btn" data-tab="seo">SEO · Google sin pagar</button>
+    <button class="tab-btn" data-tab="linkedin">LinkedIn</button>
+    <button class="tab-btn" data-tab="webinar">Webinar</button>
     <button class="tab-btn" data-tab="web">Web</button>
     <button class="tab-btn" data-tab="calendar">Calendario de creación</button>
     <button class="tab-btn" data-tab="organic">Contenido orgánico</button>
   </div>
 
-  <div class="tab-panel active" id="tab-leads">
+  <div class="tab-panel active" id="tab-resumen"></div>
+
+  <div class="tab-panel" id="tab-leads">
 
   <!-- #region meta-traffic-panel -->
   <section>
@@ -871,6 +876,10 @@
   <!-- #endregion google-ads-panel -->
 
   <!-- #region seo-panel -->
+  <div class="tab-panel" id="tab-linkedin"></div>
+
+  <div class="tab-panel" id="tab-webinar"></div>
+
   <div class="tab-panel" id="tab-seo">
   <section>
     <div class="section-head">
@@ -4937,6 +4946,20 @@
 })();
 </script>
 
+<!-- #region plan-data -->
+<script>
+window.PLAN_2027 = {"fuente":"Xsell_Presupuesto_2027_Actual.xlsx · hoja «Embudo MKT»","months":["2027-01","2027-02","2027-03","2027-04","2027-05","2027-06","2027-07","2027-08","2027-09","2027-10","2027-11","2027-12"],"total":{"inversion":[3000.0,3000.0,3000.0,3000.0,3000.0,3000.0,3000.0,3000.0,3000.0,3000.0,3000.0,3000.0],"alcance":[57671.0,76868.0,57751.0,76948.0,57831.0,77028.0,57911.0,77108.0,57991.0,77188.0,58071.0,77228.0],"impresiones":[175678.0,224614.0,177783.0,226755.0,179959.0,228965.0,182202.0,231240.0,184509.0,233579.0,186878.0,235971.0],"clics":[4967.0,6369.0,4994.0,6398.0,5024.0,6428.0,5056.0,6461.0,5090.0,6497.0,5127.0,6516.0],"visitas":[4067.0,5107.0,4150.0,5197.0,4248.0,5302.0,4361.0,5425.0,4495.0,5570.0,4652.0,5721.0],"registros":[156.9,157.7,201.0,200.0,246.3,244.4,293.0,290.3,335.4,321.2,368.9,336.4],"reg_google":[77.6,87.9,98.5,108.6,120.0,130.9,142.2,154.0,165.2,176.9,184.3,184.3],"reg_meta":[30.0,48.0,42.0,64.0,54.0,80.0,66.0,96.0,72.0,96.0,72.0,96.0],"reg_linkedin":[6.0,7.2,8.4,9.6,10.8,12.0,13.2,14.4,15.6,16.8,18.0,18.0],"reg_webinar":[30.0,0.0,36.0,0.0,42.0,0.0,48.0,0.0,54.0,0.0,60.0,0.0],"reg_seo":[13.3,14.7,16.1,17.7,19.5,21.5,23.6,26.0,28.6,31.4,34.6,38.0],"leads":[46.1,47.3,59.1,59.4,72.5,72.2,86.4,85.6,100.1,96.8,111.9,102.1],"reuniones":[9.2,9.5,11.8,11.9,14.5,14.4,17.3,17.1,20.0,19.4,22.4,20.4],"propuestas":[0.0,3.7,3.8,4.7,4.7,5.8,5.8,6.9,6.8,8.0,7.7,8.9],"clientes_nuevos":[0.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0],"clientes_activos":[0.0,1.0,2.0,3.0,4.0,5.0,6.0,7.0,8.0,9.0,9.0,9.0],"meta_leads":[120.0,120.0,120.0,120.0,120.0,120.0,120.0,120.0,120.0,120.0,120.0,120.0],"alcanza":["Sí","Falta","Falta","Falta","Falta","Falta","Falta","Sí","Sí","Sí","Sí","Sí"]},"google":{"inversion":[2400.0,2400.0,2400.0,2400.0,2400.0,2400.0,2400.0,2400.0,2400.0,2400.0,2400.0,2400.0],"cpc":[3.0,2.95,2.9,2.85,2.8,2.75,2.7,2.65,2.6,2.55,2.5,2.5],"clics":[800.0,814.0,828.0,842.0,857.0,873.0,889.0,906.0,923.0,941.0,960.0,960.0],"ctr":[0.04,0.041,0.042,0.043,0.044,0.045,0.046,0.047,0.048,0.049,0.05,0.05],"impresiones":[20000.0,19843.0,19704.0,19584.0,19481.0,19394.0,19324.0,19269.0,19231.0,19208.0,19200.0,19200.0],"pct_diag":[0.097,0.108,0.119,0.129,0.14,0.15,0.16,0.17,0.179,0.188,0.192,0.192],"registros":[77.6,87.9,98.5,108.6,120.0,130.9,142.2,154.0,165.2,176.9,184.3,184.3],"pct_lead":[0.365,0.365,0.365,0.365,0.365,0.365,0.365,0.365,0.365,0.365,0.365,0.365],"leads":[28.3,32.1,35.9,39.7,43.8,47.8,51.9,56.2,60.3,64.6,67.3,67.3]},"meta":{"inversion":[450.0,600.0,450.0,600.0,450.0,600.0,450.0,600.0,450.0,600.0,450.0,600.0],"cpc":[0.108,0.108,0.108,0.108,0.108,0.108,0.108,0.108,0.108,0.108,0.108,0.108],"clics":[4167.0,5556.0,4167.0,5556.0,4167.0,5556.0,4167.0,5556.0,4167.0,5556.0,4167.0,5556.0],"ctr":[0.029,0.029,0.029,0.029,0.029,0.029,0.029,0.029,0.029,0.029,0.029,0.029],"impresiones":[143678.0,191571.0,143678.0,191571.0,143678.0,191571.0,143678.0,191571.0,143678.0,191571.0,143678.0,191571.0],"frecuencia":[2.5,2.5,2.5,2.5,2.5,2.5,2.5,2.5,2.5,2.5,2.5,2.5],"alcance":[57471.0,76628.0,57471.0,76628.0,57471.0,76628.0,57471.0,76628.0,57471.0,76628.0,57471.0,76628.0],"pct_llega":[0.72,0.72,0.72,0.72,0.72,0.72,0.72,0.72,0.72,0.72,0.72,0.72],"entran":[3000.0,4000.0,3000.0,4000.0,3000.0,4000.0,3000.0,4000.0,3000.0,4000.0,3000.0,4000.0],"pct_diag":[0.01,0.012,0.014,0.016,0.018,0.02,0.022,0.024,0.024,0.024,0.024,0.024],"registros":[30.0,48.0,42.0,64.0,54.0,80.0,66.0,96.0,72.0,96.0,72.0,96.0],"pct_lead":[0.15,0.15,0.15,0.15,0.15,0.15,0.15,0.15,0.15,0.15,0.15,0.15],"leads":[4.5,7.2,6.3,9.6,8.1,12.0,9.9,14.4,10.8,14.4,10.8,14.4]},"linkedin":{"publicaciones":[12.0,12.0,12.0,12.0,12.0,12.0,12.0,12.0,12.0,12.0,12.0,12.0],"imp_pub":[1000.0,1100.0,1200.0,1300.0,1400.0,1500.0,1600.0,1700.0,1800.0,1900.0,2000.0,2100.0],"impresiones":[12000.0,13200.0,14400.0,15600.0,16800.0,18000.0,19200.0,20400.0,21600.0,22800.0,24000.0,25200.0],"invitaciones":[200.0,240.0,280.0,320.0,360.0,400.0,440.0,480.0,520.0,560.0,600.0,600.0],"pct_acepta":[0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3],"aceptan":[60.0,72.0,84.0,96.0,108.0,120.0,132.0,144.0,156.0,168.0,180.0,180.0],"pct_registra":[0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1],"registros":[6.0,7.2,8.4,9.6,10.8,12.0,13.2,14.4,15.6,16.8,18.0,18.0],"pct_lead":[0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5],"leads":[3.0,3.6,4.2,4.8,5.4,6.0,6.6,7.2,7.8,8.4,9.0,9.0]},"webinar":{"sector":{"2027-01":"Automotriz","2027-03":"Retail","2027-05":"Inmobiliaria","2027-07":"Banca","2027-09":"Consumo","2027-11":"Telecom"},"inversion":[150.0,0.0,150.0,0.0,150.0,0.0,150.0,0.0,150.0,0.0,150.0,0.0],"inscritos":[30.0,0.0,36.0,0.0,42.0,0.0,48.0,0.0,54.0,0.0,60.0,0.0],"pct_vivo":[0.35,0.0,0.36,0.0,0.37,0.0,0.38,0.0,0.39,0.0,0.4,0.0],"ingresan":[10.5,0.0,13.0,0.0,15.5,0.0,18.2,0.0,21.1,0.0,24.0,0.0],"pct_perfil":[0.6,0.6,0.6,0.6,0.6,0.6,0.6,0.6,0.6,0.6,0.6,0.6],"leads":[6.3,0.0,7.8,0.0,9.3,0.0,10.9,0.0,12.6,0.0,14.4,0.0]},"seo":{"visitas":[267.0,293.0,323.0,355.0,390.0,429.0,472.0,520.0,572.0,629.0,692.0,761.0],"pct_diag":[0.05,0.05,0.05,0.05,0.05,0.05,0.05,0.05,0.05,0.05,0.05,0.05],"registros":[13.3,14.7,16.1,17.7,19.5,21.5,23.6,26.0,28.6,31.4,34.6,38.0],"pct_lead":[0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3],"leads":[4.0,4.4,4.8,5.3,5.9,6.4,7.1,7.8,8.6,9.4,10.4,11.4]},"pct":{"reunion":0.2,"propuesta":0.4,"cierre":0.2},"sector":[{"nombre":"Automotriz","peso":0.35,"leads":[16.1,16.5,20.7,20.8,25.4,25.3,30.3,30.0,35.0,33.9,39.1,35.7]},{"nombre":"Retail y e-commerce","peso":0.25,"leads":[11.5,11.8,14.8,14.8,18.1,18.1,21.6,21.4,25.0,24.2,28.0,25.5]},{"nombre":"Inmobiliaria","peso":0.2,"leads":[9.2,9.5,11.8,11.9,14.5,14.4,17.3,17.1,20.0,19.4,22.4,20.4]},{"nombre":"Otros","peso":0.2,"leads":[9.2,9.5,11.8,11.9,14.5,14.4,17.3,17.1,20.0,19.4,22.4,20.4]}]};
+window.PLAN_GOAL = function(canal, key, ym){
+  var P = window.PLAN_2027; if (!P || !ym || ym < P.months[0]) return null;
+  var i = P.months.indexOf(ym); if (i < 0) return null;
+  var c = P[canal]; if (!c) return null;
+  if (key === 'registros') return c.registros ? c.registros[i] : null;
+  if (key === 'leads_calidad') return c.leads ? c.leads[i] : null;
+  if (key === 'reuniones') return c.leads ? c.leads[i] * P.pct.reunion : null;
+  return null;
+};
+</script>
+<!-- #endregion plan-data -->
 <!-- #region google-ads-script -->
 <style>
   .ga-chart svg{width:100%; height:auto; display:block;}
@@ -5073,6 +5096,7 @@
     while (y < ty || (y === ty && m <= tm)){ months.push(`${y}-${String(m).padStart(2, '0')}`); m++; if (m > 12){ m = 1; y++; } }
     if (mIdx == null || mIdx >= months.length) mIdx = months.length - 1;
     const ym = months[mIdx], isCur = ym === cur, [yy, mm] = ym.split('-').map(Number), dim = new Date(yy, mm, 0).getDate();
+    const planM = ym >= '2027-01' && !!window.PLAN_GOAL; if (planM) ['registros', 'leads_calidad', 'reuniones'].forEach(k => { const g = window.PLAN_GOAL('google', k, ym); if (g != null) M[k] = g; });
     const dd = d => `${ym}-${String(d).padStart(2, '0')}`;
     const weeks = [[1, 7], [8, 14], [15, 21], [22, dim]].map(([a, b]) => ({start: dd(a), end: dd(b), days: b - a + 1}));
     $('gaMLabel').textContent = new Date(dd(1) + 'T12:00:00').toLocaleDateString('es-PE', {month:'long', year:'numeric'}).replace(/^./, c => c.toUpperCase());
@@ -5086,7 +5110,7 @@
     const vTone = ventas >= M.ventas_min ? 'var(--good)' : 'var(--warning)';
     $('gaMRows').innerHTML = mfSeg('Registros', reg, M.registros, today, weeks) + mfSeg('Leads de calidad', cal, M.leads_calidad, today, weeks) + mfSeg('Reuniones', reu, M.reuniones, today, weeks) +
       `<div class="mf-line"><span class="mf-name">Ventas</span><div class="mf-track"><div class="mf-fill" style="width:${ventas ? Math.min(100, ventas / M.ventas_max * 100) : 0}%; background:${vTone};"></div></div><span class="mf-val">${n0(ventas)} / ${M.ventas_min}–${M.ventas_max}</span><span class="mf-pct"></span></div>`;
-    $('gaMFoot').textContent = `Cada barra es una semana del mes (S1: 1–7, S2: 8–14, S3: 15–21, S4: 22–${dim}). Metas totales de Xsell por mes, de todas las fuentes; aquí se ve lo que aporta el SEM. Meta semanal: ${mfG(M.registros / 4)} registros.` + (isCur ? ' La marca vertical indica lo esperado a hoy en la semana actual.' : '');
+    $('gaMFoot').textContent = `Cada barra es una semana del mes (S1: 1–7, S2: 8–14, S3: 15–21, S4: 22–${dim}). ${planM ? 'Meta del plan 2027 para este canal.' : 'Metas totales de Xsell por mes, de todas las fuentes; aquí se ve lo que aporta el SEM.'} Meta semanal: ${mfG(M.registros / 4)} registros.` + (isCur ? ' La marca vertical indica lo esperado a hoy en la semana actual.' : '');
   }
 
   function render(){
@@ -5097,7 +5121,7 @@
 
     // ---- Embudo del rango (siempre por fechas, nunca el acumulado) con la meta repartida por día ----
     const days0 = []; for (let d = new Date(from + 'T00:00:00'); iso(d) <= to; d = new Date(d.getTime() + 86400000)) days0.push(d);
-    const prorr = key => { const mm = +GOALS[key] || 0; return days0.reduce((s, d) => s + mm / new Date(d.getFullYear(), d.getMonth() + 1, 0).getDate(), 0); };
+    const prorr = key => days0.reduce((s, d) => { const pg = window.PLAN_GOAL ? window.PLAN_GOAL('google', key, iso(d).slice(0, 7)) : null, mm = pg != null ? pg : (+GOALS[key] || 0); return s + mm / new Date(d.getFullYear(), d.getMonth() + 1, 0).getDate(); }, 0);
     const fm = v => v < 10 ? (Math.round(v * 10) / 10).toLocaleString('es-PE') : n0(v);
     const hs = LEADS.filter(r => r.fecha >= from && r.fecha <= to && /^Google Ads/.test(r.origen || ''));
     // Web (Google Analytics), solo tráfico que llegó desde Google Ads
@@ -5130,7 +5154,7 @@
     $('gaFunnel').innerHTML = fh + '</div>';
     const fmtD = x => new Date(x + 'T12:00:00').toLocaleDateString('es-PE', {day:'numeric', month:'short'});
     $('gaFTitle').innerHTML = `<b>${fmtD(from)} al ${fmtD(to)}</b> · ${days0.length} ${days0.length === 1 ? 'día' : 'días'} · gasto ${money(t.cost)} · costo por registro ${cpl(t.cost, t.conv)}`;
-    $('gaFNota').textContent = `Solo se cuenta lo que pasó dentro de estas fechas. La meta es la de Xsell por mes (${n0(GOALS.registros)} registros, ${n0(GOALS.leads_calidad)} leads de calidad, ${n0(GOALS.reuniones)} reuniones, ${n0(GOALS.ventas)} ventas, sumando todas las fuentes) repartida por los días del rango. Los pasos de calidad, reuniones y ventas son los que el equipo marca en HubSpot para registros que llegaron por Google Ads. La barra usa raíz cuadrada para que los últimos pasos se vean junto a las impresiones.`;
+    $('gaFNota').textContent = `Solo se cuenta lo que pasó dentro de estas fechas. La meta es la de Xsell por mes (${n0(GOALS.registros)} registros, ${n0(GOALS.leads_calidad)} leads de calidad, ${n0(GOALS.reuniones)} reuniones, ${n0(GOALS.ventas)} ventas, sumando todas las fuentes) repartida por los días del rango. Los pasos de calidad, reuniones y ventas son los que el equipo marca en HubSpot para registros que llegaron por Google Ads. La barra usa raíz cuadrada para que los últimos pasos se vean junto a las impresiones. Desde el 1 de enero de 2027 la meta de cada paso es la del plan de este canal.`;
 
     // ---- KPIs y gráfico ----
     $('gaKpis').innerHTML =
@@ -5300,6 +5324,7 @@
     while (y < ty || (y === ty && m <= tm)){ months.push(`${y}-${String(m).padStart(2, '0')}`); m++; if (m > 12){ m = 1; y++; } }
     if (mIdx == null || mIdx >= months.length) mIdx = months.length - 1;
     const ym = months[mIdx], isCur = ym === cur, [yy, mm] = ym.split('-').map(Number), dim = new Date(yy, mm, 0).getDate();
+    const planM = ym >= '2027-01' && !!window.PLAN_GOAL; if (planM) ['registros', 'leads_calidad', 'reuniones'].forEach(k => { const g = window.PLAN_GOAL('meta', k, ym); if (g != null) G[k] = g; });
     const dd = d => `${ym}-${String(d).padStart(2, '0')}`;
     const weeks = [[1, 7], [8, 14], [15, 21], [22, dim]].map(([a, b]) => ({start: dd(a), end: dd(b), days: b - a + 1}));
     $('mtMLabel').textContent = new Date(dd(1) + 'T12:00:00').toLocaleDateString('es-PE', {month:'long', year:'numeric'}).replace(/^./, c => c.toUpperCase());
@@ -5312,7 +5337,7 @@
     const vTone = ventas >= G.ventas_min ? 'var(--good)' : 'var(--warning)';
     $('mtMRows').innerHTML = mfSeg('Registros', reg, G.registros, today, weeks) + mfSeg('Leads de calidad', cal, G.leads_calidad, today, weeks) + mfSeg('Reuniones', reu, G.reuniones, today, weeks) +
       `<div class="mf-line"><span class="mf-name">Ventas</span><div class="mf-track"><div class="mf-fill" style="width:${ventas ? Math.min(100, ventas / G.ventas_max * 100) : 0}%; background:${vTone};"></div></div><span class="mf-val">${n0(ventas)} / ${G.ventas_min}–${G.ventas_max}</span><span class="mf-pct"></span></div>`;
-    $('mtMFoot').textContent = `Cada barra es una semana del mes (S1: 1–7, S2: 8–14, S3: 15–21, S4: 22–${dim}). Metas totales de Xsell por mes, de todas las fuentes; aquí se ve lo que aporta Meta. Meta semanal: ${mfG(G.registros / 4)} registros.` + (isCur ? ' La marca vertical indica lo esperado a hoy en la semana actual.' : '');
+    $('mtMFoot').textContent = `Cada barra es una semana del mes (S1: 1–7, S2: 8–14, S3: 15–21, S4: 22–${dim}). ${planM ? 'Meta del plan 2027 para este canal.' : 'Metas totales de Xsell por mes, de todas las fuentes; aquí se ve lo que aporta Meta.'} Meta semanal: ${mfG(G.registros / 4)} registros.` + (isCur ? ' La marca vertical indica lo esperado a hoy en la semana actual.' : '');
   }
 
   function render(){
@@ -5330,7 +5355,7 @@
 
     // ---- Embudo del rango (siempre por fechas, nunca el acumulado) con la meta repartida por día ----
     const days0 = []; for (let d = new Date(from + 'T00:00:00'); iso(d) <= to; d = new Date(d.getTime() + 86400000)) days0.push(d);
-    const prorr = key => { const mm = +GOALS[key] || 0; return days0.reduce((s, d) => s + mm / new Date(d.getFullYear(), d.getMonth() + 1, 0).getDate(), 0); };
+    const prorr = key => days0.reduce((s, d) => { const pg = window.PLAN_GOAL ? window.PLAN_GOAL('meta', key, iso(d).slice(0, 7)) : null, mm = pg != null ? pg : (+GOALS[key] || 0); return s + mm / new Date(d.getFullYear(), d.getMonth() + 1, 0).getDate(); }, 0);
     const steps = [
       ['Impresiones', 'veces que se mostró el anuncio', t.imp, null, 'p'],
       ['Clics en el enlace', 'salieron del anuncio hacia la web', t.clk, null, 'p'],
@@ -5875,5 +5900,356 @@
 })();
 </script>
 <!-- #endregion seo-script -->
+<!-- #region plan-script -->
+<style>
+  .pl-nav{display:flex; align-items:center; gap:10px; font-size:14px; flex-wrap:wrap;}
+  .pl-nav .lbl{min-width:130px; text-align:center; font-weight:700;}
+  .pl-head{display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; margin-bottom:14px;}
+  .pl-note{font-size:12px; color:var(--text-muted); margin:12px 0 0; line-height:1.5;}
+  .pl-note b{color:var(--text-primary);}
+  .pl-sub{font-size:13px; font-weight:700; margin:22px 0 10px; color:var(--text-primary);}
+  .pl-tiles{display:grid; grid-template-columns:repeat(auto-fit, minmax(150px,1fr)); gap:12px;}
+  .pl-tile{background:var(--surface-2); border:1px solid var(--border); border-radius:12px; padding:12px 14px;}
+  .pl-tile .t{font-size:11px; color:var(--text-muted); margin:0 0 4px;}
+  .pl-tile .v{font-size:22px; font-weight:800; margin:0; line-height:1.15;}
+  .pl-tile .p{font-size:11px; color:var(--text-muted); margin:4px 0 0;}
+  .pl-tile .p b{color:var(--text-primary);}
+  .pl-fun{display:flex; flex-direction:column; gap:12px;}
+  .pl-row{display:grid; grid-template-columns:190px 1fr 230px; gap:14px; align-items:center;}
+  .pl-lbl b{display:block; font-size:13px;}
+  .pl-lbl span{font-size:11px; color:var(--text-muted);}
+  .pl-track{position:relative; background:var(--surface-2); border-radius:8px; height:32px; overflow:hidden;}
+  .pl-bar{position:relative; height:100%; border-radius:8px; background:rgba(123,43,201,.28); border:1px solid rgba(123,43,201,.55); box-sizing:border-box;}
+  .pl-fill{position:absolute; left:0; top:0; bottom:0; border-radius:7px 0 0 7px;}
+  .pl-fill.full{border-radius:7px;}
+  .pl-mark{position:absolute; top:-2px; bottom:-2px; width:2px; background:var(--text-primary); opacity:.7;}
+  .pl-val{position:absolute; left:10px; top:0; bottom:0; display:flex; align-items:center; font-size:12px; font-weight:800; color:#fff; text-shadow:0 1px 2px rgba(0,0,0,.55); white-space:nowrap;}
+  .pl-side{font-size:12px; color:var(--text-muted); line-height:1.5;}
+  .pl-side b{color:var(--text-primary);}
+  @media (max-width:760px){ .pl-row{grid-template-columns:1fr;} }
+  .pl-chart{overflow-x:auto;}
+  .pl-chart svg{width:100%; min-width:560px; height:auto; display:block;}
+  .pl-chart .bar{cursor:pointer;}
+  .pl-legend{display:flex; gap:16px; flex-wrap:wrap; font-size:12px; color:var(--text-muted); margin:6px 0 0;}
+  .pl-legend i{display:inline-block; width:10px; height:10px; border-radius:3px; margin-right:6px; vertical-align:-1px;}
+  .pl-scroll{overflow-x:auto;}
+  .pl-tbl{width:100%; border-collapse:collapse; font-size:13px;}
+  .pl-tbl th{font-size:11px; font-weight:600; color:var(--text-muted); text-align:right; padding:8px 10px; border-bottom:1px solid var(--border); white-space:nowrap;}
+  .pl-tbl th:first-child, .pl-tbl td:first-child{text-align:left;}
+  .pl-tbl td{padding:8px 10px; border-bottom:1px solid var(--border); text-align:right; white-space:nowrap; vertical-align:top;}
+  .pl-tbl tr.sel td{background:rgba(255,107,19,.07);}
+  .pl-tbl tr.off td{opacity:.45;}
+  .pl-tbl .r{display:block; font-size:11px; font-weight:700; margin-top:2px;}
+  .pl-tbl .pm{color:var(--text-muted); font-weight:400;}
+  .pl-tbl td.mes{font-weight:700; cursor:pointer;}
+  .pl-wb{display:grid; grid-template-columns:repeat(auto-fit, minmax(150px,1fr)); gap:10px;}
+  .pl-wb .w{background:var(--surface-2); border:1px solid var(--border); border-radius:12px; padding:12px 14px; cursor:pointer;}
+  .pl-wb .w.sel{border-color:var(--orange);}
+  .pl-wb .w b{display:block; font-size:13px;}
+  .pl-wb .w span{font-size:11px; color:var(--text-muted);}
+</style>
+<script>
+(function(){
+  const P = window.PLAN_2027;
+  if (!P) return;
+  const $ = id => document.getElementById(id);
+  const nf = new Intl.NumberFormat('es-PE');
+  const n0 = v => nf.format(Math.round(v || 0));
+  const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  const limaHoy = () => new Date(Date.now() - 5 * 3600 * 1000).toISOString().slice(0, 10);
+  const getJ = u => fetch(u + '?_=' + Date.now()).then(r => r.ok ? r.json() : null).catch(() => null);
+  const MES = ['Ene','Feb','Mar','Abr','May','Jun','Jul','Ago','Sep','Oct','Nov','Dic'];
+  const MESL = ['Enero','Febrero','Marzo','Abril','Mayo','Junio','Julio','Agosto','Setiembre','Octubre','Noviembre','Diciembre'];
+  const ymLabel = ym => MESL[+ym.slice(5) - 1] + ' ' + ym.slice(0, 4);
+  const ALL = ['2026-12'].concat(P.months);
+  const today = limaHoy(), CUR = today.slice(0, 7);
+  const frac = ym => ym < CUR ? 1 : ym > CUR ? 0 : (+today.slice(8)) / new Date(+ym.slice(0, 4), +ym.slice(5), 0).getDate();
+  let YM = ALL.indexOf(CUR) >= 0 ? CUR : P.months[0];
+
+  // ---- Formatos ----
+  const fm = v => v == null ? '—' : (Math.abs(v) < 10 && v % 1 ? (Math.round(v * 10) / 10).toLocaleString('es-PE') : n0(v));
+  const FMT = {
+    n: fm,
+    money: v => v == null ? '—' : 'S/ ' + (v === 0 ? '0' : Math.abs(v) < 10 ? v.toLocaleString('es-PE', {minimumFractionDigits:2, maximumFractionDigits:2}) : n0(v)),
+    pct: v => v == null ? '—' : (v * 100).toLocaleString('es-PE', {maximumFractionDigits: v < .1 ? 2 : 1}) + '%',
+    x: v => v == null ? '—' : v.toLocaleString('es-PE', {maximumFractionDigits:1}) + 'x'
+  };
+  const div = (a, b) => (a == null || b == null || !b) ? null : a / b;
+  const tone = r => r == null ? 'var(--text-muted)' : r >= 1 ? 'var(--good)' : r >= .7 ? 'var(--warning)' : 'var(--critical)';
+  const pillCls = r => r >= 1 ? 'ga-good' : r >= .7 ? 'ga-warn' : 'ga-bad';
+
+  // ---- Datos reales ----
+  let M = null, G = null, W = null, L = [], MAN = {linkedin:{}, webinar:{}};
+  const esTrafico = n => /tr[aá]fico\s*web/i.test(n || '');
+  const SRC = {
+    google: (s, m) => String(s).toLowerCase() === 'google' && /cpc|paid|ppc/.test(String(m).toLowerCase()),
+    meta: (s, m) => /facebook|instagram|^fb$|^ig$|meta/.test(String(s).toLowerCase()) && /paid|cpc|pagado|ads/.test(String(m).toLowerCase()),
+    seo: (s, m) => /organic/.test(String(m).toLowerCase()) && /google|bing|duckduckgo|yahoo|ecosia|brave/.test(String(s).toLowerCase())
+  };
+  const LEAD = {
+    google: r => /^Google Ads/.test(r.origen || ''),
+    meta: r => (r.origen || '') === 'Meta (Facebook e Instagram)',
+    seo: r => (r.origen || '') === 'Google (sin pagar)',
+    linkedin: r => /linkedin/i.test(r.origen || ''),
+    webinar: r => /webinar/i.test(r.origen || '')
+  };
+  const inM = (d, ym) => String(d || '').slice(0, 7) === ym;
+  const sumN = a => a.reduce((s, v) => s + (v || 0), 0);
+  const manual = (c, ym, k) => { const v = ((MAN[c] || {})[ym] || {})[k]; return typeof v === 'number' ? v : null; };
+  function webVis(ym, f){
+    let v = 0, a = 0;
+    ((W && W.origen) || []).forEach(r => { if (inM(r[0], ym) && f(r[1], r[2])) v += +r[4] || 0; });
+    ((W && W.eventos_origen) || []).forEach(r => { if (inM(r[0], ym) && r[1] === 'diagnostico_abierto' && f(r[2], r[3])) a += +r[4] || 0; });
+    return {v, a};
+  }
+  function funnelHs(rows){
+    return {leads: rows.filter(r => r.calidad === 'calidad').length, reuniones: rows.filter(r => r.reunion).length, ventas: rows.filter(r => r.venta).length, registros: rows.length};
+  }
+  const cache = {};
+  function real(canal, ym){
+    if (ym > CUR) return null;
+    const key = canal + ym; if (cache[key]) return cache[key];
+    const mine = L.filter(r => inM(r.fecha, ym));
+    let o = null;
+    if (canal === 'google'){
+      const rows = ((G && G.campanas_dia) || []).filter(r => inM(r[0], ym)), w = webVis(ym, SRC.google), h = funnelHs(mine.filter(LEAD.google));
+      const cost = sumN(rows.map(r => +r[4])), clk = sumN(rows.map(r => +r[3])), imp = sumN(rows.map(r => +r[2]));
+      o = {inversion:cost, impresiones:imp, clics:clk, visitas:w.v, abren:w.a, cpc:div(cost, clk), ctr:div(clk, imp), registros:h.registros, leads:h.leads, reuniones:h.reuniones, ventas:h.ventas};
+    } else if (canal === 'meta'){
+      const rows = (((M && M.campaign_analysis_daily) || {}).campaigns || []).filter(r => esTrafico(r.name) && inM(r.date, ym)), w = webVis(ym, SRC.meta), h = funnelHs(mine.filter(LEAD.meta));
+      const cost = sumN(rows.map(r => r.spend)), clk = sumN(rows.map(r => r.link_clicks)), imp = sumN(rows.map(r => r.impressions));
+      o = {inversion:cost, impresiones:imp, clics:clk, visitas:w.v, abren:w.a, cpc:div(cost, clk), ctr:div(clk, imp), registros:h.registros, leads:h.leads, reuniones:h.reuniones, ventas:h.ventas};
+    } else if (canal === 'seo'){
+      const w = webVis(ym, SRC.seo), h = funnelHs(mine.filter(LEAD.seo));
+      o = {visitas:w.v, abren:w.a, registros:h.registros, leads:h.leads, reuniones:h.reuniones, ventas:h.ventas};
+    } else if (canal === 'linkedin' || canal === 'webinar'){
+      const h = funnelHs(mine.filter(LEAD[canal])), m = k => manual(canal, ym, k);
+      const hasM = Object.keys(((MAN[canal] || {})[ym]) || {}).some(k => m(k) != null);
+      if (canal === 'linkedin') o = {publicaciones:m('publicaciones'), impresiones:m('impresiones'), invitaciones:m('invitaciones'), aceptan:m('aceptan'), registros:m('registros') != null ? m('registros') : (h.registros || null), leads:m('leads') != null ? m('leads') : (h.leads || null), reuniones:h.reuniones || null, ventas:h.ventas || null};
+      else o = {inversion:m('inversion'), inscritos:m('inscritos'), ingresan:m('ingresan'), registros:m('inscritos') != null ? m('inscritos') : (h.registros || null), leads:m('leads') != null ? m('leads') : (h.leads || null), reuniones:h.reuniones || null, ventas:h.ventas || null};
+      o._sin = !hasM && !h.registros;
+    } else if (canal === 'total'){
+      const g = real('google', ym), m = real('meta', ym), s = real('seo', ym), li = real('linkedin', ym), wb = real('webinar', ym);
+      const prop = L.filter(r => inM(r.fecha, ym) && !['google','meta','seo','linkedin','webinar'].some(c => LEAD[c](r)));
+      const h = funnelHs(mine);
+      const ch = sumN([g.registros, m.registros, s.registros, li.registros, wb.registros]);
+      o = {inversion:sumN([g.inversion, m.inversion, wb.inversion]), impresiones:sumN([g.impresiones, m.impresiones, li.impresiones]), clics:sumN([g.clics, m.clics]), visitas:sumN([g.visitas, m.visitas, s.visitas]), abren:sumN([g.abren, m.abren, s.abren]),
+        registros:ch + prop.length, otros:prop.length, leads:sumN([g.leads, m.leads, s.leads, li.leads, wb.leads]) + prop.filter(r => r.calidad === 'calidad').length, reuniones:sumN([g.reuniones, m.reuniones, s.reuniones, li.reuniones, wb.reuniones]) + prop.filter(r => r.reunion).length,
+        ventas:sumN([g.ventas, m.ventas, s.ventas, li.ventas, wb.ventas]) + prop.filter(r => r.venta).length, propuestas:null};
+      o._parcial = !!(li._sin || wb._sin);
+    }
+    return cache[key] = o;
+  }
+
+  // ---- Plan ----
+  function pv(canal, key, i){
+    if (i < 0) return null;
+    if (canal === 'total'){
+      if (key === 'ventas') key = 'clientes_nuevos';
+      const a = P.total[key]; return a ? a[i] : null;
+    }
+    if (key === 'reuniones') return P[canal].leads[i] * P.pct.reunion;
+    if (key === 'ventas') return null;
+    if (canal === 'google' && key === 'visitas') return P.google.clics[i];
+    if (canal === 'meta' && key === 'visitas') return P.meta.entran[i];
+    if (canal === 'webinar' && key === 'registros') return P.webinar.inscritos[i];
+    const a = P[canal][key]; return a ? a[i] : null;
+  }
+
+  // ---- Configuración por canal ----
+  const R = (key, label, sub, o) => Object.assign({key, label, sub}, o || {});
+  const CFG = {
+    total: {name:'Resumen', host:'tab-resumen', chart:'leads',
+      rows:[R('impresiones','Impresiones','Google + Meta + LinkedIn'), R('clics','Clics','Google + Meta'), R('visitas','Visitas a la web','Google, Meta y SEO'), R('registros','Registros','formularios de todos los orígenes'), R('leads','Leads de calidad','tipificados en HubSpot'), R('reuniones','Reuniones','agendadas'), R('propuestas','Propuestas','sin fuente de datos todavía'), R('ventas','Clientes nuevos','ventas cerradas')],
+      tiles:[{l:'Inversión en pauta', k:'inversion', f:'money', cost:1}, {l:'Costo por lead de calidad', f:'money', cost:1, p:(i, p) => div(p('inversion'), p('leads')), r:r => div(r.inversion, r.leads)}, {l:'Alcance', k:'alcance', f:'n', planOnly:1}, {l:'Leads de calidad (meta mensual)', f:'n', p:i => P.total.meta_leads[i], r:r => r.leads}],
+      cols:[['inversion','Inversión','money',1], ['registros','Registros','n'], ['leads','Leads de calidad','n'], ['reuniones','Reuniones','n'], ['ventas','Clientes nuevos','n']]},
+    google: {name:'SEM · Google Ads', host:'tab-google', chart:'registros',
+      rows:[R('impresiones','Impresiones','veces que se mostró el anuncio'), R('clics','Clics','entraron a la web desde el anuncio'), R('visitas','Visitas a la web','según Google Analytics'), R('abren','Abrieron el diagnóstico','Fotografía Comercial gratis',{realOnly:1}), R('registros','Registros','formularios en HubSpot'), R('leads','Leads de calidad','tipificados en HubSpot'), R('reuniones','Reuniones','agendadas desde estos leads')],
+      tiles:[{l:'Inversión', k:'inversion', f:'money', cost:1}, {l:'Costo por clic', k:'cpc', f:'money', cost:1}, {l:'CTR', k:'ctr', f:'pct'}, {l:'Visita que se registra', f:'pct', p:(i, p) => div(p('registros'), p('clics')), r:r => div(r.registros, r.clics)}, {l:'Registro que es lead', f:'pct', p:(i, p) => div(p('leads'), p('registros')), r:r => div(r.leads, r.registros)}],
+      cols:[['inversion','Inversión','money',1], ['clics','Clics','n'], ['registros','Registros','n'], ['leads','Leads de calidad','n'], ['reuniones','Reuniones','n']]},
+    meta: {name:'Meta Ads', host:'tab-leads', chart:'registros',
+      rows:[R('impresiones','Impresiones','veces que se mostró el anuncio'), R('clics','Clics en el enlace','salieron del anuncio a la web'), R('visitas','Visitas a la web','según Google Analytics'), R('abren','Abrieron el diagnóstico','Fotografía Comercial gratis',{realOnly:1}), R('registros','Registros','formularios en HubSpot'), R('leads','Leads de calidad','tipificados en HubSpot'), R('reuniones','Reuniones','agendadas desde estos leads')],
+      tiles:[{l:'Inversión', k:'inversion', f:'money', cost:1}, {l:'Costo por clic', k:'cpc', f:'money', cost:1}, {l:'CTR', k:'ctr', f:'pct'}, {l:'Alcance', k:'alcance', f:'n', planOnly:1}, {l:'Frecuencia', k:'frecuencia', f:'x', planOnly:1}, {l:'Clic que llega a la web', f:'pct', p:(i, p) => div(p('visitas'), p('clics')), r:r => div(r.visitas, r.clics)}, {l:'Visita que se registra', f:'pct', p:(i, p) => div(p('registros'), p('visitas')), r:r => div(r.registros, r.visitas)}, {l:'Registro que es lead', f:'pct', p:(i, p) => div(p('leads'), p('registros')), r:r => div(r.leads, r.registros)}],
+      cols:[['inversion','Inversión','money',1], ['visitas','Visitas','n'], ['registros','Registros','n'], ['leads','Leads de calidad','n'], ['reuniones','Reuniones','n']]},
+    seo: {name:'SEO · Google sin pagar', host:'tab-seo', chart:'registros',
+      rows:[R('visitas','Visitas desde Google','búsquedas sin pagar, según Google Analytics'), R('abren','Abrieron el diagnóstico','Fotografía Comercial gratis',{realOnly:1}), R('registros','Registros','formularios en HubSpot'), R('leads','Leads de calidad','tipificados en HubSpot'), R('reuniones','Reuniones','agendadas desde estos leads')],
+      tiles:[{l:'Visita que se registra', f:'pct', p:(i, p) => div(p('registros'), p('visitas')), r:r => div(r.registros, r.visitas)}, {l:'Registro que es lead', f:'pct', p:(i, p) => div(p('leads'), p('registros')), r:r => div(r.leads, r.registros)}],
+      cols:[['visitas','Visitas','n'], ['registros','Registros','n'], ['leads','Leads de calidad','n'], ['reuniones','Reuniones','n']]},
+    linkedin: {name:'LinkedIn', host:'tab-linkedin', chart:'registros',
+      rows:[R('impresiones','Impresiones','de las publicaciones'), R('invitaciones','Invitaciones enviadas','a perfiles objetivo'), R('aceptan','Aceptan la invitación','nuevas conexiones'), R('registros','Registros','formularios en la web'), R('leads','Leads de calidad','tipificados en HubSpot'), R('reuniones','Reuniones','agendadas desde estos leads')],
+      tiles:[{l:'Publicaciones', k:'publicaciones', f:'n'}, {l:'Impresiones por publicación', f:'n', p:(i, p) => div(p('impresiones'), p('publicaciones')), r:r => div(r.impresiones, r.publicaciones)}, {l:'Aceptan la invitación', f:'pct', p:(i, p) => div(p('aceptan'), p('invitaciones')), r:r => div(r.aceptan, r.invitaciones)}, {l:'Conexión que se registra', f:'pct', p:(i, p) => div(p('registros'), p('aceptan')), r:r => div(r.registros, r.aceptan)}, {l:'Registro que es lead', f:'pct', p:(i, p) => div(p('leads'), p('registros')), r:r => div(r.leads, r.registros)}],
+      cols:[['publicaciones','Publicaciones','n'], ['impresiones','Impresiones','n'], ['aceptan','Aceptan','n'], ['registros','Registros','n'], ['leads','Leads de calidad','n']]},
+    webinar: {name:'Webinar', host:'tab-webinar', chart:'leads',
+      rows:[R('registros','Inscritos','se registraron al webinar'), R('ingresan','Ingresan en vivo','se conectaron'), R('leads','Leads de calidad','perfil que calza con Xsell'), R('reuniones','Reuniones','agendadas desde estos leads')],
+      tiles:[{l:'Inversión en anuncios', k:'inversion', f:'money', cost:1}, {l:'Ingresan en vivo', f:'pct', p:(i, p) => div(p('ingresan'), p('registros')), r:r => div(r.ingresan, r.registros)}, {l:'Ingresan con perfil', f:'pct', p:(i, p) => div(p('leads'), p('ingresan')), r:r => div(r.leads, r.ingresan)}],
+      cols:[['inversion','Inversión','money',1], ['registros','Inscritos','n'], ['ingresan','Ingresan','n'], ['leads','Leads de calidad','n'], ['reuniones','Reuniones','n']]}
+  };
+  const planKey = (canal, key) => key;
+  const hasWebinar = ym => !!P.webinar.sector[ym];
+
+  // ---- Piezas visuales ----
+  function planFn(canal, ym){
+    const i = P.months.indexOf(ym);
+    return key => {
+      if (i < 0) return null;
+      const v = pv(canal, key, i);
+      return v == null ? null : v;
+    };
+  }
+  function funnel(canal, ym){
+    const c = CFG[canal], r = real(canal, ym), p = planFn(canal, ym), fr = frac(ym), hasPlan = P.months.indexOf(ym) >= 0;
+    const rows = c.rows.filter(x => !(hasPlan && x.planless));
+    const top = Math.max(1, ...rows.map(x => Math.max(p(x.key) || 0, (r && r[x.key]) || 0)));
+    let prevP = null, prevR = null, h = '<div class="pl-fun">';
+    rows.forEach(x => {
+      const pl = x.realOnly ? null : p(x.key), re = r ? r[x.key] : null;
+      const base = pl != null ? pl : re;
+      const wd = base == null ? 6 : Math.max(Math.sqrt(Math.max(base, 0) / top) * 100, 7);
+      const ratio = (pl && re != null) ? re / pl : null, exp = pl ? pl * fr : 0;
+      const toneRatio = (pl && re != null && exp > 0) ? re / exp : null;
+      const col = tone(toneRatio);
+      let bar = '';
+      if (pl != null){
+        const fw = ratio == null ? 0 : Math.min(100, ratio * 100);
+        const mk = (ym === CUR && fr > 0 && fr < 1) ? `<div class="pl-mark" style="left:${fr * 100}%" title="Esperado a hoy: ${fm(exp)}"></div>` : '';
+        bar = `<div class="pl-bar" style="width:${wd}%"><div class="pl-fill${fw >= 100 ? ' full' : ''}" style="width:${fw}%;background:${col};opacity:.85"></div>${mk}<span class="pl-val">${fm(re)} / ${fm(pl)}</span></div>`;
+      } else {
+        bar = `<div class="pl-bar" style="width:${wd}%;background:rgba(255,107,19,.30);border-color:rgba(255,107,19,.6)"><span class="pl-val">${fm(re)}</span></div>`;
+      }
+      let side = '';
+      if (pl != null){
+        side += `Plan <b>${fm(pl)}</b> · real <b>${fm(re)}</b>` + (ratio != null ? ` <span class="ga-pill ${pillCls(toneRatio == null ? ratio : toneRatio)}">${Math.round(ratio * 100)}%</span>` : '');
+        if (prevP && prevR != null && re != null && prevR > 0) side += `<br>del paso anterior: real ${FMT.pct(re / prevR)} · plan ${FMT.pct(pl / prevP)}`;
+      } else {
+        side += `Real <b>${fm(re)}</b>` + (x.realOnly ? '<br>el plan no tiene este paso' : (hasPlan ? '' : '<br>el plan empieza en enero 2027'));
+        if (prevR && re != null && prevR > 0) side += `<br>del paso anterior: ${FMT.pct(re / prevR)}`;
+      }
+      h += `<div class="pl-row"><div class="pl-lbl"><b>${esc(x.label)}</b><span>${esc(x.sub)}</span></div><div class="pl-track">${bar}</div><div class="pl-side">${side}</div></div>`;
+      if (!x.realOnly){ prevP = pl; prevR = re; } else { /* no rompe la cadena */ }
+    });
+    return h + '</div>';
+  }
+  function tiles(canal, ym){
+    const c = CFG[canal], r = real(canal, ym), p = planFn(canal, ym);
+    return '<div class="pl-tiles">' + c.tiles.map(t => {
+      const f = FMT[t.f];
+      const ix = P.months.indexOf(ym), pl = ix < 0 ? null : (t.p ? t.p(ix, p) : (t.k ? p(t.k) : null));
+      const re = t.planOnly ? null : (r ? (t.r ? t.r(r) : r[t.k]) : null);
+      let col = 'var(--text-primary)';
+      if (!t.cost && pl && re != null && ym !== CUR) col = tone(re / pl);
+      if (t.planOnly) return `<div class="pl-tile"><p class="t">${t.l}</p><p class="v">${pl == null ? '—' : f(pl)}</p><p class="p">solo plan</p></div>`;
+      return `<div class="pl-tile"><p class="t">${t.l}</p><p class="v" style="color:${col}">${f(re)}</p><p class="p">Plan <b>${pl == null ? '—' : f(pl)}</b></p></div>`;
+    }).join('') + '</div>';
+  }
+  function chart(canal){
+    const c = CFG[canal], key = c.chart, W0 = 720, H0 = 210, L0 = 38, B0 = 28, T0 = 14, wI = W0 - L0 - 8, hI = H0 - B0 - T0;
+    const plan = P.months.map((m, i) => pv(canal, key, i));
+    const meta = canal === 'total' ? 120 : null;
+    const reals = P.months.map(m => { const r = real(canal, m); return r ? r[key] : null; });
+    const mx = Math.max(1, ...plan, ...reals.filter(v => v != null), meta || 0) * 1.12;
+    const step = (() => { const raw = mx / 4, pw = Math.pow(10, Math.floor(Math.log10(raw))), f = raw / pw; return (f <= 1 ? 1 : f <= 2 ? 2 : f <= 5 ? 5 : 10) * pw; })();
+    const bw = wI / 12, y = v => T0 + hI - v / (Math.ceil(mx / step) * step) * hI, top = Math.ceil(mx / step) * step;
+    let s = `<svg viewBox="0 0 ${W0} ${H0}" role="img" aria-label="Plan mensual contra real">`;
+    for (let g = 0; g <= top + 1e-9; g += step){ s += `<line x1="${L0}" x2="${W0 - 8}" y1="${y(g)}" y2="${y(g)}" stroke="rgba(255,255,255,.08)"/><text x="${L0 - 6}" y="${y(g) + 4}" text-anchor="end" font-size="10" fill="var(--text-muted)">${fm(g)}</text>`; }
+    P.months.forEach((m, i) => {
+      const x = L0 + i * bw + bw * .18, w = bw * .64, sel = m === YM, v = plan[i] || 0;
+      s += `<g class="bar" data-ym="${m}"><rect x="${x}" y="${y(v)}" width="${w}" height="${Math.max(0, T0 + hI - y(v))}" rx="4" fill="${sel ? 'var(--orange)' : 'var(--purple-2)'}" opacity="${sel ? .95 : .55}"><title>${ymLabel(m)} · plan ${fm(v)}${reals[i] != null ? ' · real ' + fm(reals[i]) : ''}</title></rect>`;
+      if (reals[i] != null) s += `<circle cx="${x + w / 2}" cy="${y(reals[i])}" r="5.5" fill="#fff" stroke="var(--bg)" stroke-width="2"><title>${ymLabel(m)} · real ${fm(reals[i])}</title></circle>`;
+      s += `<rect x="${L0 + i * bw}" y="${T0}" width="${bw}" height="${hI + B0}" fill="transparent"/></g>`;
+      s += `<text x="${L0 + i * bw + bw / 2}" y="${H0 - 8}" text-anchor="middle" font-size="10" fill="${sel ? 'var(--orange-2)' : 'var(--text-muted)'}">${MES[+m.slice(5) - 1]}</text>`;
+    });
+    if (meta) s += `<line x1="${L0}" x2="${W0 - 8}" y1="${y(meta)}" y2="${y(meta)}" stroke="var(--warning)" stroke-width="1.5" stroke-dasharray="5 4"/><text x="${W0 - 10}" y="${y(meta) - 5}" text-anchor="end" font-size="10" fill="var(--warning)">meta ${meta} leads por mes</text>`;
+    s += '</svg>';
+    const ttl = key === 'leads' ? 'Leads de calidad por mes' : 'Registros por mes';
+    return `<p class="pl-sub">${ttl}: plan 2027 y lo que llevamos</p><div class="pl-chart">${s}</div><p class="pl-legend"><span><i style="background:var(--purple-2);opacity:.6"></i>Plan</span><span><i style="background:#fff;border-radius:50%"></i>Real</span>${meta ? '<span><i style="background:var(--warning)"></i>Meta de 120 leads</span>' : ''}<span>Toca una barra para ver ese mes</span></p>`;
+  }
+  function table(canal){
+    const c = CFG[canal], cols = c.cols.slice();
+    let h = `<div class="pl-scroll"><table class="pl-tbl"><thead><tr><th>Mes</th>${canal === 'webinar' ? '<th>Sector</th>' : ''}${canal === 'total' ? '<th>¿Alcanza 120?</th>' : ''}${cols.map(x => `<th>${x[1]}</th>`).join('')}</tr></thead><tbody>`;
+    P.months.forEach((m, i) => {
+      const off = canal === 'webinar' && !hasWebinar(m), r = real(canal, m), fr = frac(m);
+      h += `<tr class="${m === YM ? 'sel' : ''}${off ? ' off' : ''}"><td class="mes" data-ym="${m}">${MESL[i]}</td>`;
+      if (canal === 'webinar') h += `<td>${esc(P.webinar.sector[m] || '—')}</td>`;
+      if (canal === 'total') h += `<td>${P.total.alcanza[i] === 'Sí' ? '<span class="ga-pill ga-good">Sí</span>' : '<span class="ga-pill ga-warn">Falta</span>'}</td>`;
+      cols.forEach(([k, , f, cost]) => {
+        const pl = pv(canal, k, i), re = r ? r[k] : null, fn = FMT[f];
+        let sub = '';
+        if (r && !off){
+          const exp = pl ? pl * fr : 0, col = (cost || !pl || re == null || exp <= 0) ? 'var(--text-muted)' : tone(re / exp);
+          sub = `<span class="r" style="color:${col}">real ${fn(re)}</span>`;
+        }
+        h += `<td>${off ? '—' : fn(pl)}${sub}</td>`;
+      });
+      h += '</tr>';
+    });
+    return h + '</tbody></table></div>';
+  }
+  function aporte(ym){
+    const i = P.months.indexOf(ym), hasPlan = i >= 0;
+    const chs = [['google','Google Ads'], ['meta','Meta Ads'], ['seo','SEO'], ['linkedin','LinkedIn'], ['webinar','Webinar']];
+    let h = '<div class="pl-scroll"><table class="pl-tbl"><thead><tr><th>Canal</th><th>Inversión</th><th>Registros</th><th>Leads de calidad</th><th>Reuniones</th></tr></thead><tbody>';
+    chs.forEach(([k, n]) => {
+      const r = real(k, ym), cell = (key, f) => {
+        const pl = hasPlan ? (key === 'inversion' ? (P[k].inversion ? P[k].inversion[i] : (k === 'linkedin' ? 0 : null)) : pv(k, key, i)) : null, re = r ? r[key] : null;
+        return `<td>${hasPlan ? FMT[f](pl) : '—'}<span class="r" style="color:var(--text-muted)">real ${FMT[f](re)}</span></td>`;
+      };
+      h += `<tr><td>${n}</td>${cell('inversion','money')}${cell('registros','n')}${cell('leads','n')}${cell('reuniones','n')}</tr>`;
+    });
+    const t = real('total', ym);
+    if (t && t.otros) h += `<tr><td>Otros orígenes (directo, correo…)</td><td>—</td><td><span class="r" style="color:var(--text-muted)">real ${n0(t.otros)}</span></td><td>—</td><td>—</td></tr>`;
+    return h + '</tbody></table></div>';
+  }
+  function nav(canal){
+    const k = ALL.indexOf(YM);
+    return `<div class="pl-nav"><button type="button" class="filter-btn" data-plstep="-1" ${k === 0 ? 'disabled' : ''}>←</button><span class="lbl">${ymLabel(YM)}</span><button type="button" class="filter-btn" data-plstep="1" ${k === ALL.length - 1 ? 'disabled' : ''}>→</button><button type="button" class="filter-btn" data-plstep="0">Este mes</button></div>`;
+  }
+  function render(canal){
+    const host = $('pl-' + canal); if (!host) return;
+    const c = CFG[canal], hasPlan = P.months.indexOf(YM) >= 0, r = real(canal, YM);
+    let body = '';
+    if (canal === 'webinar' && hasPlan && !hasWebinar(YM)){
+      body += `<p class="pl-note" style="margin:0 0 14px">No hay webinar planificado en ${ymLabel(YM)}. Los webinars son en meses impares.</p>`;
+    } else {
+      body += tiles(canal, YM) + '<p class="pl-sub">Embudo del mes: lo planificado contra lo real</p>' + funnel(canal, YM);
+      const nota = [];
+      if (!hasPlan) nota.push(`El plan por canal empieza en enero 2027, por eso ${ymLabel(YM)} se ve solo con lo real.`);
+      if (r && r._sin) nota.push('Todavía no hay datos reales de este canal.');
+      if (r && r._parcial) nota.push('El total real todavía no incluye LinkedIn ni Webinar.');
+      if (YM === CUR) nota.push('La marca vertical en cada barra indica lo esperado a hoy.');
+      if (nota.length) body += `<p class="pl-note">${nota.join(' ')}</p>`;
+    }
+    if (canal === 'total') body += '<p class="pl-sub">Aporte de cada canal en el mes</p>' + aporte(YM);
+    if (canal === 'webinar') body += '<p class="pl-sub">Webinars del año</p><div class="pl-wb">' + P.months.filter(hasWebinar).map(m => `<div class="w${m === YM ? ' sel' : ''}" data-ym="${m}"><b>${MESL[+m.slice(5) - 1]}</b><span>${esc(P.webinar.sector[m])} · plan ${fm(P.webinar.leads[P.months.indexOf(m)])} leads</span></div>`).join('') + '</div>';
+    body += chart(canal) + '<p class="pl-sub">Mes por mes: plan, con lo real debajo</p>' + table(canal);
+    const title = canal === 'total' ? 'Plan 2027 · todos los canales' : 'Plan 2027 · ' + c.name;
+    host.innerHTML = `<div class="pl-head"><h2>${title}</h2>${nav(canal)}</div><div class="chart-card">${body}</div>`;
+  }
+  function renderAll(){ Object.keys(CFG).forEach(render); }
+
+  // ---- Eventos ----
+  document.addEventListener('click', e => {
+    const st = e.target.closest('[data-plstep]');
+    if (st){ const s = +st.dataset.plstep; YM = s === 0 ? (ALL.indexOf(CUR) >= 0 ? CUR : P.months[0]) : ALL[Math.max(0, Math.min(ALL.length - 1, ALL.indexOf(YM) + s))]; renderAll(); return; }
+    const ymEl = e.target.closest('[data-ym]');
+    if (ymEl && ymEl.closest('[id^="pl-"]')){ YM = ymEl.dataset.ym; renderAll(); }
+  });
+
+  // ---- Contenedores en pestañas que ya existían ----
+  ['total', 'meta', 'google', 'seo', 'linkedin', 'webinar'].forEach(canal => {
+    const panel = $(CFG[canal].host); if (!panel || $('pl-' + canal)) return;
+    const s = document.createElement('section'); s.id = 'pl-' + canal; s.className = 'pl-sec';
+    panel.insertBefore(s, panel.firstChild);
+  });
+  renderAll();
+  Promise.all([getJ('./meta_data.json'), getJ('./google_ads_data.json'), getJ('./web_data.json'), getJ('./web_leads.json'), getJ('./canales_manual.json')]).then(([m, g, w, wl, man]) => {
+    M = m; G = g; W = w; L = (wl && wl.registros) || [];
+    if (man){ MAN.linkedin = man.linkedin || {}; MAN.webinar = man.webinar || {}; }
+    Object.keys(cache).forEach(k => delete cache[k]);
+    renderAll();
+  });
+})();
+</script>
+<!-- #endregion plan-script -->
+
 </body>
 </html>
