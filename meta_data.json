@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-07T18:18:04.024166+00:00",
+  "updated_at": "2026-12-07T21:35:52.726639+00:00",
   "campaign_start": "2026-07-25",
   "monthly_budget_goal": 1500.0,
-  "total_spend": 8758.53,
-  "month_spend": 125.43,
+  "total_spend": 8763.69,
+  "month_spend": 130.59,
   "leads_campaign_spend_total": 8338.47,
   "leads_campaign_spend_month": 0,
   "leads_campaign_match": "prospectos b2b",
@@ -30,13 +30,13 @@
     },
     {
       "name": "CAMPAÑA | TRÁFICO WEB | FOTOGRAFÍA COMERCIAL",
-      "spend": 230.37
+      "spend": 235.53
     }
   ],
   "campaigns_month": [
     {
       "name": "CAMPAÑA | TRÁFICO WEB | FOTOGRAFÍA COMERCIAL",
-      "spend": 125.43
+      "spend": 130.59
     }
   ],
   "daily_spend": [
@@ -554,7 +554,7 @@
     },
     {
       "date": "2026-12-07",
-      "spend": 6.36
+      "spend": 11.52
     }
   ],
   "spend_by_week": [
@@ -714,17 +714,17 @@
       "week_start": "2026-11-30",
       "week_end": "2026-12-06",
       "spend": 143.77,
-      "impressions": 30995,
+      "impressions": 30996,
       "reach": 25609,
       "frequency": 1.21
     },
     {
       "week_start": "2026-12-07",
       "week_end": "2026-12-13",
-      "spend": 6.36,
-      "impressions": 753,
-      "reach": 605,
-      "frequency": 1.24
+      "spend": 11.52,
+      "impressions": 1246,
+      "reach": 926,
+      "frequency": 1.35
     }
   ],
   "creatives_available": true,
@@ -733,7 +733,7 @@
     {
       "ad_name": "FOTO COMERCIAL XSELL",
       "campaign_name": "CAMPAÑA | TRÁFICO WEB | FOTOGRAFÍA COMERCIAL",
-      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t15.5256-10/895961830_1466511992317863_3355232346564687348_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=GN_nHMMyc8EQ7kNvwFfY4Ve&_nc_oc=AdpHSEiHJa4IQyIBjHQW17Zuiou4L3rOYR5yd1466VFKZ0v1hWA4_U4j8OWFwsoFJes&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=AOgd6ZUEAAAA&_nc_gid=omc-MG7YLmsMCCay0Qlhwg&_nc_tpa=Q5bMBQLb3MxqswSd00GlO1FEThF6DGT_jNbgpMeuuGuJxNpwg_FA12dAS1_ENJjmkxRnkJ_33wXy9YlKhA&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=d2b52d&_nc_sid=58080a&oh=00_AQW7EaIF9tPY11wtAi8TcRfTI187vxhkhV0fhrLr34v3EA&oe=6B1CDB15",
+      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t15.5256-10/895961830_1466511992317863_3355232346564687348_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=GN_nHMMyc8EQ7kNvwELhNOG&_nc_oc=Adpm8yLfQoxkny3_S6FR7fGdH0sI1VFTYUibvL2E9IpDaxAeA6HVNriu7k3ED0qPkHk&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=AOgd6ZUEAAAA&_nc_gid=M4n26rchh79YOwAdNmIfEw&_nc_tpa=Q5bMBQLFWNqkd_DnICjbVdKa2M4EqxQwsYdtjFmoegZmor4uvQYy-WCPyZzECBliyxHuQ075gSZEb5C9Xg&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=d2b52d&_nc_sid=58080a&oh=00_AQUOz0L0xi2qIUtkGDdaqjs4custFaODwRm-Lm3PwXRnBw&oe=6B1D1355",
       "title": "Fotografía Comercial Xsell, gratis",
       "body": "Un lead que espera horas una respuesta le termina comprando a otro. ¿Sabes cuánto tarda hoy tu equipo en responder? Descúbrelo con la Fotografía Comercial Xsell: 3 días de revisión, sin costo.",
       "description": ""
@@ -741,6 +741,78 @@
   ],
   "milestones_available": true,
   "milestones": [
+    {
+      "date": "2026-12-07",
+      "label": "Estado de anuncio actualizado"
+    },
+    {
+      "date": "2026-12-07",
+      "label": "Estado de anuncio actualizado"
+    },
+    {
+      "date": "2026-12-07",
+      "label": "Estado del conjunto de anuncios actualizado"
+    },
+    {
+      "date": "2026-12-07",
+      "label": "Anuncio creado"
+    },
+    {
+      "date": "2026-12-07",
+      "label": "Segmentación del conjunto de anuncios actualizada"
+    },
+    {
+      "date": "2026-12-07",
+      "label": "Objetivo de rendimiento del conjunto de anuncios actualizado"
+    },
+    {
+      "date": "2026-12-07",
+      "label": "Estrategia de puja del conjunto de anuncios actualizada"
+    },
+    {
+      "date": "2026-12-07",
+      "label": "Conjunto de anuncios creado"
+    },
+    {
+      "date": "2026-12-07",
+      "label": "Nombre del conjunto de anuncios actualizado"
+    },
+    {
+      "date": "2026-12-07",
+      "label": "Estado de anuncio actualizado"
+    },
+    {
+      "date": "2026-12-07",
+      "label": "Estado de anuncio actualizado"
+    },
+    {
+      "date": "2026-12-07",
+      "label": "Estado del conjunto de anuncios actualizado"
+    },
+    {
+      "date": "2026-12-07",
+      "label": "Anuncio creado"
+    },
+    {
+      "date": "2026-12-07",
+      "label": "Segmentación del conjunto de anuncios actualizada"
+    },
+    {
+      "date": "2026-12-07",
+      "label": "Objetivo de rendimiento del conjunto de anuncios actualizado"
+    },
+    {
+      "date": "2026-12-07",
+      "label": "Estrategia de puja del conjunto de anuncios actualizada"
+    },
+    {
+      "date": "2026-12-07",
+      "label": "Conjunto de anuncios creado"
+    },
+    {
+      "date": "2026-12-07",
+      "label": "Campaña creada"
+    },
     {
       "date": "2026-12-03",
       "label": "Estado de cuenta actualizado"
@@ -1068,78 +1140,6 @@
     {
       "date": "2026-11-15",
       "label": "Estado de anuncio actualizado"
-    },
-    {
-      "date": "2026-11-15",
-      "label": "Estado de anuncio actualizado"
-    },
-    {
-      "date": "2026-11-15",
-      "label": "Anuncio actualizado"
-    },
-    {
-      "date": "2026-11-15",
-      "label": "Estado de anuncio actualizado"
-    },
-    {
-      "date": "2026-11-15",
-      "label": "Estado de anuncio actualizado"
-    },
-    {
-      "date": "2026-11-15",
-      "label": "Estado de anuncio actualizado"
-    },
-    {
-      "date": "2026-11-15",
-      "label": "Anuncio actualizado"
-    },
-    {
-      "date": "2026-11-15",
-      "label": "Estado de anuncio actualizado"
-    },
-    {
-      "date": "2026-11-15",
-      "label": "Estado de anuncio actualizado"
-    },
-    {
-      "date": "2026-11-15",
-      "label": "Estado de anuncio actualizado"
-    },
-    {
-      "date": "2026-11-15",
-      "label": "Anuncio actualizado"
-    },
-    {
-      "date": "2026-11-15",
-      "label": "Estado de anuncio actualizado"
-    },
-    {
-      "date": "2026-11-15",
-      "label": "Estado de anuncio actualizado"
-    },
-    {
-      "date": "2026-11-15",
-      "label": "Estado de anuncio actualizado"
-    },
-    {
-      "date": "2026-11-15",
-      "label": "Anuncio actualizado"
-    },
-    {
-      "date": "2026-11-15",
-      "label": "Estado de anuncio actualizado"
-    },
-    {
-      "date": "2026-11-15",
-      "label": "Estado de anuncio actualizado"
-    },
-    {
-      "date": "2026-11-15",
-      "label": "Estado de anuncio actualizado"
-    },
-    {
-      "date": "2026-11-15",
-      "label": "Anuncio actualizado"
     }
   ],
   "ads_performance_available": true,
@@ -1155,7 +1155,7 @@
       "title": "",
       "body": "",
       "description": "",
-      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t45.1600-4/755350094_122258329790105281_5804672527078490300_n.png?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=FxEQ5OpNohEQ7kNvwEBaLNa&_nc_oc=Adq2z7MTDW6U7C5F8u6cYUPgINCrAZKhWLSCoRkFy1Dmcj7bC9YoDnhkOyi9LGAASmM&_nc_zt=1&_nc_ht=scontent-iad3-1.xx&edm=AOgd6ZUEAAAA&_nc_gid=RgqT-8Se8UXgMyTCJh26dQ&_nc_tpa=Q5bMBQKI88NQQzqI2sGv1XLko9toZ71-4EM-4E7YU1lfJYaMuMvqKe6r0XpdktSaRkGWEjYJGKN5NYty1A&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQV2cI0TMWV57wbDJJrmb6d4Uf8gQ6KJS29OmSdECXfJBg&oe=6B1CBB5B",
+      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t45.1600-4/755350094_122258329790105281_5804672527078490300_n.png?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=FxEQ5OpNohEQ7kNvwFsRj6I&_nc_oc=Adrzl_Ovlj_7xDno3SSn01o4Pu_FKRUUC4wG1R7oT1aJBtpHL_NUrgo6PHk9__gFNfo&_nc_zt=1&_nc_ht=scontent-iad3-1.xx&edm=AOgd6ZUEAAAA&_nc_gid=5AF_i045C-_o4y8Wrfihmw&_nc_tpa=Q5bMBQLHT4HtiXMxmf8CKGQ4QB7bsI7KxzzNRd1KL9o_AZjuTyXMmaqBzVcT0EzawhfHQ1kCRGpSGoqqvg&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQVXGOzxaDdLd4_gNIMtXWKIWDf98C7n9Dlnnk9WEEJq3w&oe=6B1CF39B",
       "spend": 1276.92,
       "impressions": 55306,
       "reach": 20882,
@@ -1177,7 +1177,7 @@
       "title": "Más ventas, sin aumentar tu planilla 📈",
       "body": "¿Tu concesionaria recibe más leads de los que puede atender? Nosotros los contactamos, los calificamos y hasta cerramos la venta por ti. Sin aumentar tu planilla. 🚗",
       "description": "",
-      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t15.5256-10/810813511_1614792896854026_6664731444143501546_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=M-3R3TUKB8kQ7kNvwFI4U-5&_nc_oc=AdrxLMQWbTREvIkpDTzNxeV7gV_diLKwIhvK9jYFekOH1CkKtCuhsCsEJbUSExTlJuo&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AOgd6ZUEAAAA&_nc_gid=RgqT-8Se8UXgMyTCJh26dQ&_nc_tpa=Q5bMBQJXZ7yopU8-45_imKxCoj_Uu1CoLqhJYXkv__-vJlK2gVSkKoWk8kR3x96RrALdjNBR9irnzYcPfw&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQWvHU2rg9qFVO_tT1XvqLI2aspKalTbgPy73vbPEqjUJQ&oe=6B1CC668",
+      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t15.5256-10/810813511_1614792896854026_6664731444143501546_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=M-3R3TUKB8kQ7kNvwHKtcXR&_nc_oc=AdoV9_-ucjYYrnZbTE3p2pPUPHUgf2Q7OqBcu9OXufCIGFlN8GINBwWe-FFRNT2APAY&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AOgd6ZUEAAAA&_nc_gid=5AF_i045C-_o4y8Wrfihmw&_nc_tpa=Q5bMBQLhzUZiALNdN7rrlWzrNysiGFtQ2ndqD2TgWQKBIc4GCQqYBAJ9gWeM5kDDv-KR9U43lRPWQGli-A&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQUYTmJerHUhqztEkxxyD_3J_mkDnNKSDUl-xHDwAFVSHQ&oe=6B1CFEA8",
       "spend": 706.34,
       "impressions": 17884,
       "reach": 7227,
@@ -1199,7 +1199,7 @@
       "title": "📈 Tu negocio tiene un techo",
       "body": "📈 Tu negocio no puede crecer más si cada venta depende de ti. Nosotros cerramos la venta por ti, con una estrategia y medición real de resultados, para que tu crecimiento no dependa de tu tiempo.",
       "description": "",
-      "image_url": "https://external-iad3-2.xx.fbcdn.net/emg1/v/t13/7210789227175194364?url=https%3A%2F%2Fwww.facebook.com%2Fimages%2Fshare_options%2Fshare_arrow.gif&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-iad3-2.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=RgqT-8Se8UXgMyTCJh26dQ&edm=AOgd6ZUEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQJYPhL8kKsNR6xwJU3HOIiSp7uL2j6Aq_OfeY1aqENfZtTo_Npidrnzy37kCW78JgUIqjpWPLAwrA&_nc_enc=Uzu6rdLPHc21BxzmofywFfPG-15xcvCMTAxNbzcU1LnuZZ44AqE_BQHRoxCcVhivOZOMMXKutpdbQd6pxGCLg0o7Ql8ZF7p9QG2xH60ijwjdv7s&oh=06_Q3_GARxVKGchwsb_MCn5C2l-HPV9mzT3SdgHyW-Khd0yid4p&oe=6B18E275",
+      "image_url": "https://external-iad6-1.xx.fbcdn.net/emg1/v/t13/7210789227175194364?url=https%3A%2F%2Fwww.facebook.com%2Fimages%2Fshare_options%2Fshare_arrow.gif&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-iad6-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=5AF_i045C-_o4y8Wrfihmw&edm=AOgd6ZUEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQJsj2ge4IvBZLj_if9uifIl6lpmFUONpVLfaDBQnJQqG2wEBeY006Ky_uVQjKU1ucmKxOOC2GqaMQ&_nc_enc=UzKmdOBJ2734o8hXjIUnM5XhDcnq7dKcwYS9aKw0Am3nSw6kuqTfQqFJ_dXV5A0-ovT0YJ6uejTQv3tMpQfB1vw7gl6u2ySvzdYsiJ1jYnRhlgg&oh=06_Q3_GAcl1owasQcQWDtV6o3qOmBC0bilNMx66L4IaLRY-f6_k&oe=6B191AB5",
       "spend": 660.02,
       "impressions": 21431,
       "reach": 9349,
@@ -1221,7 +1221,7 @@
       "title": "",
       "body": "",
       "description": "",
-      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t45.1600-4/808977407_122264272064105281_182066957268921081_n.png?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=oXIqy1JgoSYQ7kNvwHLCI9k&_nc_oc=Adrvmfxz3p7OXrcFI5SoTwr80oRjPYu9N9xWhJGXIoLizb6KuQSZ4ivRtkRfcQ3Cumw&_nc_zt=1&_nc_ht=scontent-iad3-1.xx&edm=AOgd6ZUEAAAA&_nc_gid=RgqT-8Se8UXgMyTCJh26dQ&_nc_tpa=Q5bMBQK2h0Ro9wTyr2PyGVpPSEztBwu-9q4sBt7a_14G5FRWRnqvGLOziXh237nTQgk3AoFWPCu6xD_Bsw&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQUPhoCWkIe1nTUpKLIeNYKwCN__TIHzEPN9bjn1k5diFA&oe=6B1CD7A7",
+      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t45.1600-4/808977407_122264272064105281_182066957268921081_n.png?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=oXIqy1JgoSYQ7kNvwERZv3B&_nc_oc=Ado08tBeu8s1qXe16JGdVPlC2WyGRZT_kJxoGkf-DfkQSuFi7DB6A5WFeAFm1ytXh8o&_nc_zt=1&_nc_ht=scontent-iad3-1.xx&edm=AOgd6ZUEAAAA&_nc_gid=5AF_i045C-_o4y8Wrfihmw&_nc_tpa=Q5bMBQIi1xQUoTRguqMV2_rPdWLOSo5VWgif-ycVh7vQTtFhDPirfti8wd-2aQR7GJQYjpPPvi2IChD6Cg&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQVpYjQs0rctC5HI1LMHcbCEwnYK39cMIxBTf1ecUWdNEw&oe=6B1D0FE7",
       "spend": 650.33,
       "impressions": 28825,
       "reach": 14887,
@@ -1243,7 +1243,7 @@
       "title": "📈 ¿Muchos leads, poco equipo?",
       "body": "📈 ¿Tu equipo de ventas ya no da abasto con tantos leads? Sumamos el equipo extra para que cada contacto reciba respuesta a tiempo, sin perder oportunidades por el camino.",
       "description": "",
-      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t45.1600-4/777801248_122260815878105281_7983192160618765068_n.png?stp=dst-jpg_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=ff4730&_nc_ohc=F_qAKSw7S4sQ7kNvwFP1dTG&_nc_oc=Ado7SU3hFIURVbizIBq8ntcnP9Om3efzkhpvQGH1ksZn-uUTkOiM1y2KzAIjwhG9v2A&_nc_zt=1&_nc_ht=scontent-iad3-2.xx&edm=AOgd6ZUEAAAA&_nc_gid=RgqT-8Se8UXgMyTCJh26dQ&_nc_tpa=Q5bMBQIBx49lzl_tOhEpO0D_r4deyUBkeWIQQwurnx8jThA43WDRnGv739-Rsl6tZLy_Z-8ST2W4dZsLXQ&oh=00_AQWijkU0o6NQNXxKSK9I6LSFb3BW-Sh-pPUDxrnmy-4vdQ&oe=6B1CDBFF",
+      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t45.1600-4/777801248_122260815878105281_7983192160618765068_n.png?stp=dst-jpg_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=ff4730&_nc_ohc=F_qAKSw7S4sQ7kNvwEmkTiG&_nc_oc=AdqNI9MmFSt33tli_AbI_7RWLAdRN2zs951-BNzfOZy-1rLsEtmaqMKAw71Qmxxv1ss&_nc_zt=1&_nc_ht=scontent-iad3-2.xx&edm=AOgd6ZUEAAAA&_nc_gid=5AF_i045C-_o4y8Wrfihmw&_nc_tpa=Q5bMBQKdmMIfPBhEXuAe1K5M9eNQ52z6_N26fnMzrNbOjftTZ2g7InEzmIIe5Jp6vtdA_nHDcy8IEhm1mw&oh=00_AQVb2XPF43c9cqvY3tHgrhgXS_OOzKy6yMu44kBnacsfOQ&oe=6B1D143F",
       "spend": 570.3,
       "impressions": 12388,
       "reach": 5276,
@@ -1265,7 +1265,7 @@
       "title": "⏱️ El tiempo cierra ventas",
       "body": "⏱️ Cada minuto sin responder a un lead reduce tu probabilidad de cerrarlo. En Xsell te ayudamos a cerrar esos leads antes de que se enfríen.",
       "description": "",
-      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t15.5256-10/792089336_1940479473298012_3135761201395180416_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=bxKMYDuE8aMQ7kNvwHaY7u5&_nc_oc=Adql4TNKZqNbRetnaBPzltB0AUavLezqL5-_uvWyWV2i9CfsvxP1jMswQgSVoGy7KrM&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AOgd6ZUEAAAA&_nc_gid=RgqT-8Se8UXgMyTCJh26dQ&_nc_tpa=Q5bMBQI-gWy5x7pz6ch_jm63fRzJjP6vCS_J4DDkp6FQPqrykSKqnhLP3CfyuSSCRxjrU5KbswEZar5tDg&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQWyq6vO8XaqgZf_uhdhJBStjJyp1WAyhzErAh3S7ymdYg&oe=6B1CCDF4",
+      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t15.5256-10/792089336_1940479473298012_3135761201395180416_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=bxKMYDuE8aMQ7kNvwHoFYb1&_nc_oc=AdqvjdVXJVGy781NKSg6Mq7snYrHQPYC2DySByyvkybdfMM_OduHIQNQOIjon8ZX8NQ&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AOgd6ZUEAAAA&_nc_gid=5AF_i045C-_o4y8Wrfihmw&_nc_tpa=Q5bMBQLcnqEKTPZiMam1CrCyKLFtmccIVZQBxznlBluvQo2j6z6u0r-uaUc2dAiDPAKPkgFNDXcDLHyp2Q&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQVd-CnIWTnhkD1q6uj_ozQSakCPzThMFzCr8w8BXBPnzg&oe=6B1D0634",
       "spend": 454.04,
       "impressions": 10912,
       "reach": 7129,
@@ -1287,7 +1287,7 @@
       "title": "💬 ¿Cuántos chats sin responder tienes?",
       "body": "💬 ¿Cuántos chats de clientes se te quedaron sin responder esta semana? No es falta de tiempo, es falta de un equipo comercial detrás. En Xsell ponemos la estrategia y el equipo para que ninguna venta se enfríe.",
       "description": "",
-      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t45.1600-4/777767962_122260729898105281_4616349035187828290_n.png?stp=dst-jpg_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=ff4730&_nc_ohc=L9BE4wK2dVgQ7kNvwGLaLE9&_nc_oc=AdpRbpQdzz-Enp4vNN7Dq4OxjaQipqqSXduOt-viT4JeF-kfzT_x7PNQ3zJhZ5LHNOY&_nc_zt=1&_nc_ht=scontent-iad3-1.xx&edm=AOgd6ZUEAAAA&_nc_gid=RgqT-8Se8UXgMyTCJh26dQ&_nc_tpa=Q5bMBQLzPudOScluqlyZNj-Wr92f7o9tknoQfykL2CmnI7UlrJPhTArpfH5pXz5i8eANwf4rvwybNfnvTg&oh=00_AQWQMh7g-EyVk9tu5bciKjTvKR9skXB0OZh0fMFCYVFKAA&oe=6B1CE38F",
+      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t45.1600-4/777767962_122260729898105281_4616349035187828290_n.png?stp=dst-jpg_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=ff4730&_nc_ohc=L9BE4wK2dVgQ7kNvwFL6ok3&_nc_oc=AdpuPNWxchegT2uu-Ayizfnl0ZpwHME9XZgyRtzQIIuAhI4F1nc4FY0XskZkvKHTUY4&_nc_zt=1&_nc_ht=scontent-iad3-1.xx&edm=AOgd6ZUEAAAA&_nc_gid=5AF_i045C-_o4y8Wrfihmw&_nc_tpa=Q5bMBQKnS10evppbW2voYXvP0MjSt8w5DgYqg5FHOtJGM9BwnSnJ2M9hoaWHXTQLVPe6IblTFj0XE2K3og&oh=00_AQXBKkfSpdhWm1mze_k05R1f9EoJfqUe5wJnxJk1DSpmBA&oe=6B1CE38F",
       "spend": 408.29,
       "impressions": 8680,
       "reach": 4067,
@@ -1309,7 +1309,7 @@
       "title": "Gerentes: cada lead necesita un dueño",
       "body": "🎯 Gerente comercial: ¿cuántos leads de tu pauta se enfrían porque nadie los atiende a tiempo? Tu inversión no se pierde en el anuncio, se pierde después. En Xsell ponemos fuerza de ventas externa especializada para que cada lead tenga un dueño desde el primer contacto y llegue a cita.",
       "description": "",
-      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t15.5256-10/885302756_1115378178138458_5427188381215903431_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=YswVGyndx0sQ7kNvwH39ZXN&_nc_oc=Adoirt_FKvuPb4qkeM9BJafg592lF3OGygH1O6eGrj5KQyhh7RPice8-OC2fGGIprOM&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AOgd6ZUEAAAA&_nc_gid=RgqT-8Se8UXgMyTCJh26dQ&_nc_tpa=Q5bMBQJSZRAL3XHRLPQKASoqsx5GODmDvMfdLWP9XvB6pumIXIILSa_j4JZOE9NivTJg09a7xag1xEiPKQ&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQXt6M4gFuHc8QgLHrIjQt8jnhPHbo9Qdq1Pjem71Ud6nQ&oe=6B1CDA6A",
+      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t15.5256-10/885302756_1115378178138458_5427188381215903431_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=ORgzZJUbatIQ7kNvwF5ERp3&_nc_oc=AdpP1FtFR8Q2R-_Vx_n5LimSkOzXETPXo8SFlBFYLurlEsIcfneCDA5kQpUOOHXUlQc&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AOgd6ZUEAAAA&_nc_gid=5AF_i045C-_o4y8Wrfihmw&_nc_tpa=Q5bMBQLxVmy8DJHCxmBkiz0pMDxl2Zwbv2F5G0laoTu_srHgsoFM8r8bMDfK12z7tHnYNtvJqtmMKJfGVA&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQVMeGluI9ZgZpQ4MVvVB_9SR42Cqffw7VaoPoDPHFK1WA&oe=6B1D12AA",
       "spend": 377.88,
       "impressions": 22376,
       "reach": 14264,
@@ -1331,7 +1331,7 @@
       "title": "🚶 Si el cliente pide la visita, ya la perdiste",
       "body": "Un interesado que no recibe esa propuesta, se enfría solo. ⏱️ No es falta de interés, es falta de seguimiento. ✅ Nosotros lo llevamos hasta la visita al piloto, sin aumentar tu planilla. 📅 Agenda una reunión.",
       "description": "",
-      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t15.5256-10/855646682_2205576276973358_12288547079712665_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=AjwkD_MH1ZIQ7kNvwF9_oOs&_nc_oc=AdpsrWh4yfmyQb0MKK84HhhLqGYFaIa2vDmRkMJvCVHVHdczCe7XJy7UwyPqiOgRzBQ&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=AOgd6ZUEAAAA&_nc_gid=RgqT-8Se8UXgMyTCJh26dQ&_nc_tpa=Q5bMBQLZaZ1Oo1x-_K2hmz15wiboY3uCPUM7h33JVjjaMnVac59P_Q9G9kCROBerryS753hDFHiVAGS0zA&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQX3n7p5wDp8LQiUeybllZR6CA42tHbnnkIvOnzX7x8uLQ&oe=6B1CB494",
+      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t15.5256-10/855646682_2205576276973358_12288547079712665_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=AjwkD_MH1ZIQ7kNvwFBJ5EM&_nc_oc=AdpDB0Hb0KOYlZayqhccrWKfIN1oqH-LYfZIC0wR1Kjld_Hhz0nVZwsvUcvxDKq6G7U&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=AOgd6ZUEAAAA&_nc_gid=5AF_i045C-_o4y8Wrfihmw&_nc_tpa=Q5bMBQIOuU97VnTTzGro7h7H2H9L7_pSOy5FlDIIe1J7aaadpCuAZdTZS3AfNDztlKM8VUu35LqMdEXayg&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQUSkEIP0Sp5Asnfu5a1fQpYdYE06fT1A5drCVNkeeoFWw&oe=6B1CECD4",
       "spend": 327.61,
       "impressions": 9084,
       "reach": 5761,
@@ -1353,7 +1353,7 @@
       "title": "🎯 No todos los leads son iguales",
       "body": "🎯 No todos los leads valen lo mismo, pero tu equipo los trata igual. Te ayudamos a convertir esos leads en ventas con un proceso de priorización real.",
       "description": "",
-      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t45.1600-4/779976512_122262096662105281_3750831697722198775_n.png?stp=dst-jpg_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=ff4730&_nc_ohc=bc9uWnxjweAQ7kNvwFPgpDe&_nc_oc=AdqfADuY_icvrJEBs5q_K7rfmPvkQu6P7TNqg0dWKHVbina2e0oVPQYvn7wsfduS8Rk&_nc_zt=1&_nc_ht=scontent-iad3-1.xx&edm=AOgd6ZUEAAAA&_nc_gid=RgqT-8Se8UXgMyTCJh26dQ&_nc_tpa=Q5bMBQIOri1K09gMWKljPFaiffNHn2iN_FNannIy9lxjdrRajDEG7QpVF4-V62UHTeRHkWqQKULbvrmwrg&oh=00_AQXaCTvFlABbbTf2n6hbCB47-aD2yM-znm4hAipW1T1--Q&oe=6B1CBEFF",
+      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t45.1600-4/779976512_122262096662105281_3750831697722198775_n.png?stp=dst-jpg_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=ff4730&_nc_ohc=ZUU3tekKrAEQ7kNvwENGNlS&_nc_oc=AdqRKO0wbSJ0exuv7XCd7aiw14Ey-5kMWwI4hNzj6P9mdQxLFHvcScgEFCZu63S3IE0&_nc_zt=1&_nc_ht=scontent-iad3-1.xx&edm=AOgd6ZUEAAAA&_nc_gid=5AF_i045C-_o4y8Wrfihmw&_nc_tpa=Q5bMBQLLjr-UYieHMD9yjFyQ3MXJC7pdlbiQek7mIIBAn2-rmsWo0L2kBGE0MRVRO4hsKVPLOuiPxtzucg&oh=00_AQUWqOgTOayfjNkruFN52DKxp9QZEwwrl9q-j7c3AsrFPw&oe=6B1CF73F",
       "spend": 315.15,
       "impressions": 9458,
       "reach": 3717,
@@ -1375,7 +1375,7 @@
       "title": "Vende más textil sin contratar",
       "body": "¿Cuántas cotizaciones se te enfrían por no responder a tiempo? Nosotros las cerramos por ti. Agenda una reunión gratis hoy.",
       "description": "",
-      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t15.5256-10/813901148_1396333751968702_199935644606417697_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=fotaDTJMQTcQ7kNvwG2Pp4r&_nc_oc=Adrm__hkYM3m4s7xe7GWwMbvuotyum-bPx6VAtuIeJqVSHURizBuFWe7PjQPu8gUApw&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AOgd6ZUEAAAA&_nc_gid=RgqT-8Se8UXgMyTCJh26dQ&_nc_tpa=Q5bMBQK_tmgA8U7iJWR5ivALGQvUCdFqNy7jdT4vpZtkS5zJRVVUUBmtSwFLu8KoE72oV0qcgcrcyQKqtQ&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQVc8ssxdFNvgI-u-sN1a6_lVOeUQbCNU6XWG8GTODkFWw&oe=6B1CBC2B",
+      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t15.5256-10/813901148_1396333751968702_199935644606417697_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=fotaDTJMQTcQ7kNvwFyBN0l&_nc_oc=AdolSd-u1iC1FK71SQ1QKMyelTBJeHAzJC0D-NsJqphJjSrJJarkYYyCHnO199Hmzso&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AOgd6ZUEAAAA&_nc_gid=5AF_i045C-_o4y8Wrfihmw&_nc_tpa=Q5bMBQIdMIOTeZ1dkrz4iFFTWdtgT1AkeybpzC33yGkV2SWcs7Kzpapu4AIqTczAeYpxGn9PxJedA7Z3dg&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQXxnUm7jO70_U5RnyvcU7Wr3j03FTGVeocRgOypGuMwhg&oe=6B1CF46B",
       "spend": 312.32,
       "impressions": 6368,
       "reach": 3202,
@@ -1397,14 +1397,14 @@
       "title": "Fotografía Comercial Xsell, gratis",
       "body": "Un lead que espera horas una respuesta le termina comprando a otro. ¿Sabes cuánto tarda hoy tu equipo en responder? Descúbrelo con la Fotografía Comercial Xsell: 3 días de revisión, sin costo.",
       "description": "",
-      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t15.5256-10/895961830_1466511992317863_3355232346564687348_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=GN_nHMMyc8EQ7kNvwFfY4Ve&_nc_oc=AdpHSEiHJa4IQyIBjHQW17Zuiou4L3rOYR5yd1466VFKZ0v1hWA4_U4j8OWFwsoFJes&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=AOgd6ZUEAAAA&_nc_gid=RgqT-8Se8UXgMyTCJh26dQ&_nc_tpa=Q5bMBQLMLpMVgfnWfZVHW42CbN8zCCV9GeBB76NzdAytuK5zj7aS4BBKF14F-RX954OpUwfcVWiPAqjxqA&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=d2b52d&_nc_sid=58080a&oh=00_AQWEJQg_Ev9i2D6GsN4yZ_CgDPbyxfanZLaxdkFyf5pQzQ&oe=6B1CDB15",
-      "spend": 230.37,
-      "impressions": 58121,
-      "reach": 46324,
-      "frequency": 1.25,
-      "cpm": 3.96,
-      "clicks": 2792,
-      "ctr": 4.8,
+      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t15.5256-10/895961830_1466511992317863_3355232346564687348_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=GN_nHMMyc8EQ7kNvwELhNOG&_nc_oc=Adpm8yLfQoxkny3_S6FR7fGdH0sI1VFTYUibvL2E9IpDaxAeA6HVNriu7k3ED0qPkHk&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=AOgd6ZUEAAAA&_nc_gid=5AF_i045C-_o4y8Wrfihmw&_nc_tpa=Q5bMBQICdZRtrrOWxybt4QbLighxyps3MZ3kZGJtwU4UHugEfqE3lV6H2Re5fm9lJdoqzijofKAuQkZpfw&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=d2b52d&_nc_sid=58080a&oh=00_AQWeut_K6qt9qjWTTb2et-XcmQGTZdsT47e6GO2MD57E1Q&oe=6B1D1355",
+      "spend": 235.53,
+      "impressions": 58615,
+      "reach": 46575,
+      "frequency": 1.26,
+      "cpm": 4.02,
+      "clicks": 2868,
+      "ctr": 4.89,
       "leads": 0,
       "cost_per_lead": null
     },
@@ -1419,7 +1419,7 @@
       "title": "🔥 No dejes que tu lead se enfríe",
       "body": "🔥 Mientras tu equipo saturado tarda en responder, ese lead se enfría  y termina comprando con la competencia. Nosotros lo perfilamos y contactamos al instante, para que llegue caliente a tu asesor.",
       "description": "",
-      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t15.5256-10/831137195_1600010785255797_7505605581782862567_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=k7G4Tc71XncQ7kNvwFahtaj&_nc_oc=AdoD_KEReezrA6N9PUvK9YPmjYXASK5wM8qEBxrr88CTvbniTb9cEvhJqFQfQYeFQ7o&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=AOgd6ZUEAAAA&_nc_gid=RgqT-8Se8UXgMyTCJh26dQ&_nc_tpa=Q5bMBQLscHDG27Bq0bVHOqnNpHaGETWlnplHdvELaVtBmdc2mrDteC7Ik-gWO56JcKByqC4mNcpbRlHu9g&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=d2b52d&_nc_sid=58080a&oh=00_AQX2NconrmErXnZjeIMXeeb3v0zIkWUXNZaUFS_TFdz8lA&oe=6B1CB7FF",
+      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t15.5256-10/831137195_1600010785255797_7505605581782862567_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=k7G4Tc71XncQ7kNvwGvaTTi&_nc_oc=AdoiXbopR_5C1cqpeY65IvQdWpmFONlLjzkxaRio9A7yLgXa_XKbtXCdhwhbDb4Dlfo&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=AOgd6ZUEAAAA&_nc_gid=5AF_i045C-_o4y8Wrfihmw&_nc_tpa=Q5bMBQLNvt5XoRMlzo7v9dIfFqj52qE3o07B3CRjNEkegCRiLut-tIzhBmcpDKJHGbhiLUHxfZk_hkOocw&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=d2b52d&_nc_sid=58080a&oh=00_AQXxjzWpN0w18jh1nNNk3lV4E2TP2wTeH6n-VMqCeclfAg&oe=6B1CF03F",
       "spend": 221.69,
       "impressions": 8506,
       "reach": 6151,
@@ -1441,7 +1441,7 @@
       "title": "Más ventas, sin aumentar tu planilla 📈",
       "body": "¿Tu concesionaria recibe más leads de los que puede atender? Nosotros los contactamos, los calificamos y hasta cerramos la venta por ti. Sin aumentar tu planilla. 🚗",
       "description": "",
-      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t15.5256-10/810813511_1614792896854026_6664731444143501546_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=M-3R3TUKB8kQ7kNvwFI4U-5&_nc_oc=AdrxLMQWbTREvIkpDTzNxeV7gV_diLKwIhvK9jYFekOH1CkKtCuhsCsEJbUSExTlJuo&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AOgd6ZUEAAAA&_nc_gid=RgqT-8Se8UXgMyTCJh26dQ&_nc_tpa=Q5bMBQK140TevLtcXSCFnyXafBu6h5ph4s_jdoNPXCvoaRr2ci9eVRtpUmsZ16KNpDm5pn37hOq9I5LgYg&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQUjrOoUQ7u2Q9yKx7f6G1vVUsOY3F3jEdns4Zs56DXYig&oe=6B1CC668",
+      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t15.5256-10/810813511_1614792896854026_6664731444143501546_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=M-3R3TUKB8kQ7kNvwHKtcXR&_nc_oc=AdoV9_-ucjYYrnZbTE3p2pPUPHUgf2Q7OqBcu9OXufCIGFlN8GINBwWe-FFRNT2APAY&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AOgd6ZUEAAAA&_nc_gid=5AF_i045C-_o4y8Wrfihmw&_nc_tpa=Q5bMBQKGweXaDRJWM5KAXqSSpbEt9qpZQvDGZzPFe5AMcXy14x-YuI9vg7_Va51tL1NGs_qIb_wFDP5zxw&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQUKgk0izYpwjbh9usi6rSdSGvcfxNZ8So587JzJaQSIVw&oe=6B1CFEA8",
       "spend": 209.11,
       "impressions": 8570,
       "reach": 5190,
@@ -1463,7 +1463,7 @@
       "title": "¿Tus leads se están enfriando?",
       "body": "¿Inviertes en publicidad y te llegan cientos de leads al mes? 🚗\nLa pregunta es: ¿cuántos reciben una llamada a tiempo?\nEn Xsell somos tu fuerza de ventas externa. Llamamos a los leads que tu equipo no alcanza, damos seguimiento y agendamos visitas a tu concesionaria.\n👇 Déjanos tus datos y conversemos.",
       "description": "",
-      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t15.5256-10/843407580_3062635153942349_8108910943578448474_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=b8D2KO6t-b4Q7kNvwH6l2Pv&_nc_oc=AdrTrZsfEfoxPA3ihFDvgUTIc2Mt3x1g4Yach_GPLhfWqklgZaKKMO1NFqSKGrIPsG4&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AOgd6ZUEAAAA&_nc_gid=RgqT-8Se8UXgMyTCJh26dQ&_nc_tpa=Q5bMBQLYc0lCptG0yIj2nEz0YtT77e6ErGTlpb2uRiq5NEjynqwQup5ftjIpYS3BZNshh1QNo3gpvbFCTg&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQV47dn1fHxiQeGZwwQ-bkbVa6oIJ9yyL1HLE74cnJaa2A&oe=6B1CD127",
+      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t15.5256-10/843407580_3062635153942349_8108910943578448474_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=b8D2KO6t-b4Q7kNvwFdai25&_nc_oc=AdpWiZH-Iy4wfi2-Ii5H7YL1lMZPY9UFvjYkzWnZEJSYq4IQ7MxKEUlYNY9_Hl7GkDY&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AOgd6ZUEAAAA&_nc_gid=5AF_i045C-_o4y8Wrfihmw&_nc_tpa=Q5bMBQJ5tE0hL3m3GN8RJ-pn717_O9ivmPzyDIPxumb_U5nNvzl6yc_Ncv1-UMVrZrQFuugeFciflbV9gQ&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQXAUK0YkvZcdpZ1cB5GQ5GRe5lb2bgUvrJLAWGPUsOTcw&oe=6B1D0967",
       "spend": 202.69,
       "impressions": 6024,
       "reach": 3783,
@@ -1485,7 +1485,7 @@
       "title": "Xsell se encarga de contactarlos por ti, para que tu equipo se enfoque en cerrar.",
       "body": "¿Cuántos interesados en tu proyecto dejaron sus datos este mes… y todavía nadie los ha llamado? 🏢\nMientras tus asesores atienden visitas, esos clientes ya están viendo el proyecto de la competencia.\n👇 Déjanos tus datos y conversemos.",
       "description": "",
-      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t15.5256-10/890101865_1768786474417891_2878687642252552530_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=f_osqyG0fXwQ7kNvwHJKY2V&_nc_oc=Adq4Erq0svR54lG45wtlmhH2tcLNtw0a_dEDXvlsvBZF2RcfpZLYNwX08Ib3rGofDrM&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=AOgd6ZUEAAAA&_nc_gid=RgqT-8Se8UXgMyTCJh26dQ&_nc_tpa=Q5bMBQIZd-HtgtQD1Vv8ozs5WvQ70vHYvOgffsAWDj2Vy0EwLeEzKTneXa_RTlFVMbOihA0x8GiUDyDs5Q&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQW4P0gYGmbY4oDycP4N-6a9Vp0sghxfVXBwEkvypVUsaw&oe=6B1CD7EE",
+      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t15.5256-10/890101865_1768786474417891_2878687642252552530_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=f_osqyG0fXwQ7kNvwGdisSm&_nc_oc=Adq91ngXOoC3DhWDsf9Nyby-FhJmtEH7FHRrFiyYXPEv82TJX1NJN9D3IwE7dRfwfcA&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=AOgd6ZUEAAAA&_nc_gid=5AF_i045C-_o4y8Wrfihmw&_nc_tpa=Q5bMBQKhHP75-3P52JkbnzqM5uh-lekMZHAQKQDIAREPTMKskdqj7hF8va0agBGWQbLZjo-gW8ACzlrRSg&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQWrg-WU4cox9_BhXAnf467tIQdcObPqB3vs0yPWM4IdAg&oe=6B1D102E",
       "spend": 202.53,
       "impressions": 5647,
       "reach": 3414,
@@ -1507,7 +1507,7 @@
       "title": "⏱️ El tiempo cierra ventas",
       "body": "⏱️ Cada minuto sin responder a un lead reduce tu probabilidad de cerrarlo. En Xsell te ayudamos a cerrar esos leads antes de que se enfríen.",
       "description": "",
-      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t15.5256-10/792089336_1940479473298012_3135761201395180416_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=bxKMYDuE8aMQ7kNvwHaY7u5&_nc_oc=Adql4TNKZqNbRetnaBPzltB0AUavLezqL5-_uvWyWV2i9CfsvxP1jMswQgSVoGy7KrM&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AOgd6ZUEAAAA&_nc_gid=RgqT-8Se8UXgMyTCJh26dQ&_nc_tpa=Q5bMBQL2doXH0gm--CkRK4e8wfL3YSWBmJjWadVmXZIUEpLlVfLN2bAqwdg7Xqc4DHOGobGtS4Mrt6Ntfg&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQUrgKDhj1FP6OMveLyJbF4lGZKwGEa77zX0qacaeweWUg&oe=6B1CCDF4",
+      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t15.5256-10/792089336_1940479473298012_3135761201395180416_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=bxKMYDuE8aMQ7kNvwHoFYb1&_nc_oc=AdqvjdVXJVGy781NKSg6Mq7snYrHQPYC2DySByyvkybdfMM_OduHIQNQOIjon8ZX8NQ&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AOgd6ZUEAAAA&_nc_gid=5AF_i045C-_o4y8Wrfihmw&_nc_tpa=Q5bMBQLbxY4_DWkllrMEq9H2nz8vF9uxzoal9UkoibKnmKL2YcAnGBVIg-SONPvbQk2VgFzIeXKNJ2XPjg&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQVlPHkBlSWDH6CHVQQrIfsDdPfbi1P5mE4DolW_q43Knw&oe=6B1D0634",
       "spend": 174.49,
       "impressions": 2489,
       "reach": 1732,
@@ -1529,7 +1529,7 @@
       "title": "Gerente: tus leads sin dueño se enfrían",
       "body": "⏱️ Gerente: una consulta sin responsable puede tardar 4 a 6 horas en recibir respuesta. Para entonces, tu cliente ya decidió en otro lado. 🤝 Con Xsell, cada lead de tu equipo comercial tiene quien lo siga.",
       "description": "",
-      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t15.5256-10/886615772_2364240391061519_6476007677285510014_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=IxYmbqfMEMEQ7kNvwEJ2HQR&_nc_oc=Adqlc_IrCK-K_38ImY8PdBjSYjqQCGmcGaCUSkI7Tm30GvmwYAigR-eAP0WpY-I3I_k&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=AOgd6ZUEAAAA&_nc_gid=RgqT-8Se8UXgMyTCJh26dQ&_nc_tpa=Q5bMBQIFFWcTVPc7TyZMCeS8lrp-Zis1voqCIugN8J7qJzjstyOrQg3d9TvTL2eKGQjqYfl90WfthTmMPA&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQVksjyS-j9QZShWrP2krG9SmdBV3-a7tzm9lUZrjoJstg&oe=6B1CB020",
+      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t15.5256-10/886615772_2364240391061519_6476007677285510014_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=IxYmbqfMEMEQ7kNvwF4qYzo&_nc_oc=AdoENVZtaiBZzfrLFr6ODO2FcwpgDzyIP1zfl2cEKIKH8t5dqo2y9aG7e-Jterx0EU4&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=AOgd6ZUEAAAA&_nc_gid=5AF_i045C-_o4y8Wrfihmw&_nc_tpa=Q5bMBQJa9X4nG7TKA9GYYgIMTzjW8lANaJWYEoaIFD92eezvzQ514PvtGn_NLPq5AUa9JckAX-fdWObq_g&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQXL2XRE7Zk6akLSDFW7cEXjLk4Uts8DiksxtlgqwA4Zug&oe=6B1CE860",
       "spend": 147.29,
       "impressions": 5047,
       "reach": 3879,
@@ -1551,7 +1551,7 @@
       "title": "¿Tus leads siguen sin llamada?",
       "body": "¿Cuántos interesados en tu proyecto dejaron sus datos este mes… y todavía nadie los ha llamado? 🏢\nMientras tus asesores atienden visitas, esos clientes ya están viendo el proyecto de la competencia.\nEn Xsell somos tu fuerza de ventas externa: llamamos, damos seguimiento y agendamos visitas a tu piloto.\n👇 Déjanos tus datos y conversemos.",
       "description": "",
-      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t15.5256-10/851723640_1793831841941907_6626987950914092682_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=vnXhuNfO_XMQ7kNvwGhQDq9&_nc_oc=Adrssw27XC0Wpit3jT2LpD_wV3qprhABSwCNskJeLnBpc1xEd7pZk4_uKdhl1wn_VZ8&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AOgd6ZUEAAAA&_nc_gid=RgqT-8Se8UXgMyTCJh26dQ&_nc_tpa=Q5bMBQLvANhaaKUQT3e31HHC3W1K85xb3U6rlMwbWOtU5NdpLx4L_6PKFCFuoAZwFyUHw-cORedsmyKp9Q&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQUl0XYZyZ_xIJUdEk6jjx_hiUMc4vUlD-SF3HTSZoldjQ&oe=6B1CC987",
+      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t15.5256-10/851723640_1793831841941907_6626987950914092682_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=vnXhuNfO_XMQ7kNvwE4eM9L&_nc_oc=AdrXjAQxiWAnHFC9oOsmTdA2aAEJ4M1RSpvPBBUtoMidv2eQ2qYjpr71EnnGFj3vuW0&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AOgd6ZUEAAAA&_nc_gid=5AF_i045C-_o4y8Wrfihmw&_nc_tpa=Q5bMBQJ3nppdjBnAILPkDN4qEHsEJwadGsguGwxmDP41MVJVUtKrE8fXptyZ09cZ4Jt0uOACMnyAmVS1Cw&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQXn20PcybR3KIYYdmtjXGKwIA9_IeiHdI9SATxyJX-4sw&oe=6B1D01C7",
       "spend": 142.04,
       "impressions": 2918,
       "reach": 1999,
@@ -1573,7 +1573,7 @@
       "title": "📦 No hacemos campañas, cerramos ventas",
       "body": "📦 Cada pedido corporativo que no cierras a tiempo, lo cierra otro proveedor. En Xsell no hacemos marketing, cerramos ventas por ti. Completa el formulario y te ayudamos a hacer crecer tus ventas",
       "description": "",
-      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t45.1600-4/806310597_122264287352105281_1448877568801280484_n.png?stp=dst-jpg_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=ff4730&_nc_ohc=5UxZ7kzRpo4Q7kNvwHAoZYI&_nc_oc=AdqhxxcAh5kPDaRLaQ3LwaDIGShVUXfV8bwOjUhy4cz70BF6Zlv_kc_CmHeTGjvV3Uo&_nc_zt=1&_nc_ht=scontent-iad6-1.xx&edm=AOgd6ZUEAAAA&_nc_gid=RgqT-8Se8UXgMyTCJh26dQ&_nc_tpa=Q5bMBQIlcRvnNb5kV2qqJ89DrSI1Q4YjgcW8i4RiFHeF2BAJPPTx5fUv4DUDkx7IFFViscXvSznQIXy2Mg&oh=00_AQXYJrJQd3idcA-6HXsxVaGBfyKlD2LjP7y8TB3trpd53g&oe=6B1CB58A",
+      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t45.1600-4/806310597_122264287352105281_1448877568801280484_n.png?stp=dst-jpg_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=ff4730&_nc_ohc=5UxZ7kzRpo4Q7kNvwHnBe9i&_nc_oc=AdrNPwBkBqOk6tbZ9LrY-b3nXM4WkQ3ACv-4pLJz9JoAaZpz0oTUrNTDAFff7-goRjc&_nc_zt=1&_nc_ht=scontent-iad6-1.xx&edm=AOgd6ZUEAAAA&_nc_gid=5AF_i045C-_o4y8Wrfihmw&_nc_tpa=Q5bMBQJG9KuznlrLspC5V-tV-eXTeTcoYhhuo_FlfRGYpMm5uEkR2os8stXyBm2IXkCklC_XzOklLWtwBw&oh=00_AQWqvg9wdMZCHnUeHICO5RbSomxcIVhbVGd85z6fkSF8LQ&oe=6B1CEDCA",
       "spend": 139.33,
       "impressions": 2027,
       "reach": 731,
@@ -1595,7 +1595,7 @@
       "title": "¿Tus leads siguen sin llamada?",
       "body": "¿Cuántos interesados en tu proyecto dejaron sus datos este mes… y todavía nadie los ha llamado? 🏢\nMientras tus asesores atienden visitas, esos clientes ya están viendo el proyecto de la competencia.\nEn Xsell somos tu fuerza de ventas externa: llamamos, damos seguimiento y agendamos visitas a tu piloto.\n👇 Déjanos tus datos y conversemos.",
       "description": "",
-      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t15.5256-10/851723640_1793831841941907_6626987950914092682_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=vnXhuNfO_XMQ7kNvwGhQDq9&_nc_oc=Adrssw27XC0Wpit3jT2LpD_wV3qprhABSwCNskJeLnBpc1xEd7pZk4_uKdhl1wn_VZ8&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AOgd6ZUEAAAA&_nc_gid=RgqT-8Se8UXgMyTCJh26dQ&_nc_tpa=Q5bMBQJQ1uqRezzHDQHU08-W5QkZvS8RXcgrKGBZkwmNtPEz5fTPjfjC-CcKrapX5SnsUtNh_BL9MMiejg&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQUmBKhildD7Iwzt3ahgPGZm9VXFIRa1PWcDs9eqixZX2A&oe=6B1CC987",
+      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t15.5256-10/851723640_1793831841941907_6626987950914092682_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=vnXhuNfO_XMQ7kNvwE4eM9L&_nc_oc=AdrXjAQxiWAnHFC9oOsmTdA2aAEJ4M1RSpvPBBUtoMidv2eQ2qYjpr71EnnGFj3vuW0&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AOgd6ZUEAAAA&_nc_gid=5AF_i045C-_o4y8Wrfihmw&_nc_tpa=Q5bMBQKYhXQUHD7bRd9o0ZpIchetT--6kJ3FZXMnxs3CvdfIwUEQtvD_YFe34Sopp8xOkCtlJS5tneejhQ&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQVAEpyAvcHEz8xXCQN9FVI_cBI5L_-G1aGVvxI4MIDPmA&oe=6B1D01C7",
       "spend": 116.93,
       "impressions": 2665,
       "reach": 2019,
@@ -1617,7 +1617,7 @@
       "title": "Xsell",
       "body": "Durante 14 años nos llamamos \"contact center\".\nProbamos de todo: distintos rubros, distintos intentos, distintas formas de explicar lo que hacíamos.\n\nHasta que entendimos algo simple, lo que mejor sabemos hacer es vender.\n\nHoy lo decimos con claridad: somos Xsell, una agencia de ventas.\n\nMejores y distintos.\n\nDesliza para ver la historia completa 👉\n\n#Xsell #AgenciaDeVentas #Ventas #MejoresYDistintos #B2B",
       "description": "",
-      "image_url": "https://external-iad3-2.xx.fbcdn.net/emg1/v/t13/854061608485742757?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQK0Ond9kXh7RuhBharEOaSAa8QkfpLeOd1HljGo_eg7DTp3EpjgU_fU8JaRitYBRWVROP967W6k4Pv3puFXP-Y0pUQdyX0K9QxQtnJAxVApE-_a5PYmoXQhCgUDljCON0DYCxzDNpmlIgFbNpeIt0KO&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-iad3-2.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=RgqT-8Se8UXgMyTCJh26dQ&edm=AOgd6ZUEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQLIkasYqPioA_6oJo7KrMjY6saKD9aEiSA6Kji4MobyKxo94n4XgMWLkCmqjccTuIoxcCIs8gFZeg&_nc_enc=U5OHeRywTITHeZEJ-hg1GFfkO9VUH1N-mvHjU7VNphYrM1SKIYZjrol56KDZspkLeIKV-dBjYs2qi13bQpUqHtf74kxfB8jwicHH7yp4gQFch2g&oh=06_Q3_GASSOkL8r677iYgPxQLCr0irOYEWkogt8gWWTIP7G1FwU&oe=6B18EF4B",
+      "image_url": "https://external-iad6-1.xx.fbcdn.net/emg1/v/t13/854061608485742757?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQK0Ond9kXh7RuhBharEOaSAa8QkfpLeOd1HljGo_eg7DTp3EpjgU_fU8JaRitYBRWVROP967W6k4Pv3puFXP-Y0pUQdyX0K9QxQtnJAxVApE-_a5PYmoXQhCgUDljCON0DYCxzDNpmlIgFbNpeIt0KO&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-iad6-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=5AF_i045C-_o4y8Wrfihmw&edm=AOgd6ZUEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQKqvgP_0GaZQKMMetngU_EOwc5zKZQTmCoB6hTLQHjCOpJde6K_A-mRIvHpFrROHNMBUB9eaBJ80Q&_nc_enc=U_N8d14APOo6hNMLtVYbrJHyJM-3LFJ-A-jVaNUvhw4d8wnQPCGXvQg_Vzb9UiKleb_w4fU3jrgIHUiRKUlq7lHDnQR7hLk_fiJHSbuDM4SA3kw&oh=06_Q3_GAdIyO9CMEUMti2QrDvTtH5MmyzvDlEyY4nvNwVyGy1mh&oe=6B18EF4B",
       "spend": 93.72,
       "impressions": 130671,
       "reach": 101665,
@@ -1639,7 +1639,7 @@
       "title": "📊 ¿Dónde estás perdiendo tus ventas?",
       "body": "📊 ¿Estás invirtiendo en publicidad, pero tus ventas no crecen?\n\nEl problema podría no estar en tus campañas, sino en lo que sucede después de recibir un lead.\n\n🚀 En Xsell te ayudamos a identificar oportunidades perdidas y convertirlas en ventas.",
       "description": "",
-      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t15.5256-10/884381787_1065423916509280_6265903566890884784_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=a_FPkLrKXJwQ7kNvwHuc0Bl&_nc_oc=Adrm8PMeSudTTbXwZArtInoRf_keuCKD3w0_pooeiymhGhsgwHubhRtBLxaZzqRa5bQ&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=AOgd6ZUEAAAA&_nc_gid=RgqT-8Se8UXgMyTCJh26dQ&_nc_tpa=Q5bMBQJ2RR46Mt_DFDNY2j3VUyNun77zEDqYdo8BesFrfLC5gSumF3MI-lkN3TvSZ7LynfS-udU8z7kJCQ&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQVv_uX1qpssjGRqRB9YzTwEbCfF7iqzjR6oeFZ8juewAg&oe=6B1CC8CE",
+      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t15.5256-10/884381787_1065423916509280_6265903566890884784_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=a_FPkLrKXJwQ7kNvwHTgFKx&_nc_oc=Ado0iibUXid8Vfo_U59ILtiJ7qtqgfeC6SRfONO6RpyH0nYfJs_M94DLXk-cWak_MAs&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=AOgd6ZUEAAAA&_nc_gid=5AF_i045C-_o4y8Wrfihmw&_nc_tpa=Q5bMBQLCbMiZFWQR3OuO4kAkjJdYIE2SC-Tx1_V2liYsa2pen98cB7hV7ew-Vm29KrZlR5g1yEuOq-8xwg&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQXl5U0oVVjHqT9m9zzFEYgQ4TgBk73UI3ZAGujL_wkc4g&oe=6B1D010E",
       "spend": 91.16,
       "impressions": 2799,
       "reach": 2030,
@@ -1661,7 +1661,7 @@
       "title": "Tus asesores atienden clientes en el showroom… y los leads de redes y web se quedan esperando. 📱\nCada hora sin respuesta es un cliente que se enfría.\nXsell se encarga de contactarlos por ti, para que tu equipo se enfoque en cerrar.\n👉 Completa el formulario.",
       "body": "¿Cuántos leads que pidieron cotización este mes todavía no reciben una llamada? 🚗\nMientras tus asesores atienden el piso de ventas, esos clientes ya están cotizando en otra concesionaria.\nEn Xsell somos tu fuerza de ventas externa: llamamos, damos seguimiento y agendamos visitas.\n👇 Déjanos tus datos y conversemos.",
       "description": "",
-      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t15.5256-10/845822565_2155826034971037_1409832953518788008_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=0_CipeZO-fcQ7kNvwH1ZpbF&_nc_oc=Adqgu3gNGZyE4Q5fCpeROAFLM0-_YL-IthGfgGwxEYlf7brZLrB9SutCroxavMUgoBE&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=AOgd6ZUEAAAA&_nc_gid=RgqT-8Se8UXgMyTCJh26dQ&_nc_tpa=Q5bMBQJk0ukJtGrjXA-vENEgKP2zPZcQr0l-n3YQDoIfZsyRZLIAb_E4PoUUJQBgQicuQ9ALwCs6J4yMFQ&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQWRGGQAAFNxODTOdIkTjjdGbXuQmIZS16JNE14aBoLBVA&oe=6B1CC122",
+      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t15.5256-10/845822565_2155826034971037_1409832953518788008_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=0_CipeZO-fcQ7kNvwEkW5h-&_nc_oc=AdrERCQDZ3ivvZJnhIvSlb5pl1FsiOS5V8n5VCkga9J7rQbpKMOyiEG_h24ELQyvXs4&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=AOgd6ZUEAAAA&_nc_gid=5AF_i045C-_o4y8Wrfihmw&_nc_tpa=Q5bMBQKE3wTrUMd-M_IQOIdLWAqUxSQaMtwyqcskqPr1En9TznRuDGXWQD9iH4pyzYguFeEwT6Ucn1dc5Q&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQUtWWqxV_XSKx6HLfA4eu3pxWEasDuLwcjBfsnIgEQlLg&oe=6B1CF962",
       "spend": 89.44,
       "impressions": 5155,
       "reach": 3161,
@@ -1683,7 +1683,7 @@
       "title": "Más ventas, sin aumentar tu planilla 📈",
       "body": "¿Tu concesionaria recibe más leads de los que puede atender? Nosotros los contactamos, los calificamos y hasta cerramos la venta por ti. Sin aumentar tu planilla. 🚗",
       "description": "",
-      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t15.5256-10/810813511_1614792896854026_6664731444143501546_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=M-3R3TUKB8kQ7kNvwFI4U-5&_nc_oc=AdrxLMQWbTREvIkpDTzNxeV7gV_diLKwIhvK9jYFekOH1CkKtCuhsCsEJbUSExTlJuo&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AOgd6ZUEAAAA&_nc_gid=RgqT-8Se8UXgMyTCJh26dQ&_nc_tpa=Q5bMBQK3kj4_QyiByXiMY6QYbJLE1pcl--GkSJ_ZeXF2_UrZfyJhk99Yc0djEV1poCuYUKunly6A7sJVOA&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQULJ-qjYMXQkQiabE_2k9g2UEdGZThmNvXTKQcxynnzJA&oe=6B1CC668",
+      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t15.5256-10/810813511_1614792896854026_6664731444143501546_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=M-3R3TUKB8kQ7kNvwHKtcXR&_nc_oc=AdoV9_-ucjYYrnZbTE3p2pPUPHUgf2Q7OqBcu9OXufCIGFlN8GINBwWe-FFRNT2APAY&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AOgd6ZUEAAAA&_nc_gid=5AF_i045C-_o4y8Wrfihmw&_nc_tpa=Q5bMBQIjRYS383Rz_lOth0VzC0L2TfJwNMYmrtVTNRD2QiIfsouyX9Krf8bXxxe6vb77dQIt_aPeXOXwOw&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQVL9TJnpl_IWQ7Fn32WofFx1wP1r4NpQiCaYbUZlawOlQ&oe=6B1CFEA8",
       "spend": 82.89,
       "impressions": 1312,
       "reach": 966,
@@ -1705,7 +1705,7 @@
       "title": "🗓️ Agenda tu diagnóstico gratis",
       "body": "🚗 Xsell es la fuerza de ventas adicional para grupos automotrices: contactamos, perfilamos y entregamos tus leads listos para cerrar. Un cliente pide cotización por tu web y si nadie lo llama a tiempo, compra en otra concesionaria.",
       "description": "",
-      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t15.5256-10/904134993_1462157542757417_4923042443171954209_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=QI7tT7P1t-wQ7kNvwHQ_ARD&_nc_oc=AdplrBge0qaC29T1uuqrArvTdaoMvKV_03M1ehlK6eTI3d8bd4guqtiW4a8SccmcIvg&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AOgd6ZUEAAAA&_nc_gid=RgqT-8Se8UXgMyTCJh26dQ&_nc_tpa=Q5bMBQLEC9G3TnSBcnEmWOuyFngaAT1ly8fl3l3puz6UC8z7GBJhxup4elu_D0yaeYs0-9tPCasvyhoFAA&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQUQh1K8YVQvM8eZMV_zSODqlhqWs34SbwfpfRjzX2nzdw&oe=6B1CD8A5",
+      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t15.5256-10/904134993_1462157542757417_4923042443171954209_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=QI7tT7P1t-wQ7kNvwFNbgMM&_nc_oc=Adr8EdH7kGbIaPnzbI92ZmOpxzYR2RligpHl7-COMdx_5Og03hCTRTYHEYuNKrrISO4&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AOgd6ZUEAAAA&_nc_gid=5AF_i045C-_o4y8Wrfihmw&_nc_tpa=Q5bMBQK7I-U1emkwvnzd0bKk5dZB-LcPFw-U9Qt2lMXz_xYM-GpQSO2eAE5jmmEqdHWXLAkB0uPJIi2WRA&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQXRJxBLZUqVGC8g6qygmRchJQynVohXoNMQeeli18_b4Q&oe=6B1D10E5",
       "spend": 82.78,
       "impressions": 5314,
       "reach": 3145,
@@ -1727,7 +1727,7 @@
       "title": "¿Tus leads se están enfriando?",
       "body": "¿Inviertes en publicidad y te llegan cientos de leads al mes? 🚗\nLa pregunta es: ¿cuántos reciben una llamada a tiempo?\nEn Xsell somos tu fuerza de ventas externa. Llamamos a los leads que tu equipo no alcanza, damos seguimiento y agendamos visitas a tu concesionaria.\n👇 Déjanos tus datos y conversemos.",
       "description": "",
-      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t15.5256-10/843407580_3062635153942349_8108910943578448474_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=b8D2KO6t-b4Q7kNvwH6l2Pv&_nc_oc=AdrTrZsfEfoxPA3ihFDvgUTIc2Mt3x1g4Yach_GPLhfWqklgZaKKMO1NFqSKGrIPsG4&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AOgd6ZUEAAAA&_nc_gid=RgqT-8Se8UXgMyTCJh26dQ&_nc_tpa=Q5bMBQKZXT_eHzM_9TJ6Gx1mocE_06Pse7wn4QUGzQq1EjJzOW7fq8nBwKI4O2jv0Fv25SbQKbFrowcIrw&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQUsHyj1ZejyG7DuhZXWmz7-K3BBjQrm8r9ZUyrPJ02Qzw&oe=6B1CD127",
+      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t15.5256-10/843407580_3062635153942349_8108910943578448474_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=b8D2KO6t-b4Q7kNvwFdai25&_nc_oc=AdpWiZH-Iy4wfi2-Ii5H7YL1lMZPY9UFvjYkzWnZEJSYq4IQ7MxKEUlYNY9_Hl7GkDY&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AOgd6ZUEAAAA&_nc_gid=5AF_i045C-_o4y8Wrfihmw&_nc_tpa=Q5bMBQKwSkdYKIzoNjxiisW_T_55CgvrqZchxi2HvpBFPrMWqPvKIsTc3m5L_-jSupA9KWgpcIhcZiGW3g&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQW7urtCttkKYqfcvqEq2FUv0Vs9v5AJ4xFauSyogRefow&oe=6B1D0967",
       "spend": 76.72,
       "impressions": 3576,
       "reach": 2055,
@@ -1749,7 +1749,7 @@
       "title": "📈 Descubre tu flujo comercial",
       "body": "🏢 Xsell es la fuerza de ventas adicional para inmobiliarias: contactamos, perfilamos y entregamos tus leads listos para cerrar. Lucía escribió un sábado por la noche preguntando por un departamento; si nadie la contacta a tiempo, el miércoles ya separó en otro proyecto.",
       "description": "",
-      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t15.5256-10/900131270_1146241598158024_252214455490544219_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=pu-64isCDa0Q7kNvwHWeYgp&_nc_oc=AdrriP1yX7jFMtqFxezPdVLP352rLepJdzoqg6FFQh5FbtGRg03PPesKlWlV7-ljjJA&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AOgd6ZUEAAAA&_nc_gid=RgqT-8Se8UXgMyTCJh26dQ&_nc_tpa=Q5bMBQJCH3JhNtwtq_28DofR7M7buhCcWKC2qxJSd5iPjLz3NjI5FgL0zm0UaKjsKPCKc8UbZB1GDrtBZA&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQWpGoRAZ3P0OdF2ONmDbGMEkeid_-M3qtHEPNGtexSDIw&oe=6B1CC44A",
+      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t15.5256-10/900131270_1146241598158024_252214455490544219_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=pu-64isCDa0Q7kNvwHFhftY&_nc_oc=AdrW0MhaSMuAd0oHgDFRw3Q9sMQLUQ3rg6-TfRyChdcpCwkTLO7KBUfjhYVD3CEsWE0&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AOgd6ZUEAAAA&_nc_gid=5AF_i045C-_o4y8Wrfihmw&_nc_tpa=Q5bMBQJ0pqi9mk-GxDKQa_qT1pGlisZTUGawwdSRDv_j3YU0UU2L7KG34XXHHOxgtIudnNeQzWigauWX9g&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQW3Qnj-tVA7A0TFmaSxywfADb6ODJIUGUJ8H0vvjAE5wQ&oe=6B1CFC8A",
       "spend": 67.26,
       "impressions": 3008,
       "reach": 2120,
@@ -1771,7 +1771,7 @@
       "title": "",
       "body": "¿Sabes por qué se te caen propuestas que iban bien encaminadas? No es el precio. Es lo que dices (o no dices) después de enviarla.\n\nHay frases de seguimiento que matan la venta sin que te des cuenta, y otras que la mantienen viva. Te dejamos 4 cambios directos: qué no decir y qué decir en su lugar.\n\nGuárdalo antes de tu próximo seguimiento. 👉 Desliza.\n\n📌 Guarda este post · 🔁 Compártelo con tu equipo comercial\n\n#VentasB2B #Xsell #SeguimientoComercial #TécnicasDeVenta #CierreDeVentas #EquipoComercial #Perú",
       "description": "",
-      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/749269003_122112086025384130_3786240226744273439_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=f2r7pE4n5XkQ7kNvwG5Sc6a&_nc_oc=Adoqe5DsGcGnVOsRJ8xwfU7a5ZaXKYlYhBu8Ua9Yqdp7bi-4aufyWxfvnD_d88XMlA0&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=AOgd6ZUEAAAA&_nc_gid=RgqT-8Se8UXgMyTCJh26dQ&_nc_tpa=Q5bMBQKLy7sc7nUdBhZoPnc9sMxzFA_ypi8SK3PB8_LWQRI0sUXkP8KvLIXDV0U3_XiXuyw86pwpq769CA&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=8c4ec0&_nc_sid=58080a&oh=00_AQU-oangGl8IlZVb_taKZP_HhJF-KcMEbQxlfztIFjq0bg&oe=6B1CB47F",
+      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/749269003_122112086025384130_3786240226744273439_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=f2r7pE4n5XkQ7kNvwGHIYAg&_nc_oc=Adpf85fpzFXql8CDHa_tZ1W_ijkAx1ZmboYO5wxeb-tKfTN9o6cTLKEh1gA6ReNk564&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=AOgd6ZUEAAAA&_nc_gid=5AF_i045C-_o4y8Wrfihmw&_nc_tpa=Q5bMBQLSnqwEj7du84_JNNCpVQZRwhNJva1MWkCsvrsUuSeWaHSpvKUlXq0J12XsSmq3kFlqp12a4dWiBw&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=8c4ec0&_nc_sid=58080a&oh=00_AQUxBEjiGduC6tmc0nhJkL-4YsOpE_Sx6zEv1EahgpGaXw&oe=6B1CECBF",
       "spend": 65.7,
       "impressions": 112114,
       "reach": 98676,
@@ -1793,7 +1793,7 @@
       "title": "¿Tus leads siguen sin llamada?",
       "body": "¿Cuántos leads que pidieron cotización este mes todavía no reciben una llamada? 🚗\nMientras tus asesores atienden el piso de ventas, esos clientes ya están cotizando en otra concesionaria.\nEn Xsell somos tu fuerza de ventas externa: llamamos, damos seguimiento y agendamos visitas.\n👇 Déjanos tus datos y conversemos.",
       "description": "",
-      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t15.5256-10/845822565_2155826034971037_1409832953518788008_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=0_CipeZO-fcQ7kNvwH1ZpbF&_nc_oc=Adqgu3gNGZyE4Q5fCpeROAFLM0-_YL-IthGfgGwxEYlf7brZLrB9SutCroxavMUgoBE&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=AOgd6ZUEAAAA&_nc_gid=RgqT-8Se8UXgMyTCJh26dQ&_nc_tpa=Q5bMBQJQBVFWIYr97xOqVBwVHLlWo_qHBaw5oDnyA8eQkpebBzJ5sMj7Nlv5rAD0J0dhSprJqr8yKN_NYg&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQVL1OEqTdkyP57A6RfpjP14_fgOxHYrRONwz5lyr3l-AA&oe=6B1CC122",
+      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t15.5256-10/845822565_2155826034971037_1409832953518788008_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=0_CipeZO-fcQ7kNvwEkW5h-&_nc_oc=AdrERCQDZ3ivvZJnhIvSlb5pl1FsiOS5V8n5VCkga9J7rQbpKMOyiEG_h24ELQyvXs4&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=AOgd6ZUEAAAA&_nc_gid=5AF_i045C-_o4y8Wrfihmw&_nc_tpa=Q5bMBQJ_ET4qKnLJ4aBbdnOkA5xhY326jK0CafngCvdLOe5uxPN4BN5zUpQuXihrmaa4LUdGqKPVCI87PA&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQVyPFz9AVhz0qfFwfviuOb_WX1noO2wnbNlhOkVtxedAg&oe=6B1CF962",
       "spend": 64.58,
       "impressions": 4008,
       "reach": 2690,
@@ -1815,7 +1815,7 @@
       "title": "¿Tus leads siguen sin llamada?",
       "body": "¿Cuántos leads que pidieron cotización este mes todavía no reciben una llamada? 🚗\nMientras tus asesores atienden el piso de ventas, esos clientes ya están cotizando en otra concesionaria.\nEn Xsell somos tu fuerza de ventas externa: llamamos, damos seguimiento y agendamos visitas.\n👇 Déjanos tus datos y conversemos.",
       "description": "",
-      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t15.5256-10/845822565_2155826034971037_1409832953518788008_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=0_CipeZO-fcQ7kNvwH1ZpbF&_nc_oc=Adqgu3gNGZyE4Q5fCpeROAFLM0-_YL-IthGfgGwxEYlf7brZLrB9SutCroxavMUgoBE&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=AOgd6ZUEAAAA&_nc_gid=RgqT-8Se8UXgMyTCJh26dQ&_nc_tpa=Q5bMBQJ7p2HlnNienwBnlUDjw7cfmhUlE36j5r-QbEfXrE8NLVb8yxM-aB-xw1vcLS6mXoaqH-R2uis8aA&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQXPGzVDkVQKY0trSCu3wzdAtVByFPI_3YOcv4Wu5u56qg&oe=6B1CC122",
+      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t15.5256-10/845822565_2155826034971037_1409832953518788008_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=0_CipeZO-fcQ7kNvwEkW5h-&_nc_oc=AdrERCQDZ3ivvZJnhIvSlb5pl1FsiOS5V8n5VCkga9J7rQbpKMOyiEG_h24ELQyvXs4&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=AOgd6ZUEAAAA&_nc_gid=5AF_i045C-_o4y8Wrfihmw&_nc_tpa=Q5bMBQKutZKOLnxZya1LcI3wvYRyE5LQ954LPiU_vnu8SPfYfGJxaFCkeLxs7NmHY2IF_qu4w7iGEhAphQ&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQVYBX8atz1Is1TFQfr03U-g7Sq2xyf0qFBZqcnd1WYJAA&oe=6B1CF962",
       "spend": 44.11,
       "impressions": 1538,
       "reach": 1178,
@@ -1859,7 +1859,7 @@
       "title": "⏱️ El tiempo cierra ventas",
       "body": "⏱️ Cada minuto sin responder a un lead reduce tu probabilidad de cerrarlo. En Xsell te ayudamos a cerrar esos leads antes de que se enfríen.",
       "description": "",
-      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t15.5256-10/792089336_1940479473298012_3135761201395180416_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=bxKMYDuE8aMQ7kNvwHaY7u5&_nc_oc=Adql4TNKZqNbRetnaBPzltB0AUavLezqL5-_uvWyWV2i9CfsvxP1jMswQgSVoGy7KrM&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AOgd6ZUEAAAA&_nc_gid=RgqT-8Se8UXgMyTCJh26dQ&_nc_tpa=Q5bMBQJb_0iaRW3CLayK8gTlZw4SM06dRRaIFKHJ1Ysocrdu11dOaDUWHo96_Nud9xJxbcfp-VO4DE5v1w&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQUnnmsTlz9a2T-97-vDc5HcljvI7ykPuUmDze8KLWiRlw&oe=6B1CCDF4",
+      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t15.5256-10/792089336_1940479473298012_3135761201395180416_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=bxKMYDuE8aMQ7kNvwHoFYb1&_nc_oc=AdqvjdVXJVGy781NKSg6Mq7snYrHQPYC2DySByyvkybdfMM_OduHIQNQOIjon8ZX8NQ&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AOgd6ZUEAAAA&_nc_gid=5AF_i045C-_o4y8Wrfihmw&_nc_tpa=Q5bMBQJKsxwCVE92WqxFirUwXM3jh7J-8asUJ9v8G50OHGZRfETcB_En4Zn2Nm4lvPBRN8QXkHxvBb7rRw&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQX-v0KdbvuZkVZwLT5mJ1Z22jyiSOh8wf3EdOk5q0ujrA&oe=6B1D0634",
       "spend": 28.62,
       "impressions": 693,
       "reach": 538,
@@ -1881,7 +1881,7 @@
       "title": "",
       "body": "¿Sabes qué significa tu CAC, tu LTV o tu Pipeline? Muchos negocios manejan estos números en sus reportes sin entender realmente qué significan ni qué decisión deberían tomar con ellos.\n\nEn este carrusel te explicamos términos clave de venta B2B de forma simple, sin tecnicismos, para que sepas qué está pasando de verdad con tus números comerciales.\n\nGuárdalo y comparte con tu equipo. 👉\n#VentasB2B #Xsell",
       "description": "",
-      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/758554244_122116253883384130_7209445518710716707_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=R_trO7un140Q7kNvwGbmB1V&_nc_oc=AdocBUxdhabptYxRvpx7VK4_63Bd_1sV6ruWdvT2IVsuM_kVuUybfqRCCriiWB2ZImc&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AOgd6ZUEAAAA&_nc_gid=RgqT-8Se8UXgMyTCJh26dQ&_nc_tpa=Q5bMBQIdaZtXGPFQ2SVvnwqEfixHmzMsgjfnZBPMc-L-I1ob9OobTRitYkoZHHJbB49JBzWlbmc6gjc1VQ&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=8c4ec0&_nc_sid=58080a&oh=00_AQVNDam3itJOQv9Tl8WZ4YEoHVVUoz5anjmeDZxWEbJKUg&oe=6B1CAF47",
+      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/758554244_122116253883384130_7209445518710716707_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=R_trO7un140Q7kNvwEoMEeD&_nc_oc=Adqa9uhUuh4gwAKlvIOkS8DbsmRY1miFpkCsSMltoPmQx5HVxJDyYav5DXsPKR00cwI&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AOgd6ZUEAAAA&_nc_gid=5AF_i045C-_o4y8Wrfihmw&_nc_tpa=Q5bMBQI6ZXPCgkuEPBuFSSU0ag4fTrgBybSW0UGIu1Xfc_-p_UA2P4MCudSQx93a_ueb6RAsbL2Qu4wEww&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=8c4ec0&_nc_sid=58080a&oh=00_AQXy_jad9E6URjLfu87gA29Tp1f_PnGZom1l3PD3nHjddQ&oe=6B1CE787",
       "spend": 27.51,
       "impressions": 48550,
       "reach": 43784,
@@ -1903,7 +1903,7 @@
       "title": "¿Tus leads se están enfriando?",
       "body": "¿Inviertes en publicidad y te llegan cientos de leads al mes? 🚗\nLa pregunta es: ¿cuántos reciben una llamada a tiempo?\nEn Xsell somos tu fuerza de ventas externa. Llamamos a los leads que tu equipo no alcanza, damos seguimiento y agendamos visitas a tu concesionaria.\n👇 Déjanos tus datos y conversemos.",
       "description": "",
-      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t15.5256-10/843407580_3062635153942349_8108910943578448474_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=b8D2KO6t-b4Q7kNvwH6l2Pv&_nc_oc=AdrTrZsfEfoxPA3ihFDvgUTIc2Mt3x1g4Yach_GPLhfWqklgZaKKMO1NFqSKGrIPsG4&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AOgd6ZUEAAAA&_nc_gid=RgqT-8Se8UXgMyTCJh26dQ&_nc_tpa=Q5bMBQLfP2Cu-iWFdKyxKaImiQNDyzG73LR3FLDvgH7qGoR-G2rjsss6CfHnaUwKi78jFQRubq3rFObyIA&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQW3zP8_4mbiyF1GwwGe_hfXlM8_WsIfYYqVmIfmAoy17Q&oe=6B1CD127",
+      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t15.5256-10/843407580_3062635153942349_8108910943578448474_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=b8D2KO6t-b4Q7kNvwFdai25&_nc_oc=AdpWiZH-Iy4wfi2-Ii5H7YL1lMZPY9UFvjYkzWnZEJSYq4IQ7MxKEUlYNY9_Hl7GkDY&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AOgd6ZUEAAAA&_nc_gid=5AF_i045C-_o4y8Wrfihmw&_nc_tpa=Q5bMBQLXvG3_G1AZXbIBGXcj3YTH-xNb4_q-7WVdHevRJQGaT3oJAMKcKz6FdUgWD641CfzqmKPw6t4wqA&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQXHQ561AMzGeNYtv7bHdOnLl83ws4k9_kZy8zNTF4ELUw&oe=6B1D0967",
       "spend": 24.44,
       "impressions": 871,
       "reach": 665,
@@ -1925,7 +1925,7 @@
       "title": "📊 Tu equipo no da abasto",
       "body": "📊 Más leads no significa más ventas si tu equipo no da abasto. En Xsell te ayudamos a cerrar esas ventas con la estrategia y el equipo comercial que te falta.",
       "description": "",
-      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t45.1600-4/779976724_122262032528105281_6589079236808904190_n.png?stp=dst-jpg_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=ff4730&_nc_ohc=fQ-Mmve9lMwQ7kNvwG5FWfS&_nc_oc=AdpQ9Ib45WMPV9KTTMNrb2vrWhMriDnDmg0_T1a2_WGPMX2f3r9SvcfYtLqqlCUFRq8&_nc_zt=1&_nc_ht=scontent-iad3-1.xx&edm=AOgd6ZUEAAAA&_nc_gid=RgqT-8Se8UXgMyTCJh26dQ&_nc_tpa=Q5bMBQJ81nooDEsf1r4zlj_OeGjnbtk-ZXd-zv2D-iEhXt0MJCQav3xzR_cL6FOfO99DSVpWUCKi9PPqQw&oh=00_AQUbfz0am9Hqxk8_4m7NnkV13fu3bQOn6FUdVLR3hKqX6w&oe=6B1CE6AA",
+      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t45.1600-4/779976724_122262032528105281_6589079236808904190_n.png?stp=dst-jpg_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=ff4730&_nc_ohc=fQ-Mmve9lMwQ7kNvwGmwbBH&_nc_oc=AdoClqlffivw4fquFVWVifXkzHTnOE6mQf9Sy7hCU9-K-rJ9Op4e5V7RWz2qC_cIMy4&_nc_zt=1&_nc_ht=scontent-iad3-1.xx&edm=AOgd6ZUEAAAA&_nc_gid=5AF_i045C-_o4y8Wrfihmw&_nc_tpa=Q5bMBQK-pl3Tdjgqs8u2TVwaVCbrvx3Ne9u5mligjJnXodAJ4wT8Vw9TQInsqJPoV6-AF76kUA2eE5XoRA&oh=00_AQWs5ziNxRch4iFFohGbRSRxH1J-niLqxw3HfbuIirQ89w&oe=6B1CE6AA",
       "spend": 24.18,
       "impressions": 645,
       "reach": 386,
@@ -1947,7 +1947,7 @@
       "title": "¿Tus leads se están enfriando?",
       "body": "¿Inviertes en publicidad y te llegan cientos de leads al mes? 🚗\nLa pregunta es: ¿cuántos reciben una llamada a tiempo?\nEn Xsell somos tu fuerza de ventas externa. Llamamos a los leads que tu equipo no alcanza, damos seguimiento y agendamos visitas a tu concesionaria.\n👇 Déjanos tus datos y conversemos.",
       "description": "",
-      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t15.5256-10/843407580_3062635153942349_8108910943578448474_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=b8D2KO6t-b4Q7kNvwH6l2Pv&_nc_oc=AdrTrZsfEfoxPA3ihFDvgUTIc2Mt3x1g4Yach_GPLhfWqklgZaKKMO1NFqSKGrIPsG4&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AOgd6ZUEAAAA&_nc_gid=RgqT-8Se8UXgMyTCJh26dQ&_nc_tpa=Q5bMBQI81qs8IwRbodWKerYCpXhxbNlbkWLwgbuWG0V63B6PT85gRcyVvvC61-Ua0SL3tBclg6GiPE4YoA&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQUY2RheDysxnuAW4AitUX9oHcjUWpcP4VX-7N35EPfu9g&oe=6B1CD127",
+      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t15.5256-10/843407580_3062635153942349_8108910943578448474_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=b8D2KO6t-b4Q7kNvwFdai25&_nc_oc=AdpWiZH-Iy4wfi2-Ii5H7YL1lMZPY9UFvjYkzWnZEJSYq4IQ7MxKEUlYNY9_Hl7GkDY&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AOgd6ZUEAAAA&_nc_gid=5AF_i045C-_o4y8Wrfihmw&_nc_tpa=Q5bMBQJcdPsTJFC9HP7J4Y20FTHo_FFPjxHbm7kAixMEb4eFcHf3tPlNKOljoTjp0xG3MuT0ce6yemg1mg&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQXBbMGAsT143Zzpz7iEUU3NGwWeMMu3euBdygPjfbE3qg&oe=6B1D0967",
       "spend": 5.74,
       "impressions": 172,
       "reach": 145,
@@ -1969,7 +1969,7 @@
       "title": "Más ventas, sin aumentar tu planilla 📈",
       "body": "¿Tu concesionaria recibe más leads de los que puede atender? Nosotros los contactamos, los calificamos y hasta cerramos la venta por ti. Sin aumentar tu planilla. 🚗",
       "description": "",
-      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t15.5256-10/832593202_1479121920935163_4404340123173592418_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=37dIPnHOoGsQ7kNvwE6Y-hN&_nc_oc=AdqAd44MZ5EZEvmRfzMJLmfMlS7UTlER9xjptnlBJ3TtuytsbsMnWvRdV-k5cYT5Jyc&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=AOgd6ZUEAAAA&_nc_gid=RgqT-8Se8UXgMyTCJh26dQ&_nc_tpa=Q5bMBQIJYb7DKxPNTjgl8SLnI31bR2wvzHT7p-S0LZl8MKzP1IK4jxZxeh8ZQyikoYPTz96klSnq5-KowA&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=d2b52d&_nc_sid=58080a&oh=00_AQUfT_1m6wOxpQCTo2vhwxr_L-Uzb_mWZa9aK1FQWIpOSA&oe=6B1CE2D5",
+      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t15.5256-10/832593202_1479121920935163_4404340123173592418_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=37dIPnHOoGsQ7kNvwGH9Z9z&_nc_oc=Ado_Urt91_m1S2850ijuhoa_YR6Vrkz1JDwhpfZdibOaPnwViOk9VQ_AyTIg5a19n1I&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=AOgd6ZUEAAAA&_nc_gid=5AF_i045C-_o4y8Wrfihmw&_nc_tpa=Q5bMBQLB4tgJc95Ozo4T494Rd1bIbEGgWCHnvz479kAhNPonJfw_j8IIttGBmnwdYGpak3mVadrdIO3MGg&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=d2b52d&_nc_sid=58080a&oh=00_AQWdag6LABp5p351G_faiTMuAUiFlAEej0ASRuhSjuWgeg&oe=6B1CE2D5",
       "spend": 3.19,
       "impressions": 102,
       "reach": 93,
@@ -1991,7 +1991,7 @@
       "title": "¿Cuántos Clientes pierdes al mes? 📉",
       "body": "El cliete  ya vio el auto, tiene la inicial y quiere comprar esta semana 🚗. Lo atendió el asesor equivocado, con la respuesta equivocada. Así se pierden tus mejores leads.",
       "description": "",
-      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t15.5256-10/895922300_1597784042034043_2406962528014475684_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=dw3EXfHN9CcQ7kNvwFuMY3r&_nc_oc=AdqjhlpdAv7RIykmdwKPkqd7QskLmX99QUCH7irfMNaSBJZiTpsium7A0ATFibNy0j8&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=AOgd6ZUEAAAA&_nc_gid=RgqT-8Se8UXgMyTCJh26dQ&_nc_tpa=Q5bMBQLy2EtteaRT7lxK81NMx0u4WoxlPTBXsJsF0Zg6_amF7eLffvzICi7sUQzD_oLtbMReIc3iR1qmkA&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQVRjFQ_YpJJyw3eDk4j9JI8SlifL477ugSOtD1_otn9pA&oe=6B1CD572",
+      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t15.5256-10/895922300_1597784042034043_2406962528014475684_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=dw3EXfHN9CcQ7kNvwFtzfh9&_nc_oc=AdoHKxb0usG64rwWFHtSiJ96-48UtZ-lV_Gnhl5e9QSrN8aFHTDGng4YXvV5SGVYuJY&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=AOgd6ZUEAAAA&_nc_gid=5AF_i045C-_o4y8Wrfihmw&_nc_tpa=Q5bMBQJIHyc_cLkLjJGffPg4dphouzVUkloE4o7xedj9ICRFB_5Qj1Sla25r-pAgGzdesMEhUg4DJVW-fw&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQUXlHSh53wlEOn-IXM500ByZXQJEcvc9Rg9Fw0VuW9faw&oe=6B1D0DB2",
       "spend": 2.42,
       "impressions": 109,
       "reach": 85,
@@ -2013,7 +2013,7 @@
       "title": "Xsell",
       "body": "No le des solo las gracias. Dale la razón. \n\nDespués de comprar, tu cliente necesita sentir que:\n\n✅ Eligió correctamente.\n✅ Su inversión tiene sentido.\n✅ Tomó una decisión inteligente.\n\nLa venta termina cuando cobras. La fidelización comienza cuando confirmas su elección.\n\n¿Tu comunicación genera esa seguridad?\n\n#AgenciaDeVentas #Clientes #Fidelización #ExperienciaDelCliente #EstrategiaDeVentas #Xsell",
       "description": "",
-      "image_url": "https://external-iad3-2.xx.fbcdn.net/emg1/v/t13/11845454420777736397?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQK6CdJvGSDvK9jWp2VG4nhrjhqIcvmD61HuljKM2Y_HOenWjYvTycup053glW9-vGtczpSnbogs1vVSziat4DAv6I75FIBWd2apCxb3-w-I91X4WS5t4BlunuiA35v9D1ax8qZL5KmeUV3Ov2fGoKJz&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-iad3-2.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=RgqT-8Se8UXgMyTCJh26dQ&edm=AOgd6ZUEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQKJoU0BoFnRxr3lHYix1wDQhgp_9PEscSVfcEV43VbkWfM5UInTJ6SGODLcnKxBdIgk1LF7czGwcQ&_nc_enc=U-fuEf4FuWeo9t7708ojEgAj3ty3jLPTLPXRZtNPTUKx29GMUdlOrSQ_Pn46SlEd1ak4dgvBmNxRb_gY4x2IQ-3KbqPK-weMX10QTng4Ae6oPK4&oh=06_Q3_GAZuhJyotK07P-DkKAWDMivkNjQ9q0kmCfJ8yUZmF6XIz&oe=6B18CCB1",
+      "image_url": "https://external-iad6-1.xx.fbcdn.net/emg1/v/t13/11845454420777736397?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQK6CdJvGSDvK9jWp2VG4nhrjhqIcvmD61HuljKM2Y_HOenWjYvTycup053glW9-vGtczpSnbogs1vVSziat4DAv6I75FIBWd2apCxb3-w-I91X4WS5t4BlunuiA35v9D1ax8qZL5KmeUV3Ov2fGoKJz&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-iad6-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=5AF_i045C-_o4y8Wrfihmw&edm=AOgd6ZUEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQI6_MDZy1Xva2UD60znbaFNF_-bdVEX0C_pVheMrRm_AEw0tpnlM2uqjhd_8V8-lOPP38vVQclUzg&_nc_enc=U--pe0FmSXrjhG3rZXODc_eZue79h6bf1h2rMh-e8RT9SlcvuMNmFGJoGlihxswSvzaNUX0Y8dtZ3D8jpgs9Pryrt9C6ZvQBQ0HyqylwYiZ_z4I&oh=06_Q3_GAZy3smd2hkL_f8f1SFH1CDxB77eeN5zZULg_HcN6oQg2&oe=6B1904F1",
       "spend": 1.97,
       "impressions": 3080,
       "reach": 2988,
@@ -2035,7 +2035,7 @@
       "title": "🚗 Xsell es la fuerza de ventas adicional para concesionarias: contactamos, perfilamos y entregamos tus leads listos para cerrar. Mariana dejó sus datos un lunes buscando una SUV; sin seguimiento a tiempo, se enfría y compra en otra concesionaria.",
       "body": "🚗 Xsell es la fuerza de ventas adicional para concesionarias: contactamos, perfilamos y entregamos tus leads listos para cerrar. Mariana dejó sus datos un lunes buscando una SUV; sin seguimiento a tiempo, se enfría y compra en otra concesionaria.",
       "description": "",
-      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t15.5256-10/899655844_2251091615840176_7995799359404310511_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=GSX3SLnBM6oQ7kNvwGMoKfK&_nc_oc=AdqnaNbUsxle9t-P74Eyk1-1Jf-f8XCWAzkI_Rrv3aTuq4pnX4Or5uNXVfyQtPd-864&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=AOgd6ZUEAAAA&_nc_gid=RgqT-8Se8UXgMyTCJh26dQ&_nc_tpa=Q5bMBQKO5RnPT3Ojb5JenBbrt2-_3gjR4pEWbW2nx7uHcJt7KdpQHDxeXU6bdhl8feGc6ZFQF58AKZ0cug&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQXN7ksYNHHeQBuDxZKzK-uoCA_PIlUQ4nPZp4_moKSgCA&oe=6B1CDC22",
+      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t15.5256-10/899655844_2251091615840176_7995799359404310511_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=GSX3SLnBM6oQ7kNvwFusfgt&_nc_oc=AdoUORk2TGjQDyujZ9-_lP72lJtJlEYB6xQPKax6YdkrIeXs5eQJtcsMnEwA2dXeQRE&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=AOgd6ZUEAAAA&_nc_gid=5AF_i045C-_o4y8Wrfihmw&_nc_tpa=Q5bMBQLf3pC_GxwxdAnek-txg9ZpLHavmqtE4e9fDAGRcFoYWzglv8cvm7D5WONfmpk30XTVQHzlktcyng&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQUkcLkN_KeYEeO5f9OP-qq0myP3z7V_waC58md1cVSTGQ&oe=6B1D1462",
       "spend": 1.18,
       "impressions": 72,
       "reach": 59,
@@ -2057,7 +2057,7 @@
       "title": "Xsell",
       "body": "¿Le hablas igual a un Boomer que a un Gen Z? Ahí está el problema.\n\nCada generación decide distinto: unos necesitan confianza, otros necesitan velocidad, otros necesitan que seas real. Si tu discurso de venta es el mismo para todos, le estás fallando a la mayoría.\n\nTe dejamos qué valora cada generación y cómo venderle \nSin genéricos, sin adivinar.\n\nGuárdalo, te va a servir más de una vez. 👉 Desliza.\n\n📌 Guarda este post · 🔁 Compártelo con tu equipo comercial\n\n#VentasB2B #Xsell #EstrategiaComercial #MarketingGeneracional #GenX #GenZ #Millennials #EquipoDeVentas #Perú",
       "description": "",
-      "image_url": "https://external-iad3-2.xx.fbcdn.net/emg1/v/t13/5581154552171249857?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQLKZtf5XWNv3ROlXcFW7HGFITz8clh_Vigir0qVQww8oXBR7VRhgzhDTZTV19JztmloG9Tr_9BQ9Rbub8ccIyq8hNSKdlSB6bYPEcLLJASterQcsU8n2GeQYDIibBVINOXur7RTBBOievCVTck1h_HP&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-iad3-2.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=RgqT-8Se8UXgMyTCJh26dQ&edm=AOgd6ZUEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQKxUcm4bgJ_vNjTRTSfchvogDn9l6wos92sLZsVbLjgWZPpNLA8yoQ2BSTjFux1iIVOp7D2DnNCQw&_nc_enc=U_53tMQQTpyn0opks9TUVOeXchFhp_V3TOvCJ7RsJ2zRhTojmAIAkauUDWErANKUIV95M79Kz7dlmAHSKyMgEp2Y9n3TMENoIJjrd3k6F9YxPz8&oh=06_Q3_GASaqh-Kv__CZ2JhvWIbfxy0j0t_9dUA6n94SvXQzzlMK&oe=6B18E47C",
+      "image_url": "https://external-iad6-1.xx.fbcdn.net/emg1/v/t13/5581154552171249857?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQLKZtf5XWNv3ROlXcFW7HGFITz8clh_Vigir0qVQww8oXBR7VRhgzhDTZTV19JztmloG9Tr_9BQ9Rbub8ccIyq8hNSKdlSB6bYPEcLLJASterQcsU8n2GeQYDIibBVINOXur7RTBBOievCVTck1h_HP&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-iad6-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=5AF_i045C-_o4y8Wrfihmw&edm=AOgd6ZUEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQJ4wS5BpaiPag3rMmIAl3ggTELi7mT9n0rlp8XHz1WOa2T2NX9HIgaQZ4ajEasAxLP5FaKzBDPuQA&_nc_enc=U2XRUY6rXTuPQ4ve8hYQ-6bz4PjxhVMBndKPfxsnvXHEEWOQ3wKUZ-iMBzWk8mVyZ4AbFN9Hq5FjPyTl2UDe1j_uhFB-DIaN2kdU76fF23CrBgY&oh=06_Q3_GAb_xHgFeCCG1x7tLxgA2iwQdxwUG3KlLetTw2woEgHk-&oe=6B191CBC",
       "spend": 0.79,
       "impressions": 1333,
       "reach": 1307,
@@ -2079,7 +2079,7 @@
       "title": "¿Dónde se te están perdiendo las ventas? 📉",
       "body": "Tu mejor asesora está con un cliente en el showroom 🛍️, y el teléfono no para de vibrar. Cuando por fin revisa, esos leads ya le escribieron a otra marca. En XSELL respondemos por ti, apenas escriben.",
       "description": "",
-      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t15.5256-10/897705424_1120197377593786_5735071783557171004_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=EicP5UxLk_YQ7kNvwFOyigH&_nc_oc=Adq3NU63LXBl2j338N-zshbCYHLKfudfzireUDcNlsXB7pH7A7vtp8XupB45SbraejA&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=AOgd6ZUEAAAA&_nc_gid=RgqT-8Se8UXgMyTCJh26dQ&_nc_tpa=Q5bMBQLhq6DPSsnE-cVsHHoYm2v8v1WGnZSq7N8yw0QEylZSz1faC6Pd6TwLfOULZcujfV9Njo24-Bjgfg&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQWn9qnU2Raqe-oHspwi-tiHckjre-5P5xKVlp9i2Z9HPw&oe=6B1CDF93",
+      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t15.5256-10/897705424_1120197377593786_5735071783557171004_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=EicP5UxLk_YQ7kNvwGdGQS7&_nc_oc=AdoSo0f17aj2n7VKPLtkV0H5f-nG1ncr79otqiQ0Wc1hokX19FeHTpmpXTSBnH9mYgE&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=AOgd6ZUEAAAA&_nc_gid=5AF_i045C-_o4y8Wrfihmw&_nc_tpa=Q5bMBQKGR5Gx1dAGgTqsGC4GstHkvQUscRS3y9TJoQ4r3N0tKRNZ7kiuzaxcB-8W1f-AsPKlziHRqch0Kg&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQXL125KGO_SJ1IunKSLK5ECK9WI5qfJC3h_JyUY-w3Tkg&oe=6B1CDF93",
       "spend": 0.43,
       "impressions": 3,
       "reach": 3,
@@ -2101,7 +2101,7 @@
       "title": "",
       "body": "En Xsell estudiamos todo tu flujo comercial para encontrar el problema y darte la solución, escríbenos y realiza tu diagnóstico gratis 💼#xsell #agenciadeventas",
       "description": "",
-      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t51.82787-10/910887832_18096914465495822_8776091818404018268_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=Ak4Ulayy4aoQ7kNvwG24QD9&_nc_oc=AdodeWC6IVKjHPLckVc6VoMQGda9BnwrRle_HFYu2f2hEnTeHB3V8WeyiUrsymluRn4&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=AOgd6ZUEAAAA&_nc_gid=RgqT-8Se8UXgMyTCJh26dQ&_nc_tpa=Q5bMBQJjVHngbba2oJuxSmJD1lm4vzXuagDKjBVO0ObTITy1ZE2DMCXsU4mSljFUSMSHQTtg0e-DaTXY0g&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQUkN54kKuCof9iZg8-B1VWSe3NTS-6lt73Ianr95qeyhQ&oe=6B1CC5E6",
+      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t51.82787-10/910887832_18096914465495822_8776091818404018268_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=Ak4Ulayy4aoQ7kNvwHwjT7x&_nc_oc=AdqQOFFsSfMK2j7TM4jUiwfhgVFTpWmxlZvojlNdlbbhfWiJEUYufPAZmgE3zCSPVBY&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=AOgd6ZUEAAAA&_nc_gid=5AF_i045C-_o4y8Wrfihmw&_nc_tpa=Q5bMBQKosZs-pIuY32Qks63XqIAXjBlBW0uv3fQU53UfaSFpuSJ3RFgrGbwL4pddjMVf6RqsepWuYy-kDg&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQW27tLxxVf31CioDPS0rWf7ZS8sh97F4ZPtSX1EIpTPAQ&oe=6B1CFE26",
       "spend": 0.05,
       "impressions": 3,
       "reach": 2,
@@ -2123,7 +2123,7 @@
       "title": "📈 Descubre tu flujo comercial",
       "body": "🛍️ Xsell es la fuerza de ventas adicional para tiendas con ecommerce y tienda física: respondemos mensajes, seguimos carritos abandonados y cerramos la venta por ti. Un cliente escribe por Instagram preguntando por un producto, y si nadie responde, se va a otra tienda.",
       "description": "",
-      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t15.5256-10/901295939_1904269967399842_2117115593528903256_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=ju65-bZJn30Q7kNvwEXj_LV&_nc_oc=AdoEZLkBfvy2h9qCZtB7w-JyYcooR8zxFp9kxvLjtAhdNx2tJZOO2nhEeeNU4dslLeE&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=AOgd6ZUEAAAA&_nc_gid=RgqT-8Se8UXgMyTCJh26dQ&_nc_tpa=Q5bMBQKY1gO6lOW5xUVWLrKI_8YHChjAONwafqaSwYGq_OCP2ys-akBD1cdsg41Jky749c63o9-DcK1lxw&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQUsSMtPPJjbXJDjHEA1l8_gwi9d8n6ldBtxyI1NvcqQeQ&oe=6B1CCD5A",
+      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t15.5256-10/901295939_1904269967399842_2117115593528903256_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=ju65-bZJn30Q7kNvwGvx3YT&_nc_oc=AdrHD0muk-Y0jRgrCRyikX1TGH2SyC6NqgNztxhcotbSVlyIqCM3vuClfainZI0-RiM&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=AOgd6ZUEAAAA&_nc_gid=5AF_i045C-_o4y8Wrfihmw&_nc_tpa=Q5bMBQITIogaN9SsTMFiQukxmw_DNoUqkE1n5mkbza2TIldrjK-I0VExXiSJHvnRXyAdRVEPknfknHpCxA&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQX9nz385QdpjZj1tkv7gKhfBEIb5ae_LQjbTxYhMI8Efw&oe=6B1D059A",
       "spend": 0.01,
       "impressions": 1,
       "reach": 1,
@@ -2202,13 +2202,13 @@
       "name": "CAMPAÑA | TRÁFICO WEB | FOTOGRAFÍA COMERCIAL",
       "campaign_name": "CAMPAÑA | TRÁFICO WEB | FOTOGRAFÍA COMERCIAL",
       "status": "ACTIVE",
-      "spend": 230.37,
-      "impressions": 58121,
-      "reach": 46324,
-      "frequency": 1.25,
-      "cpm": 3.96,
-      "clicks": 2792,
-      "ctr": 4.8,
+      "spend": 235.53,
+      "impressions": 58615,
+      "reach": 46564,
+      "frequency": 1.26,
+      "cpm": 4.02,
+      "clicks": 2868,
+      "ctr": 4.89,
       "leads": 0,
       "cost_per_lead": null
     },
@@ -2340,13 +2340,13 @@
       "name": "Perú | 25-65 | Dueños y gerentes de negocio | Advantage+",
       "campaign_name": "CAMPAÑA | TRÁFICO WEB | FOTOGRAFÍA COMERCIAL",
       "status": "ACTIVE",
-      "spend": 230.37,
-      "impressions": 58121,
-      "reach": 46324,
-      "frequency": 1.25,
-      "cpm": 3.96,
-      "clicks": 2792,
-      "ctr": 4.8,
+      "spend": 235.53,
+      "impressions": 58615,
+      "reach": 46575,
+      "frequency": 1.26,
+      "cpm": 4.02,
+      "clicks": 2868,
+      "ctr": 4.89,
       "leads": 0,
       "cost_per_lead": null
     },
@@ -4718,12 +4718,12 @@
         "campaign_name": "CAMPAÑA | TRÁFICO WEB | FOTOGRAFÍA COMERCIAL",
         "date": "2026-12-06",
         "spend": 23.87,
-        "impressions": 2490,
+        "impressions": 2491,
         "reach": 1768,
         "clicks": 328,
         "link_clicks": 365,
         "leads": 0,
-        "engagement": 1803,
+        "engagement": 1804,
         "conversations": 0
       },
       {
@@ -4731,13 +4731,13 @@
         "name": "CAMPAÑA | TRÁFICO WEB | FOTOGRAFÍA COMERCIAL",
         "campaign_name": "CAMPAÑA | TRÁFICO WEB | FOTOGRAFÍA COMERCIAL",
         "date": "2026-12-07",
-        "spend": 6.36,
-        "impressions": 753,
-        "reach": 615,
-        "clicks": 102,
-        "link_clicks": 102,
+        "spend": 11.52,
+        "impressions": 1246,
+        "reach": 926,
+        "clicks": 178,
+        "link_clicks": 179,
         "leads": 0,
-        "engagement": 381,
+        "engagement": 729,
         "conversations": 0
       }
     ],
@@ -9396,12 +9396,12 @@
         "campaign_name": "CAMPAÑA | TRÁFICO WEB | FOTOGRAFÍA COMERCIAL",
         "date": "2026-12-06",
         "spend": 23.87,
-        "impressions": 2490,
+        "impressions": 2491,
         "reach": 1768,
         "clicks": 328,
         "link_clicks": 365,
         "leads": 0,
-        "engagement": 1803,
+        "engagement": 1804,
         "conversations": 0
       },
       {
@@ -9409,13 +9409,13 @@
         "name": "Perú | 25-65 | Dueños y gerentes de negocio | Advantage+",
         "campaign_name": "CAMPAÑA | TRÁFICO WEB | FOTOGRAFÍA COMERCIAL",
         "date": "2026-12-07",
-        "spend": 6.36,
-        "impressions": 753,
-        "reach": 615,
-        "clicks": 102,
-        "link_clicks": 102,
+        "spend": 11.52,
+        "impressions": 1246,
+        "reach": 950,
+        "clicks": 178,
+        "link_clicks": 188,
         "leads": 0,
-        "engagement": 381,
+        "engagement": 760,
         "conversations": 0
       }
     ],
@@ -19986,12 +19986,12 @@
         "campaign_name": "CAMPAÑA | TRÁFICO WEB | FOTOGRAFÍA COMERCIAL",
         "date": "2026-12-06",
         "spend": 23.87,
-        "impressions": 2490,
+        "impressions": 2491,
         "reach": 1768,
         "clicks": 328,
         "link_clicks": 365,
         "leads": 0,
-        "engagement": 1803,
+        "engagement": 1804,
         "conversations": 0,
         "adset_id": "120253278167240597",
         "adset_name": "Perú | 25-65 | Dueños y gerentes de negocio | Advantage+"
@@ -20001,13 +20001,13 @@
         "name": "FOTO COMERCIAL XSELL",
         "campaign_name": "CAMPAÑA | TRÁFICO WEB | FOTOGRAFÍA COMERCIAL",
         "date": "2026-12-07",
-        "spend": 6.36,
-        "impressions": 753,
-        "reach": 615,
-        "clicks": 102,
-        "link_clicks": 103,
+        "spend": 11.52,
+        "impressions": 1246,
+        "reach": 950,
+        "clicks": 178,
+        "link_clicks": 179,
         "leads": 0,
-        "engagement": 394,
+        "engagement": 729,
         "conversations": 0,
         "adset_id": "120253278167240597",
         "adset_name": "Perú | 25-65 | Dueños y gerentes de negocio | Advantage+"
