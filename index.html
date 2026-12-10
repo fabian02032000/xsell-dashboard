@@ -5951,6 +5951,13 @@ window.PLAN_GOAL = function(canal, key, ym){
   .pl-tbl .r{display:block; font-size:11px; font-weight:700; margin-top:2px;}
   .pl-tbl .pm{color:var(--text-muted); font-weight:400;}
   .pl-tbl td.mes{font-weight:700; cursor:pointer;}
+  .pl-ctl{display:flex; flex-direction:column; align-items:flex-end; gap:10px;}
+  .pl-ctl .date-filter-bar{margin:0; justify-content:flex-end;}
+  .pl-reg{max-height:380px; overflow:auto; border:1px solid var(--border); border-radius:12px;}
+  .pl-reg .pl-tbl th{position:sticky; top:0; background:var(--surface-2); z-index:1;}
+  .pl-reg .pl-tbl td, .pl-reg .pl-tbl th{text-align:left;}
+  .pl-reg .pl-tbl td{white-space:normal; min-width:70px;}
+  @media (max-width:760px){ .pl-ctl{align-items:flex-start; width:100%;} }
   .pl-wb{display:grid; grid-template-columns:repeat(auto-fit, minmax(150px,1fr)); gap:10px;}
   .pl-wb .w{background:var(--surface-2); border:1px solid var(--border); border-radius:12px; padding:12px 14px; cursor:pointer;}
   .pl-wb .w.sel{border-color:var(--orange);}
@@ -5974,6 +5981,14 @@ window.PLAN_GOAL = function(canal, key, ym){
   const today = limaHoy(), CUR = today.slice(0, 7);
   const frac = ym => ym < CUR ? 1 : ym > CUR ? 0 : (+today.slice(8)) / new Date(+ym.slice(0, 4), +ym.slice(5), 0).getDate();
   let YM = ALL.indexOf(CUR) >= 0 ? CUR : P.months[0];
+  let RANGE = null;   // null = mes completo; {from,to} = rango de fechas
+  const isR = p => p != null && typeof p === 'object';
+  const addD = (d, n) => { const t = new Date(d + 'T12:00:00Z'); t.setUTCDate(t.getUTCDate() + n); return t.toISOString().slice(0, 10); };
+  const dim = ym => new Date(+ym.slice(0, 4), +ym.slice(5), 0).getDate();
+  const fdate = d => d ? d.slice(8, 10) + '/' + d.slice(5, 7) + '/' + d.slice(0, 4) : '';
+  const fshort = d => d ? d.slice(8, 10) + '/' + d.slice(5, 7) : '';
+  const pLabel = p => isR(p) ? (p.from === p.to ? fdate(p.from) : fdate(p.from) + ' al ' + fdate(p.to)) : ymLabel(p);
+  const cur = () => RANGE || YM;
 
   // ---- Formatos ----
   const fm = v => v == null ? '—' : (Math.abs(v) < 10 && v % 1 ? (Math.round(v * 10) / 10).toLocaleString('es-PE') : n0(v));
@@ -6002,9 +6017,9 @@ window.PLAN_GOAL = function(canal, key, ym){
     linkedin: r => /linkedin/i.test(r.origen || ''),
     webinar: r => /webinar/i.test(r.origen || '')
   };
-  const inM = (d, ym) => String(d || '').slice(0, 7) === ym;
+  const inM = (d, p) => isR(p) ? (String(d || '').slice(0, 10) >= p.from && String(d || '').slice(0, 10) <= p.to) : String(d || '').slice(0, 7) === p;
   const sumN = a => a.reduce((s, v) => s + (v || 0), 0);
-  const manual = (c, ym, k) => { const v = ((MAN[c] || {})[ym] || {})[k]; return typeof v === 'number' ? v : null; };
+  const manual = (c, ym, k) => { if (isR(ym)) return null; const v = ((MAN[c] || {})[ym] || {})[k]; return typeof v === 'number' ? v : null; };
   function webVis(ym, f){
     let v = 0, a = 0;
     ((W && W.origen) || []).forEach(r => { if (inM(r[0], ym) && f(r[1], r[2])) v += +r[4] || 0; });
@@ -6016,8 +6031,8 @@ window.PLAN_GOAL = function(canal, key, ym){
   }
   const cache = {};
   function real(canal, ym){
-    if (ym > CUR) return null;
-    const key = canal + ym; if (cache[key]) return cache[key];
+    if (isR(ym) ? ym.from > today : ym > CUR) return null;
+    const key = canal + (isR(ym) ? ym.from + '_' + ym.to : ym); if (cache[key]) return cache[key];
     const mine = L.filter(r => inM(r.fecha, ym));
     let o = null;
     if (canal === 'google'){
@@ -6070,7 +6085,7 @@ window.PLAN_GOAL = function(canal, key, ym){
   const CFG = {
     total: {name:'Resumen', host:'tab-resumen', chart:'leads',
       rows:[R('impresiones','Impresiones','Google + Meta + LinkedIn'), R('clics','Clics','Google + Meta'), R('visitas','Visitas a la web','Google, Meta y SEO'), R('registros','Registros','formularios de todos los orígenes'), R('leads','Leads de calidad','tipificados en HubSpot'), R('reuniones','Reuniones','agendadas'), R('propuestas','Propuestas','sin fuente de datos todavía'), R('ventas','Clientes nuevos','ventas cerradas')],
-      tiles:[{l:'Inversión en pauta', k:'inversion', f:'money', cost:1}, {l:'Costo por lead de calidad', f:'money', cost:1, p:(i, p) => div(p('inversion'), p('leads')), r:r => div(r.inversion, r.leads)}, {l:'Alcance', k:'alcance', f:'n', planOnly:1}, {l:'Leads de calidad (meta mensual)', f:'n', p:i => P.total.meta_leads[i], r:r => r.leads}],
+      tiles:[{l:'Inversión en pauta', k:'inversion', f:'money', cost:1}, {l:'Costo por lead de calidad', f:'money', cost:1, p:(i, p) => div(p('inversion'), p('leads')), r:r => div(r.inversion, r.leads)}, {l:'Alcance', k:'alcance', f:'n', planOnly:1}, {l:'Leads de calidad (meta mensual)', f:'n', p:(i, p) => p('meta_leads'), r:r => r.leads}],
       cols:[['inversion','Inversión','money',1], ['registros','Registros','n'], ['leads','Leads de calidad','n'], ['reuniones','Reuniones','n'], ['ventas','Clientes nuevos','n']]},
     google: {name:'SEM · Google Ads', host:'tab-google', chart:'registros',
       rows:[R('impresiones','Impresiones','veces que se mostró el anuncio'), R('clics','Clics','entraron a la web desde el anuncio'), R('visitas','Visitas a la web','según Google Analytics'), R('abren','Abrieron el diagnóstico','Fotografía Comercial gratis',{realOnly:1}), R('registros','Registros','formularios en HubSpot'), R('leads','Leads de calidad','tipificados en HubSpot'), R('reuniones','Reuniones','agendadas desde estos leads')],
@@ -6097,16 +6112,28 @@ window.PLAN_GOAL = function(canal, key, ym){
   const hasWebinar = ym => !!P.webinar.sector[ym];
 
   // ---- Piezas visuales ----
-  function planFn(canal, ym){
-    const i = P.months.indexOf(ym);
-    return key => {
-      if (i < 0) return null;
-      const v = pv(canal, key, i);
-      return v == null ? null : v;
-    };
+  const RATE = /^(cpc|ctr|frecuencia|imp_pub|pct_.*)$/;
+  function planOv(p){   // meses del plan que toca el rango, con la fracción de días
+    const out = [];
+    P.months.forEach((m, i) => {
+      const a = m + '-01', b = m + '-' + String(dim(m)).padStart(2, '0');
+      const s = p.from > a ? p.from : a, e = p.to < b ? p.to : b;
+      if (s <= e) out.push({i, fr: ((new Date(e) - new Date(s)) / 864e5 + 1) / dim(m)});
+    });
+    return out;
   }
+  const hasPlanP = p => isR(p) ? planOv(p).length > 0 : P.months.indexOf(p) >= 0;
+  function plan(canal, key, p){
+    if (!isR(p)){ const i = P.months.indexOf(p); if (i < 0) return null; const v = pv(canal, key, i); return v == null ? null : v; }
+    const ov = planOv(p); if (!ov.length) return null;
+    if (RATE.test(key)){ const v = pv(canal, key, ov[ov.length - 1].i); return v == null ? null : v; }
+    let s = 0, any = false;
+    ov.forEach(o => { const v = pv(canal, key, o.i); if (v != null){ s += v * o.fr; any = true; } });
+    return any ? s : null;
+  }
+  function planFn(canal, p){ return key => plan(canal, key, p); }
   function funnel(canal, ym){
-    const c = CFG[canal], r = real(canal, ym), p = planFn(canal, ym), fr = frac(ym), hasPlan = P.months.indexOf(ym) >= 0;
+    const c = CFG[canal], r = real(canal, ym), p = planFn(canal, ym), fr = isR(ym) ? 1 : frac(ym), hasPlan = hasPlanP(ym);
     const rows = c.rows.filter(x => !(hasPlan && x.planless));
     const top = Math.max(1, ...rows.map(x => Math.max(p(x.key) || 0, (r && r[x.key]) || 0)));
     let prevP = null, prevR = null, h = '<div class="pl-fun">';
@@ -6120,7 +6147,7 @@ window.PLAN_GOAL = function(canal, key, ym){
       let bar = '';
       if (pl != null){
         const fw = ratio == null ? 0 : Math.min(100, ratio * 100);
-        const mk = (ym === CUR && fr > 0 && fr < 1) ? `<div class="pl-mark" style="left:${fr * 100}%" title="Esperado a hoy: ${fm(exp)}"></div>` : '';
+        const mk = (!isR(ym) && ym === CUR && fr > 0 && fr < 1) ? `<div class="pl-mark" style="left:${fr * 100}%" title="Esperado a hoy: ${fm(exp)}"></div>` : '';
         bar = `<div class="pl-bar" style="width:${wd}%"><div class="pl-fill${fw >= 100 ? ' full' : ''}" style="width:${fw}%;background:${col};opacity:.85"></div>${mk}<span class="pl-val">${fm(re)} / ${fm(pl)}</span></div>`;
       } else {
         bar = `<div class="pl-bar" style="width:${wd}%;background:rgba(255,107,19,.30);border-color:rgba(255,107,19,.6)"><span class="pl-val">${fm(re)}</span></div>`;
@@ -6142,12 +6169,12 @@ window.PLAN_GOAL = function(canal, key, ym){
     const c = CFG[canal], r = real(canal, ym), p = planFn(canal, ym);
     return '<div class="pl-tiles">' + c.tiles.map(t => {
       const f = FMT[t.f];
-      const ix = P.months.indexOf(ym), pl = ix < 0 ? null : (t.p ? t.p(ix, p) : (t.k ? p(t.k) : null));
+      const ix = isR(ym) ? 0 : P.months.indexOf(ym), pl = !hasPlanP(ym) ? null : (t.p ? t.p(ix, p) : (t.k ? p(t.k) : null));
       const re = t.planOnly ? null : (r ? (t.r ? t.r(r) : r[t.k]) : null);
       let col = 'var(--text-primary)';
-      if (!t.cost && pl && re != null && ym !== CUR) col = tone(re / pl);
-      if (t.planOnly) return `<div class="pl-tile"><p class="t">${t.l}</p><p class="v">${pl == null ? '—' : f(pl)}</p><p class="p">solo plan</p></div>`;
-      return `<div class="pl-tile"><p class="t">${t.l}</p><p class="v" style="color:${col}">${f(re)}</p><p class="p">Plan <b>${pl == null ? '—' : f(pl)}</b></p></div>`;
+      if (!t.cost && pl && re != null && (isR(ym) || ym !== CUR)) col = tone(re / pl);
+      if (t.planOnly) return `<div class="pl-tile"><p class="t">${isR(ym) ? t.l.replace('(meta mensual)', '(meta del período)') : t.l}</p><p class="v">${pl == null ? '—' : f(pl)}</p><p class="p">solo plan</p></div>`;
+      return `<div class="pl-tile"><p class="t">${isR(ym) ? t.l.replace('(meta mensual)', '(meta del período)') : t.l}</p><p class="v" style="color:${col}">${f(re)}</p><p class="p">Plan <b>${pl == null ? '—' : f(pl)}</b></p></div>`;
     }).join('') + '</div>';
   }
   function chart(canal){
@@ -6161,7 +6188,7 @@ window.PLAN_GOAL = function(canal, key, ym){
     let s = `<svg viewBox="0 0 ${W0} ${H0}" role="img" aria-label="Plan mensual contra real">`;
     for (let g = 0; g <= top + 1e-9; g += step){ s += `<line x1="${L0}" x2="${W0 - 8}" y1="${y(g)}" y2="${y(g)}" stroke="rgba(255,255,255,.08)"/><text x="${L0 - 6}" y="${y(g) + 4}" text-anchor="end" font-size="10" fill="var(--text-muted)">${fm(g)}</text>`; }
     P.months.forEach((m, i) => {
-      const x = L0 + i * bw + bw * .18, w = bw * .64, sel = m === YM, v = plan[i] || 0;
+      const x = L0 + i * bw + bw * .18, w = bw * .64, sel = !RANGE && m === YM, v = plan[i] || 0;
       s += `<g class="bar" data-ym="${m}"><rect x="${x}" y="${y(v)}" width="${w}" height="${Math.max(0, T0 + hI - y(v))}" rx="4" fill="${sel ? 'var(--orange)' : 'var(--purple-2)'}" opacity="${sel ? .95 : .55}"><title>${ymLabel(m)} · plan ${fm(v)}${reals[i] != null ? ' · real ' + fm(reals[i]) : ''}</title></rect>`;
       if (reals[i] != null) s += `<circle cx="${x + w / 2}" cy="${y(reals[i])}" r="5.5" fill="#fff" stroke="var(--bg)" stroke-width="2"><title>${ymLabel(m)} · real ${fm(reals[i])}</title></circle>`;
       s += `<rect x="${L0 + i * bw}" y="${T0}" width="${bw}" height="${hI + B0}" fill="transparent"/></g>`;
@@ -6177,7 +6204,7 @@ window.PLAN_GOAL = function(canal, key, ym){
     let h = `<div class="pl-scroll"><table class="pl-tbl"><thead><tr><th>Mes</th>${canal === 'webinar' ? '<th>Sector</th>' : ''}${canal === 'total' ? '<th>¿Alcanza 120?</th>' : ''}${cols.map(x => `<th>${x[1]}</th>`).join('')}</tr></thead><tbody>`;
     P.months.forEach((m, i) => {
       const off = canal === 'webinar' && !hasWebinar(m), r = real(canal, m), fr = frac(m);
-      h += `<tr class="${m === YM ? 'sel' : ''}${off ? ' off' : ''}"><td class="mes" data-ym="${m}">${MESL[i]}</td>`;
+      h += `<tr class="${!RANGE && m === YM ? 'sel' : ''}${off ? ' off' : ''}"><td class="mes" data-ym="${m}">${MESL[i]}</td>`;
       if (canal === 'webinar') h += `<td>${esc(P.webinar.sector[m] || '—')}</td>`;
       if (canal === 'total') h += `<td>${P.total.alcanza[i] === 'Sí' ? '<span class="ga-pill ga-good">Sí</span>' : '<span class="ga-pill ga-warn">Falta</span>'}</td>`;
       cols.forEach(([k, , f, cost]) => {
@@ -6194,12 +6221,12 @@ window.PLAN_GOAL = function(canal, key, ym){
     return h + '</tbody></table></div>';
   }
   function aporte(ym){
-    const i = P.months.indexOf(ym), hasPlan = i >= 0;
+    const hasPlan = hasPlanP(ym);
     const chs = [['google','Google Ads'], ['meta','Meta Ads'], ['seo','SEO'], ['linkedin','LinkedIn'], ['webinar','Webinar']];
     let h = '<div class="pl-scroll"><table class="pl-tbl"><thead><tr><th>Canal</th><th>Inversión</th><th>Registros</th><th>Leads de calidad</th><th>Reuniones</th></tr></thead><tbody>';
     chs.forEach(([k, n]) => {
       const r = real(k, ym), cell = (key, f) => {
-        const pl = hasPlan ? (key === 'inversion' ? (P[k].inversion ? P[k].inversion[i] : (k === 'linkedin' ? 0 : null)) : pv(k, key, i)) : null, re = r ? r[key] : null;
+        const pl = hasPlan ? (key === 'inversion' ? (P[k].inversion ? plan(k, 'inversion', ym) : (k === 'linkedin' ? 0 : null)) : plan(k, key, ym)) : null, re = r ? r[key] : null;
         return `<td>${hasPlan ? FMT[f](pl) : '—'}<span class="r" style="color:var(--text-muted)">real ${FMT[f](re)}</span></td>`;
       };
       h += `<tr><td>${n}</td>${cell('inversion','money')}${cell('registros','n')}${cell('leads','n')}${cell('reuniones','n')}</tr>`;
@@ -6208,29 +6235,49 @@ window.PLAN_GOAL = function(canal, key, ym){
     if (t && t.otros) h += `<tr><td>Otros orígenes (directo, correo…)</td><td>—</td><td><span class="r" style="color:var(--text-muted)">real ${n0(t.otros)}</span></td><td>—</td><td>—</td></tr>`;
     return h + '</tbody></table></div>';
   }
+  function registrados(canal, p){
+    const f = canal === 'total' ? (() => true) : LEAD[canal];
+    const rows = L.filter(r => inM(r.fecha, p) && f(r)).sort((a, b) => ((b.fecha || '') + (b.hora || '')).localeCompare((a.fecha || '') + (a.hora || '')));
+    const sí = v => v ? '<span class="ga-pill ga-good">Sí</span>' : '—';
+    const cal = r => r.calidad === 'calidad' ? '<span class="ga-pill ga-good">Calidad</span>' : (r.calidad ? esc(r.calidad) : '—');
+    const MAXR = 100, vis = rows.slice(0, MAXR);
+    let h = `<p class="pl-sub">Quiénes se registraron · ${pLabel(p)} <span style="font-weight:400;color:var(--text-muted)">(${rows.length} ${rows.length === 1 ? 'registro' : 'registros'}${rows.length > MAXR ? ', se muestran los últimos ' + MAXR : ''})</span></p>`;
+    if (!rows.length) return h + '<p class="pl-note" style="margin:0">Nadie se registró en este período' + (canal === 'total' ? '.' : ' desde este canal.') + '</p>';
+    h += '<div class="pl-reg"><table class="pl-tbl"><thead><tr><th>Fecha</th><th>Nombre</th><th>Empresa</th><th>Sector</th><th>Qué hizo</th><th>Origen</th><th>Calidad</th><th>Reunión</th><th>Venta</th></tr></thead><tbody>';
+    vis.forEach(r => {
+      h += `<tr><td>${fshort(r.fecha)}${r.hora ? ' · ' + esc(r.hora) : ''}</td><td>${esc(r.nombre) || '—'}</td><td>${esc(r.empresa) || '—'}</td><td>${esc(r.sector) || '—'}</td><td>${esc(r.accion) || '—'}</td><td>${esc(r.origen) || '—'}</td><td>${cal(r)}</td><td>${sí(r.reunion)}</td><td>${sí(r.venta)}</td></tr>`;
+    });
+    return h + '</tbody></table></div>';
+  }
   function nav(canal){
     const k = ALL.indexOf(YM);
-    return `<div class="pl-nav"><button type="button" class="filter-btn" data-plstep="-1" ${k === 0 ? 'disabled' : ''}>←</button><span class="lbl">${ymLabel(YM)}</span><button type="button" class="filter-btn" data-plstep="1" ${k === ALL.length - 1 ? 'disabled' : ''}>→</button><button type="button" class="filter-btn" data-plstep="0">Este mes</button></div>`;
+    const a = RANGE ? RANGE.from : YM + '-01', b = RANGE ? RANGE.to : YM + '-' + String(dim(YM)).padStart(2, '0');
+    const is7 = RANGE && RANGE.to === today && RANGE.from === addD(today, -6);
+    const lbl = RANGE ? (fshort(RANGE.from) + ' – ' + fshort(RANGE.to)) : ymLabel(YM);
+    return `<div class="pl-ctl"><div class="pl-nav"><button type="button" class="filter-btn" data-plstep="-1" ${!RANGE && k === 0 ? 'disabled' : ''}>←</button><span class="lbl">${lbl}</span><button type="button" class="filter-btn" data-plstep="1" ${!RANGE && k === ALL.length - 1 ? 'disabled' : ''}>→</button><button type="button" class="filter-btn${RANGE ? '' : ' active'}" data-plstep="0">Este mes</button><button type="button" class="filter-btn${is7 ? ' active' : ''}" data-plmode="7">Últimos 7 días</button></div>`
+      + `<div class="date-filter-bar"><div class="date-filter-inputs"><label>Desde <input type="date" data-plfrom value="${a}"></label> <label>Hasta <input type="date" data-plto value="${b}"></label></div></div></div>`;
   }
   function render(canal){
     const host = $('pl-' + canal); if (!host) return;
-    const c = CFG[canal], hasPlan = P.months.indexOf(YM) >= 0, r = real(canal, YM);
+    const p0 = cur(), c = CFG[canal], hasPlan = hasPlanP(p0), r = real(canal, p0);
     let body = '';
-    if (canal === 'webinar' && hasPlan && !hasWebinar(YM)){
+    if (canal === 'webinar' && hasPlan && !RANGE && !hasWebinar(YM)){
       body += `<p class="pl-note" style="margin:0 0 14px">No hay webinar planificado en ${ymLabel(YM)}. Los webinars son en meses impares.</p>`;
     } else {
-      body += tiles(canal, YM) + '<p class="pl-sub">Embudo del mes: lo planificado contra lo real</p>' + funnel(canal, YM);
+      body += tiles(canal, p0) + `<p class="pl-sub">${RANGE ? 'Embudo del período' : 'Embudo del mes'}: lo planificado contra lo real</p>` + funnel(canal, p0);
       const nota = [];
-      if (!hasPlan) nota.push(`El plan por canal empieza en enero 2027, por eso ${ymLabel(YM)} se ve solo con lo real.`);
+      if (!hasPlan) nota.push(`El plan por canal empieza en enero 2027, por eso ${pLabel(p0)} se ve solo con lo real.`);
+      if (RANGE && hasPlan) nota.push('En un rango de fechas el plan se calcula proporcional a los días de cada mes.');
+      if (RANGE && (canal === 'linkedin' || canal === 'webinar')) nota.push('Los datos cargados a mano son mensuales: en un rango solo se cuentan los registros que llegan por la web.');
       if (r && r._sin) nota.push('Todavía no hay datos reales de este canal.');
       if (r && r._parcial) nota.push('El total real todavía no incluye LinkedIn ni Webinar.');
-      if (YM === CUR) nota.push('La marca vertical en cada barra indica lo esperado a hoy.');
+      if (!RANGE && YM === CUR) nota.push('La marca vertical en cada barra indica lo esperado a hoy.');
       if (nota.length) body += `<p class="pl-note">${nota.join(' ')}</p>`;
     }
-    if (canal === 'total') body += '<p class="pl-sub">Aporte de cada canal en el mes</p>' + aporte(YM);
-    if (canal === 'webinar') body += '<p class="pl-sub">Webinars del año</p><div class="pl-wb">' + P.months.filter(hasWebinar).map(m => `<div class="w${m === YM ? ' sel' : ''}" data-ym="${m}"><b>${MESL[+m.slice(5) - 1]}</b><span>${esc(P.webinar.sector[m])} · plan ${fm(P.webinar.leads[P.months.indexOf(m)])} leads</span></div>`).join('') + '</div>';
-    body += chart(canal) + '<p class="pl-sub">Mes por mes: plan, con lo real debajo</p>' + table(canal);
-    const title = canal === 'total' ? 'Plan 2027 · todos los canales' : 'Plan 2027 · ' + c.name;
+    if (canal === 'total') body += `<p class="pl-sub">Aporte de cada canal ${RANGE ? 'en el período' : 'en el mes'}</p>` + aporte(p0);
+    if (canal === 'webinar') body += '<p class="pl-sub">Webinars del año</p><div class="pl-wb">' + P.months.filter(hasWebinar).map(m => `<div class="w${!RANGE && m === YM ? ' sel' : ''}" data-ym="${m}"><b>${MESL[+m.slice(5) - 1]}</b><span>${esc(P.webinar.sector[m])} · plan ${fm(P.webinar.leads[P.months.indexOf(m)])} leads</span></div>`).join('') + '</div>';
+    body += registrados(canal, p0) + chart(canal) + '<p class="pl-sub">Mes por mes: plan, con lo real debajo</p>' + table(canal);
+    const title = (RANGE ? 'Período · ' : 'Plan 2027 · ') + (canal === 'total' ? 'todos los canales' : c.name);
     host.innerHTML = `<div class="pl-head"><h2>${title}</h2>${nav(canal)}</div><div class="chart-card">${body}</div>`;
   }
   function renderAll(){ Object.keys(CFG).forEach(render); }
@@ -6238,9 +6285,20 @@ window.PLAN_GOAL = function(canal, key, ym){
   // ---- Eventos ----
   document.addEventListener('click', e => {
     const st = e.target.closest('[data-plstep]');
-    if (st){ const s = +st.dataset.plstep; YM = s === 0 ? (ALL.indexOf(CUR) >= 0 ? CUR : P.months[0]) : ALL[Math.max(0, Math.min(ALL.length - 1, ALL.indexOf(YM) + s))]; renderAll(); return; }
+    const md = e.target.closest('[data-plmode]');
+    if (md){ RANGE = {from: addD(today, -6), to: today}; renderAll(); return; }
+    if (st){ RANGE = null; const s = +st.dataset.plstep; YM = s === 0 ? (ALL.indexOf(CUR) >= 0 ? CUR : P.months[0]) : ALL[Math.max(0, Math.min(ALL.length - 1, ALL.indexOf(YM) + s))]; renderAll(); return; }
     const ymEl = e.target.closest('[data-ym]');
-    if (ymEl && ymEl.closest('[id^="pl-"]')){ YM = ymEl.dataset.ym; renderAll(); }
+    if (ymEl && ymEl.closest('[id^="pl-"]')){ RANGE = null; YM = ymEl.dataset.ym; renderAll(); }
+  });
+  document.addEventListener('change', e => {
+    const t = e.target; if (!t.matches || !t.matches('[data-plfrom],[data-plto]')) return;
+    const sec = t.closest('[id^="pl-"]'); if (!sec) return;
+    let f = sec.querySelector('[data-plfrom]').value, u = sec.querySelector('[data-plto]').value;
+    if (!f && !u) return;
+    if (!f) f = u; if (!u) u = f;
+    if (f > u){ if (t.matches('[data-plfrom]')) u = f; else f = u; }
+    RANGE = {from: f, to: u}; renderAll();
   });
 
   // ---- Contenedores en pestañas que ya existían ----
