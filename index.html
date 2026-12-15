@@ -553,6 +553,7 @@
 
   <div class="tab-nav">
     <button class="tab-btn active" data-tab="resumen">Resumen</button>
+    <button class="tab-btn" data-tab="cm">Community Manager</button>
     <button class="tab-btn" data-tab="leads">Meta Ads</button>
     <button class="tab-btn" data-tab="google">SEM · Google Ads</button>
     <button class="tab-btn" data-tab="seo">SEO · Google sin pagar</button>
@@ -561,7 +562,6 @@
     <button class="tab-btn" data-tab="web">Web</button>
     <button class="tab-btn" data-tab="calendar">Calendario de creación</button>
     <button class="tab-btn" data-tab="organic">Contenido orgánico</button>
-    <button class="tab-btn" data-tab="cm">Community Manager</button>
   </div>
 
   <div class="tab-panel active" id="tab-resumen"></div>
@@ -6155,6 +6155,20 @@ window.PLAN_GOAL = function(canal, key, ym){
     return any ? s : null;
   }
   function planFn(canal, p){ return key => plan(canal, key, p); }
+  function escCard(isA, lbl, r, rp, canal){
+    let prev = null;
+    let h = `<div class="pl-esc-card${isA ? ' a' : ''}"><p class="pl-esc-t">Escenario ${isA ? 'A · período actual' : 'B · período anterior'}</p><p class="pl-esc-l">${lbl}</p><div class="pl-scroll"><table class="pl-tbl"><thead><tr><th class="l">Paso</th><th>Cantidad</th><th>% del paso anterior</th></tr></thead><tbody>`;
+    CFG[canal].rows.forEach(x => {
+      const v = r ? r[x.key] : null;
+      h += `<tr><td class="l">${esc(x.label)}</td><td><b>${fm(v)}</b>${isA ? dlt(v, rp ? rp[x.key] : null) : ''}</td><td>${prev != null && prev > 0 && v != null ? FMT.pct(v / prev) : '—'}</td></tr>`;
+      if (!x.realOnly) prev = v;
+    });
+    return h + '</tbody></table></div></div>';
+  }
+  function escenarios(canal, p0){
+    const pp = prevPP(p0), a = real(canal, p0), b = real(canal, pp);
+    return '<p class="pl-sub">Escenario A contra escenario B</p><div class="pl-esc">' + escCard(true, pLabel(p0), a, b, canal) + escCard(false, pLabel(pp), b, null, canal) + '</div>';
+  }
   function funnel(canal, ym){
     const c = CFG[canal], r = real(canal, ym), rpv = CMPP ? real(canal, prevPP(ym)) : null, p = planFn(canal, ym), fr = isR(ym) ? 1 : frac(ym), hasPlan = hasPlanP(ym);
     const rows = c.rows.filter(x => !(hasPlan && x.planless));
@@ -6288,7 +6302,7 @@ window.PLAN_GOAL = function(canal, key, ym){
     if (canal === 'webinar' && hasPlan && !RANGE && !hasWebinar(YM)){
       body += `<p class="pl-note" style="margin:0 0 14px">No hay webinar planificado en ${ymLabel(YM)}. Los webinars son en meses impares.</p>`;
     } else {
-      body += tiles(canal, p0) + `<p class="pl-sub">${RANGE ? 'Embudo del período' : 'Embudo del mes'}: lo planificado contra lo real</p>` + funnel(canal, p0);
+      body += tiles(canal, p0) + (CMPP ? escenarios(canal, p0) : '') + `<p class="pl-sub">${RANGE ? 'Embudo del período' : 'Embudo del mes'}: lo planificado contra lo real</p>` + funnel(canal, p0);
       const nota = [];
       if (!hasPlan) nota.push(`El plan por canal empieza en enero 2027, por eso ${pLabel(p0)} se ve solo con lo real.`);
       if (CMPP) nota.push(`Se compara con ${pLabel(prevPP(p0))}.`);
@@ -6353,6 +6367,14 @@ window.PLAN_GOAL = function(canal, key, ym){
   .cm-sup{margin:8px 0 0; padding-left:18px; font-size:12px; color:var(--text-muted); line-height:1.6;}
   #cm-root .pl-tbl td.l, #cm-root .pl-tbl th.l{text-align:left;}
   .cm-cur td{background:rgba(255,107,19,.07);}
+  .pl-esc{display:grid; grid-template-columns:1fr 1fr; gap:14px; margin:0 0 18px;}
+  @media (max-width:900px){ .pl-esc{grid-template-columns:1fr;} }
+  .pl-esc-card{background:rgba(255,255,255,.03); border:1px solid var(--border); border-radius:14px; padding:14px 14px 8px; min-width:0;}
+  .pl-esc-card.a{border-color:rgba(255,107,19,.55);}
+  .pl-esc-t{font-weight:800; font-size:14px; margin:0;}
+  .pl-esc-l{color:var(--text-muted); font-size:12px; margin:2px 0 10px;}
+  .pl-esc .pl-tbl td.l, .pl-esc .pl-tbl th.l{text-align:left;}
+  .pl-esc .pl-tbl td{white-space:nowrap;}
 </style>
 <script>
 (function(){
@@ -6473,6 +6495,20 @@ window.PLAN_GOAL = function(canal, key, ym){
     return `<span class="pl-d ${flat ? 'flat' : good ? 'up' : 'down'}">${flat ? '=' : d > 0 ? '▲' : '▼'} ${Math.abs(Math.round(d * 100))}%</span>`;
   }
   const ROWS = [['publicaciones','Publicaciones','las que salieron en el período'], ['alcance','Alcance','personas que vieron el contenido (LinkedIn: impresiones)'], ['interacciones','Interacciones','reacciones, comentarios y compartidos'], ['clics','Clics al enlace','llegaron a la web desde la publicación'], ['mensajes','Mensajes y consultas','escribieron por mensaje directo o WhatsApp'], ['registros','Registros','formularios en la web desde este canal (HubSpot)']];
+  function escCardCM(isA, lbl, r, rp){
+    const rows = ROWS.concat([['seguidores_nuevos', 'Seguidores nuevos']]); let prev = null;
+    let h = `<div class="pl-esc-card${isA ? ' a' : ''}"><p class="pl-esc-t">Escenario ${isA ? 'A · período actual' : 'B · período anterior'}</p><p class="pl-esc-l">${lbl}</p><div class="pl-scroll"><table class="pl-tbl"><thead><tr><th class="l">Paso</th><th>Cantidad</th><th>% del paso anterior</th></tr></thead><tbody>`;
+    rows.forEach(x => {
+      const k = x[0], v = r ? r[k] : null, isF = k !== 'seguidores_nuevos';
+      h += `<tr><td class="l">${x[1]}</td><td><b>${fm(v)}</b>${isA ? delta(v, rp ? rp[k] : null) : ''}</td><td>${isF && k !== 'publicaciones' && prev != null && prev > 0 && v != null ? pctf(v / prev) : '—'}</td></tr>`;
+      if (isF && k !== 'publicaciones') prev = v;
+    });
+    return h + '</tbody></table></div></div>';
+  }
+  function escenariosCM(c, p){
+    const pp = prevP(p), a = real(c, p), b = real(c, pp);
+    return '<p class="pl-sub">Escenario A contra escenario B</p><div class="pl-esc">' + escCardCM(true, pLabel(p), a, b) + escCardCM(false, pLabel(pp), b, null) + '</div>';
+  }
   function funnel(c, p){
     const r = real(c, p), rp = CMP ? real(c, prevP(p)) : null, tp = ROWS.map(x => metaP(c, x[0], p));
     const top = Math.max(1, ...ROWS.map((x, i) => Math.max(tp[i] || 0, (r && r[x[0]]) || 0)));
@@ -6559,7 +6595,7 @@ window.PLAN_GOAL = function(canal, key, ym){
     let h = `<div class="pl-head"><h2>Community Manager</h2>${controls()}</div><div class="chart-card">`;
     h += '<p class="cm-prop"><b>Metas en propuesta.</b> Las metas del año son un borrador para validar con Javier: salen del plan 2027 y de supuestos que se ven abajo. Se editan en el archivo cm_metas.json. LinkedIn: sus números reales se cargan en cm_manual.json porque aún no hay conexión.</p>';
     h += '<div class="cm-chs">' + ['instagram', 'facebook', 'linkedin', 'todos'].map(c => `<button type="button" class="filter-btn${CH === c ? ' active' : ''}" data-cmch="${c}">${CHN[c]}</button>`).join('') + '</div>';
-    h += tiles(CH, p) + `<p class="pl-sub">Embudo de Community Manager · ${CHN[CH]} · ${pLabel(p)}</p>` + funnel(CH, p);
+    h += tiles(CH, p) + (CMP ? escenariosCM(CH, p) : '') + `<p class="pl-sub">Embudo de Community Manager · ${CHN[CH]} · ${pLabel(p)}</p>` + funnel(CH, p);
     const notes = [];
     if (CMP) notes.push(`Se compara con ${pLabel(prevP(p))}.`);
     if (MET && metaP(CH, 'alcance', p) == null) notes.push('Las metas empiezan en enero 2027, por eso este período se ve solo con lo real.');
@@ -6633,6 +6669,7 @@ window.PLAN_GOAL = function(canal, key, ym){
   footer{font-family:var(--body);}
   @media (max-width:760px){ .tab-nav{width:100%; border-radius:18px;} }
 </style>
+<style>.tab-nav{flex-wrap:wrap; overflow:visible; border-radius:22px;}</style>
 <!-- #endregion web-look -->
 </body>
 </html>
