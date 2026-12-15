@@ -561,6 +561,7 @@
     <button class="tab-btn" data-tab="web">Web</button>
     <button class="tab-btn" data-tab="calendar">Calendario de creación</button>
     <button class="tab-btn" data-tab="organic">Contenido orgánico</button>
+    <button class="tab-btn" data-tab="cm">Community Manager</button>
   </div>
 
   <div class="tab-panel active" id="tab-resumen"></div>
@@ -886,6 +887,8 @@
   <div class="tab-panel" id="tab-linkedin"></div>
 
   <div class="tab-panel" id="tab-webinar"></div>
+
+  <div class="tab-panel" id="tab-cm"><section id="cm-root" class="pl-sec"></section></div>
 
   <div class="tab-panel" id="tab-seo">
   <section>
@@ -4284,12 +4287,21 @@
   const delAdd = id => { try { const d = delGet(); if (!d.includes(id)) { d.push(id); localStorage.setItem(DEL_KEY, JSON.stringify(d)); } } catch (e) {} };
   // Agrega las piezas nuevas del seed (por id) sin pisar lo que ya se editó ni revivir lo borrado.
   function mergeSeed(list, seed){
-    const have = new Set(list.map(x => x.id)), gone = new Set(delGet());
+    const have = new Map(list.map(x => [x.id, x])), gone = new Set(delGet());
     const extra = seed.filter(x => x && x.id && !have.has(x.id) && !gone.has(x.id));
-    return { merged: extra.length ? list.concat(extra) : list, extra };
+    // Piezas del seed con "rev" mayor que la guardada: se actualiza el contenido y se conserva "Publicado" si ya lo marcaron.
+    const upd = [];
+    list = list.map(x => {
+      const sd = seed.find(y => y && y.id === x.id);
+      if (sd && sd.rev && sd.rev > (x.rev || 0)){ const n = Object.assign({}, sd, { estatus: x.estatus === 'Publicado' ? 'Publicado' : sd.estatus }); upd.push(n); return n; }
+      return x;
+    });
+    const all = extra.concat(upd);
+    return { merged: extra.length ? list.concat(extra) : list, extra: all };
   }
 
   let items = [], apiUrl = '', view = null, editingId = null;
+  window.XSELL_CAL = () => items.slice();
   const $ = id => document.getElementById(id);
   const hint = t => { const h = $('calSyncHint'); if (h) h.textContent = t; };
 
@@ -4346,6 +4358,7 @@
 
   function render(){
     if (!view) return;
+    setTimeout(() => document.dispatchEvent(new Event('xsell-cal')), 0);
     $('calMonthTitle').textContent = `${MONTHS[view.m]} ${view.y}`;
     const mk = monthKey();
     const monthItems = filtered().filter(x => (x.fecha || '').startsWith(mk)).sort((a, b) => (a.fecha + a.tipo).localeCompare(b.fecha + b.tipo));
@@ -5958,6 +5971,8 @@ window.PLAN_GOAL = function(canal, key, ym){
   .pl-reg .pl-tbl td, .pl-reg .pl-tbl th{text-align:left;}
   .pl-reg .pl-tbl td{white-space:normal; min-width:70px;}
   @media (max-width:760px){ .pl-ctl{align-items:flex-start; width:100%;} }
+  .pl-d{font-size:11px; font-weight:700; margin-left:6px; white-space:nowrap;}
+  .pl-d.up{color:var(--good);} .pl-d.down{color:var(--critical);} .pl-d.flat{color:var(--text-muted);}
   .pl-wb{display:grid; grid-template-columns:repeat(auto-fit, minmax(150px,1fr)); gap:10px;}
   .pl-wb .w{background:var(--surface-2); border:1px solid var(--border); border-radius:12px; padding:12px 14px; cursor:pointer;}
   .pl-wb .w.sel{border-color:var(--orange);}
@@ -5989,6 +6004,14 @@ window.PLAN_GOAL = function(canal, key, ym){
   const fshort = d => d ? d.slice(8, 10) + '/' + d.slice(5, 7) : '';
   const pLabel = p => isR(p) ? (p.from === p.to ? fdate(p.from) : fdate(p.from) + ' al ' + fdate(p.to)) : ymLabel(p);
   const cur = () => RANGE || YM;
+  let CMPP = false;   // comparar con el período anterior
+  const prevPP = p => { if (isR(p)){ const n = Math.round((new Date(p.to) - new Date(p.from)) / 864e5) + 1; return {from: addD(p.from, -n), to: addD(p.from, -1)}; } const y = +p.slice(0, 4), m = +p.slice(5, 7); return m === 1 ? (y - 1) + '-12' : y + '-' + String(m - 1).padStart(2, '0'); };
+  const dlt = (re, pr, cost) => {
+    if (re == null || pr == null) return '';
+    if (pr === 0) return re > 0 ? '<span class="pl-d up">nuevo</span>' : '';
+    const d = (re - pr) / pr, flat = Math.abs(d) < .005, good = cost ? d < 0 : d > 0;
+    return `<span class="pl-d ${flat ? 'flat' : good ? 'up' : 'down'}">${flat ? '=' : d > 0 ? '▲' : '▼'} ${Math.abs(Math.round(d * 100))}%</span>`;
+  };
 
   // ---- Formatos ----
   const fm = v => v == null ? '—' : (Math.abs(v) < 10 && v % 1 ? (Math.round(v * 10) / 10).toLocaleString('es-PE') : n0(v));
@@ -6133,7 +6156,7 @@ window.PLAN_GOAL = function(canal, key, ym){
   }
   function planFn(canal, p){ return key => plan(canal, key, p); }
   function funnel(canal, ym){
-    const c = CFG[canal], r = real(canal, ym), p = planFn(canal, ym), fr = isR(ym) ? 1 : frac(ym), hasPlan = hasPlanP(ym);
+    const c = CFG[canal], r = real(canal, ym), rpv = CMPP ? real(canal, prevPP(ym)) : null, p = planFn(canal, ym), fr = isR(ym) ? 1 : frac(ym), hasPlan = hasPlanP(ym);
     const rows = c.rows.filter(x => !(hasPlan && x.planless));
     const top = Math.max(1, ...rows.map(x => Math.max(p(x.key) || 0, (r && r[x.key]) || 0)));
     let prevP = null, prevR = null, h = '<div class="pl-fun">';
@@ -6160,13 +6183,14 @@ window.PLAN_GOAL = function(canal, key, ym){
         side += `Real <b>${fm(re)}</b>` + (x.realOnly ? '<br>el plan no tiene este paso' : (hasPlan ? '' : '<br>el plan empieza en enero 2027'));
         if (prevR != null) side += `<br>del paso anterior: <b>${prevR > 0 && re != null ? FMT.pct(re / prevR) : '—'}</b>`;
       }
+      if (CMPP && rpv) side += `<br>${isR(ym) ? 'período anterior' : 'mes anterior'}: <b>${fm(rpv[x.key])}</b> ${dlt(re, rpv[x.key])}`;
       h += `<div class="pl-row"><div class="pl-lbl"><b>${esc(x.label)}</b><span>${esc(x.sub)}</span></div><div class="pl-track">${bar}</div><div class="pl-side">${side}</div></div>`;
       if (!x.realOnly){ prevP = pl; prevR = re; } else { /* no rompe la cadena */ }
     });
     return h + '</div>';
   }
   function tiles(canal, ym){
-    const c = CFG[canal], r = real(canal, ym), p = planFn(canal, ym);
+    const c = CFG[canal], r = real(canal, ym), rpv = CMPP ? real(canal, prevPP(ym)) : null, p = planFn(canal, ym);
     return '<div class="pl-tiles">' + c.tiles.map(t => {
       const f = FMT[t.f];
       const ix = isR(ym) ? 0 : P.months.indexOf(ym), pl = !hasPlanP(ym) ? null : (t.p ? t.p(ix, p) : (t.k ? p(t.k) : null));
@@ -6174,7 +6198,7 @@ window.PLAN_GOAL = function(canal, key, ym){
       let col = 'var(--text-primary)';
       if (!t.cost && pl && re != null && (isR(ym) || ym !== CUR)) col = tone(re / pl);
       if (t.planOnly) return `<div class="pl-tile"><p class="t">${isR(ym) ? t.l.replace('(meta mensual)', '(meta del período)') : t.l}</p><p class="v">${pl == null ? '—' : f(pl)}</p><p class="p">solo plan</p></div>`;
-      return `<div class="pl-tile"><p class="t">${isR(ym) ? t.l.replace('(meta mensual)', '(meta del período)') : t.l}</p><p class="v" style="color:${col}">${f(re)}</p><p class="p">Plan <b>${pl == null ? '—' : f(pl)}</b></p></div>`;
+      return `<div class="pl-tile"><p class="t">${isR(ym) ? t.l.replace('(meta mensual)', '(meta del período)') : t.l}</p><p class="v" style="color:${col}">${f(re)}</p><p class="p">Plan <b>${pl == null ? '—' : f(pl)}</b></p>${rpv ? `<p class="p">Antes <b>${f(t.r ? t.r(rpv) : rpv[t.k])}</b>${dlt(re, t.r ? t.r(rpv) : rpv[t.k], t.cost)}</p>` : ''}</div>`;
     }).join('') + '</div>';
   }
   function chart(canal){
@@ -6254,7 +6278,7 @@ window.PLAN_GOAL = function(canal, key, ym){
     const a = RANGE ? RANGE.from : YM + '-01', b = RANGE ? RANGE.to : YM + '-' + String(dim(YM)).padStart(2, '0');
     const is7 = RANGE && RANGE.to === today && RANGE.from === addD(today, -6);
     const lbl = RANGE ? (fshort(RANGE.from) + ' – ' + fshort(RANGE.to)) : ymLabel(YM);
-    return `<div class="pl-ctl"><div class="pl-nav"><button type="button" class="filter-btn" data-plstep="-1" ${!RANGE && k === 0 ? 'disabled' : ''}>←</button><span class="lbl">${lbl}</span><button type="button" class="filter-btn" data-plstep="1" ${!RANGE && k === ALL.length - 1 ? 'disabled' : ''}>→</button><button type="button" class="filter-btn${RANGE ? '' : ' active'}" data-plstep="0">Este mes</button><button type="button" class="filter-btn${is7 ? ' active' : ''}" data-plmode="7">Últimos 7 días</button></div>`
+    return `<div class="pl-ctl"><div class="pl-nav"><button type="button" class="filter-btn" data-plstep="-1" ${!RANGE && k === 0 ? 'disabled' : ''}>←</button><span class="lbl">${lbl}</span><button type="button" class="filter-btn" data-plstep="1" ${!RANGE && k === ALL.length - 1 ? 'disabled' : ''}>→</button><button type="button" class="filter-btn${RANGE ? '' : ' active'}" data-plstep="0">Este mes</button><button type="button" class="filter-btn${is7 ? ' active' : ''}" data-plmode="7">Últimos 7 días</button><button type="button" class="filter-btn${CMPP ? ' active' : ''}" data-plcmp="1">Comparar con el período anterior</button></div>`
       + `<div class="date-filter-bar"><div class="date-filter-inputs"><label>Desde <input type="date" data-plfrom value="${a}"></label> <label>Hasta <input type="date" data-plto value="${b}"></label></div></div></div>`;
   }
   function render(canal){
@@ -6267,6 +6291,7 @@ window.PLAN_GOAL = function(canal, key, ym){
       body += tiles(canal, p0) + `<p class="pl-sub">${RANGE ? 'Embudo del período' : 'Embudo del mes'}: lo planificado contra lo real</p>` + funnel(canal, p0);
       const nota = [];
       if (!hasPlan) nota.push(`El plan por canal empieza en enero 2027, por eso ${pLabel(p0)} se ve solo con lo real.`);
+      if (CMPP) nota.push(`Se compara con ${pLabel(prevPP(p0))}.`);
       if (RANGE && hasPlan) nota.push('En un rango de fechas el plan se calcula proporcional a los días de cada mes.');
       if (RANGE && (canal === 'linkedin' || canal === 'webinar')) nota.push('Los datos cargados a mano son mensuales: en un rango solo se cuentan los registros que llegan por la web.');
       if (r && r._sin) nota.push('Todavía no hay datos reales de este canal.');
@@ -6286,7 +6311,8 @@ window.PLAN_GOAL = function(canal, key, ym){
   document.addEventListener('click', e => {
     const st = e.target.closest('[data-plstep]');
     const md = e.target.closest('[data-plmode]');
-    if (md){ RANGE = {from: addD(today, -6), to: today}; renderAll(); return; }
+    if (md){ RANGE = {from: addD(today, -6), to: today}; CMPP = true; renderAll(); return; }
+    if (e.target.closest('[data-plcmp]')){ CMPP = !CMPP; renderAll(); return; }
     if (st){ RANGE = null; const s = +st.dataset.plstep; YM = s === 0 ? (ALL.indexOf(CUR) >= 0 ? CUR : P.months[0]) : ALL[Math.max(0, Math.min(ALL.length - 1, ALL.indexOf(YM) + s))]; renderAll(); return; }
     const ymEl = e.target.closest('[data-ym]');
     if (ymEl && ymEl.closest('[id^="pl-"]')){ RANGE = null; YM = ymEl.dataset.ym; renderAll(); }
@@ -6317,6 +6343,262 @@ window.PLAN_GOAL = function(canal, key, ym){
 })();
 </script>
 <!-- #endregion plan-script -->
+<!-- #region cm-script -->
+<style>
+  .pl-d{font-size:11px; font-weight:700; margin-left:6px; white-space:nowrap;}
+  .pl-d.up{color:var(--good);} .pl-d.down{color:var(--critical);} .pl-d.flat{color:var(--text-muted);}
+  .cm-chs{display:flex; gap:8px; flex-wrap:wrap; margin:0 0 14px;}
+  .cm-prop{background:rgba(255,107,19,.10); border:1px solid rgba(255,107,19,.45); border-radius:12px; padding:10px 14px; font-size:12px; line-height:1.5; margin:0 0 14px;}
+  .cm-prop b{color:var(--orange-2);}
+  .cm-sup{margin:8px 0 0; padding-left:18px; font-size:12px; color:var(--text-muted); line-height:1.6;}
+  #cm-root .pl-tbl td.l, #cm-root .pl-tbl th.l{text-align:left;}
+  .cm-cur td{background:rgba(255,107,19,.07);}
+</style>
+<script>
+(function(){
+  const P = window.PLAN_2027;
+  const root = document.getElementById('cm-root');
+  if (!P || !root) return;
+  const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  const nf = new Intl.NumberFormat('es-PE');
+  const fm = v => v == null ? '—' : (Math.abs(v) < 10 && v % 1 ? (Math.round(v * 10) / 10).toLocaleString('es-PE') : nf.format(Math.round(v)));
+  const pctf = v => v == null ? '—' : (v * 100).toLocaleString('es-PE', {maximumFractionDigits: v < .1 ? 2 : 1}) + '%';
+  const div = (a, b) => (a == null || b == null || !b) ? null : a / b;
+  const num = v => (v == null || v === '' || v === 'None' || isNaN(+v)) ? null : +v;
+  const sum = a => { const t = a.filter(v => v != null); return t.length ? t.reduce((s, v) => s + v, 0) : null; };
+  const today = new Date(Date.now() - 5 * 3600 * 1000).toISOString().slice(0, 10), CUR = today.slice(0, 7);
+  const MESL = ['Enero','Febrero','Marzo','Abril','Mayo','Junio','Julio','Agosto','Setiembre','Octubre','Noviembre','Diciembre'];
+  const MES = ['Ene','Feb','Mar','Abr','May','Jun','Jul','Ago','Sep','Oct','Nov','Dic'];
+  const ymLabel = ym => MESL[+ym.slice(5) - 1] + ' ' + ym.slice(0, 4);
+  const addD = (d, n) => { const t = new Date(d + 'T12:00:00Z'); t.setUTCDate(t.getUTCDate() + n); return t.toISOString().slice(0, 10); };
+  const dim = ym => new Date(+ym.slice(0, 4), +ym.slice(5), 0).getDate();
+  const fdate = d => d.slice(8, 10) + '/' + d.slice(5, 7) + '/' + d.slice(0, 4);
+  const fshort = d => d.slice(8, 10) + '/' + d.slice(5, 7);
+  const isR = p => p != null && typeof p === 'object';
+  const pLabel = p => isR(p) ? (p.from === p.to ? fdate(p.from) : fdate(p.from) + ' al ' + fdate(p.to)) : ymLabel(p);
+  const inP = (d, p) => { d = String(d || '').slice(0, 10); return isR(p) ? (d >= p.from && d <= p.to) : d.slice(0, 7) === p; };
+  const prevP = p => { if (isR(p)){ const n = Math.round((new Date(p.to) - new Date(p.from)) / 864e5) + 1; return {from: addD(p.from, -n), to: addD(p.from, -1)}; } const y = +p.slice(0, 4), m = +p.slice(5, 7); return m === 1 ? (y - 1) + '-12' : y + '-' + String(m - 1).padStart(2, '0'); };
+  const ALLM = ['2026-12'].concat(P.months);
+  let CH = 'instagram', RANGE = {from: addD(today, -6), to: today}, YM = ALLM.indexOf(CUR) >= 0 ? CUR : P.months[0], CMP = true;
+  const per = () => RANGE || YM;
+
+  let MET = null, MAN = {linkedin: {}}, ORG = null, LEADS = [];
+  const CHN = {linkedin:'LinkedIn', facebook:'Facebook', instagram:'Instagram', todos:'Todos los canales'};
+  const KEYS = ['publicaciones','alcance','interacciones','clics','mensajes','registros','seguidores_nuevos'];
+
+  // ---- Contenido del calendario ----
+  const CANAL = {'LinkedIn':'LinkedIn', 'Estático orgánico':'Facebook e Instagram (orgánico)', 'Video ads':'Meta Ads (video)', 'Web':'Web wexsell.co', 'Webinar':'Webinar'};
+  const CANALES = ['LinkedIn', 'Facebook e Instagram (orgánico)', 'Meta Ads (video)', 'Web wexsell.co', 'Webinar'];
+  const TIPOS = ['Carrusel', 'Video / Reel', 'Imagen estática', 'Texto', 'Encuesta', 'Web (artículo o página)', 'Webinar'];
+  function tipoDe(tipo, formato){
+    const f = formato || '';
+    if (tipo === 'Webinar') return 'Webinar';
+    if (/^Carrusel/i.test(f)) return 'Carrusel';
+    if (tipo === 'Video ads') return 'Video / Reel';
+    if (/^Encuesta/i.test(f)) return 'Encuesta';
+    if (tipo === 'Web') return 'Web (artículo o página)';
+    if (tipo === 'LinkedIn' && f === 'Texto') return 'Texto';
+    return 'Imagen estática';
+  }
+  function contenido(){
+    const cal = (window.XSELL_CAL ? window.XSELL_CAL() : []).filter(x => x && x.fecha).map(x => ({fecha: x.fecha, canal: CANAL[x.tipo] || x.tipo, tipo: tipoDe(x.tipo, x.formato), pub: x.estatus === 'Publicado'}));
+    Object.keys(P.webinar.sector || {}).forEach(m => cal.push({fecha: m + '-01', canal: 'Webinar', tipo: 'Webinar', pub: false}));
+    return cal;
+  }
+
+  // ---- Seguidores ----
+  function fol(plat, d, before){
+    const h = (ORG && ORG.follower_history) || []; if (!h.length) return null;
+    const k = plat === 'facebook' ? 'fb_followers' : 'ig_followers';
+    let r = null; h.forEach(x => { if (before ? x.date < d : x.date <= d) r = x; });
+    return r ? num(r[k]) : null;
+  }
+
+  // ---- Datos reales ----
+  function leadsDe(c, p){
+    const f = c === 'linkedin' ? (r => /linkedin/i.test(r.origen || '')) : c === 'todos' ? (r => /linkedin|instagram|facebook/i.test(r.origen || '') && (r.origen || '') !== 'Meta (Facebook e Instagram)') : (r => new RegExp(c, 'i').test(r.origen || '') && (r.origen || '') !== 'Meta (Facebook e Instagram)');
+    return LEADS.filter(r => inP(r.fecha, p) && f(r)).length;
+  }
+  const cache = {};
+  function real(c, p){
+    if (isR(p) ? p.from > today : p > CUR) return null;
+    const key = c + (isR(p) ? p.from + '_' + p.to : p); if (key in cache) return cache[key];
+    let o;
+    if (c === 'todos'){
+      const parts = ['linkedin', 'facebook', 'instagram'].map(x => real(x, p));
+      o = {}; KEYS.forEach(k => { o[k] = k === 'publicaciones' ? sum(parts.slice(0, 1).map(x => x && x[k]).concat([Math.max(...parts.slice(1).map(x => (x && x[k]) || 0), 0) || null])) : sum(parts.map(x => x && x[k])); });
+      o.seguidores = sum(parts.slice(1).map(x => x && x.seguidores));
+      o.registros = leadsDe('todos', p) || null;
+    } else if (c === 'linkedin'){
+      const m = isR(p) ? null : (MAN.linkedin || {})[p] || {};
+      const pubCal = contenido().filter(x => x.canal === 'LinkedIn' && x.pub && inP(x.fecha, p)).length;
+      const g = k => m ? num(m[k]) : null;
+      o = {publicaciones: g('publicaciones') != null ? g('publicaciones') : (pubCal || null), alcance: g('impresiones'), interacciones: g('interacciones'), clics: g('clics'), mensajes: g('mensajes'), registros: leadsDe('linkedin', p) || null, seguidores_nuevos: g('seguidores_nuevos'), seguidores: g('seguidores')};
+    } else {
+      const posts = ((ORG && ORG.posts) || []).filter(x => x.platform === c && inP(x.date, p));
+      const to = isR(p) ? p.to : p + '-' + String(dim(p)).padStart(2, '0'), from = isR(p) ? p.from : p + '-01';
+      const f1 = fol(c, to > today ? today : to), f0 = fol(c, from, true);
+      o = {publicaciones: posts.length || null, alcance: sum(posts.map(x => num(x.reach))), interacciones: sum(posts.map(x => num(x.interactions))), clics: null, mensajes: null, registros: leadsDe(c, p) || null,
+           seguidores_nuevos: (f1 != null && f0 != null) ? f1 - f0 : null, seguidores: f1};
+    }
+    return cache[key] = o;
+  }
+
+  // ---- Metas (propuesta) ----
+  function metaMes(c, k, i){
+    if (!MET) return null;
+    if (c === 'todos'){ const v = ['linkedin', 'facebook', 'instagram'].map(x => metaMes(x, k, i)); return k === 'publicaciones' ? sum([v[0], v[2]]) : sum(v); }
+    const a = (MET[c] || {})[k]; return a ? a[i] : null;
+  }
+  function metaP(c, k, p){
+    if (!MET) return null;
+    if (!isR(p)){ const i = P.months.indexOf(p); return i < 0 ? null : metaMes(c, k, i); }
+    let s = 0, any = false;
+    P.months.forEach((m, i) => {
+      const a = m + '-01', b = m + '-' + String(dim(m)).padStart(2, '0'), st = p.from > a ? p.from : a, en = p.to < b ? p.to : b;
+      if (st <= en){ const v = metaMes(c, k, i); if (v != null){ s += v * (((new Date(en) - new Date(st)) / 864e5 + 1) / dim(m)); any = true; } }
+    });
+    return any ? s : null;
+  }
+  function metaSeg(c, p){
+    const m = isR(p) ? p.to : p + '-' + String(dim(p)).padStart(2, '0'), i = P.months.indexOf(m.slice(0, 7)); if (i < 0) return null;
+    return metaMes(c === 'todos' ? 'facebook' : c, 'seguidores', i) == null ? null : (c === 'todos' ? sum([metaMes('facebook', 'seguidores', i), metaMes('instagram', 'seguidores', i)]) : metaMes(c, 'seguidores', i));
+  }
+
+  // ---- Piezas ----
+  function delta(re, pr, cost){
+    if (re == null || pr == null) return '';
+    if (pr === 0) return re > 0 ? '<span class="pl-d up">nuevo</span>' : '';
+    const d = (re - pr) / pr, flat = Math.abs(d) < .005, good = cost ? d < 0 : d > 0;
+    return `<span class="pl-d ${flat ? 'flat' : good ? 'up' : 'down'}">${flat ? '=' : d > 0 ? '▲' : '▼'} ${Math.abs(Math.round(d * 100))}%</span>`;
+  }
+  const ROWS = [['publicaciones','Publicaciones','las que salieron en el período'], ['alcance','Alcance','personas que vieron el contenido (LinkedIn: impresiones)'], ['interacciones','Interacciones','reacciones, comentarios y compartidos'], ['clics','Clics al enlace','llegaron a la web desde la publicación'], ['mensajes','Mensajes y consultas','escribieron por mensaje directo o WhatsApp'], ['registros','Registros','formularios en la web desde este canal (HubSpot)']];
+  function funnel(c, p){
+    const r = real(c, p), rp = CMP ? real(c, prevP(p)) : null, tp = ROWS.map(x => metaP(c, x[0], p));
+    const top = Math.max(1, ...ROWS.map((x, i) => Math.max(tp[i] || 0, (r && r[x[0]]) || 0)));
+    let prevR = null, prevM = null, h = '<div class="pl-fun">';
+    ROWS.forEach((x, i) => {
+      const k = x[0], re = r ? r[k] : null, mt = tp[i], base = mt != null ? mt : re, ratio = (mt && re != null) ? re / mt : null;
+      const wd = base == null ? 6 : Math.max(Math.sqrt(Math.max(base, 0) / top) * 100, 7);
+      const col = ratio == null ? 'var(--text-muted)' : ratio >= 1 ? 'var(--good)' : ratio >= .7 ? 'var(--warning)' : 'var(--critical)';
+      const fw = ratio == null ? 0 : Math.min(100, ratio * 100);
+      const bar = mt != null ? `<div class="pl-bar" style="width:${wd}%"><div class="pl-fill${fw >= 100 ? ' full' : ''}" style="width:${fw}%;background:${col};opacity:.85"></div><span class="pl-val">${fm(re)} / ${fm(mt)}</span></div>` : `<div class="pl-bar" style="width:${wd}%;background:rgba(255,107,19,.30);border-color:rgba(255,107,19,.6)"><span class="pl-val">${fm(re)}</span></div>`;
+      let side = mt != null ? `Meta <b>${fm(mt)}</b> · real <b>${fm(re)}</b>` + (ratio != null ? ` <span class="ga-pill ${ratio >= 1 ? 'ga-good' : ratio >= .7 ? 'ga-warn' : 'ga-bad'}">${Math.round(ratio * 100)}%</span>` : '') : `Real <b>${fm(re)}</b>`;
+      if (i > 0 && prevR != null && re != null) side += `<br>del paso anterior: <b>${prevR > 0 ? pctf(re / prevR) : '—'}</b>` + (prevM && mt != null ? ` · meta ${pctf(mt / prevM)}` : '');
+      if (CMP) side += `<br>período anterior: <b>${fm(rp ? rp[k] : null)}</b> ${delta(re, rp ? rp[k] : null)}`;
+      if (re == null && (k === 'clics' || k === 'mensajes')) side += '<br><span style="color:var(--text-muted)">sin fuente conectada todavía</span>';
+      h += `<div class="pl-row"><div class="pl-lbl"><b>${x[1]}</b><span>${x[2]}</span></div><div class="pl-track">${bar}</div><div class="pl-side">${side}</div></div>`;
+      if (k !== 'publicaciones'){ prevR = re; prevM = mt; }
+    });
+    return h + '</div>';
+  }
+  function tiles(c, p){
+    const r = real(c, p) || {}, rp = CMP ? (real(c, prevP(p)) || {}) : null;
+    const tasa = o => o ? div(o.interacciones, o.alcance) : null, rpp = o => o ? div(o.alcance, o.publicaciones) : null;
+    const mAl = metaP(c, 'alcance', p), mIn = metaP(c, 'interacciones', p), mPu = metaP(c, 'publicaciones', p);
+    const T = [
+      ['Seguidores' + (c === 'todos' ? ' (FB + IG)' : ''), fm(r.seguidores), 'Meta <b>' + fm(metaSeg(c, p)) + '</b>', rp ? delta(r.seguidores, rp.seguidores) : ''],
+      ['Seguidores nuevos', fm(r.seguidores_nuevos), 'Meta <b>' + fm(metaP(c, 'seguidores_nuevos', p)) + '</b>', rp ? delta(r.seguidores_nuevos, rp.seguidores_nuevos) : ''],
+      ['Tasa de interacción', pctf(tasa(r)), 'Meta <b>' + pctf(div(mIn, mAl)) + '</b>', rp ? delta(tasa(r), tasa(rp)) : ''],
+      ['Alcance por publicación', fm(rpp(r)), 'Meta <b>' + fm(div(mAl, mPu)) + '</b>', rp ? delta(rpp(r), rpp(rp)) : '']
+    ];
+    return '<div class="pl-tiles">' + T.map(t => `<div class="pl-tile"><p class="t">${t[0]}</p><p class="v">${t[1]}${t[3]}</p><p class="p">${t[2]}</p></div>`).join('') + '</div>';
+  }
+  function conteo(p){
+    const it = contenido(), cmp = CMP ? prevP(p) : null;
+    const inn = (x, q) => inP(x.fecha, q);
+    let h = `<p class="pl-sub">Contenido por tipo · ${pLabel(p)}</p><div class="pl-scroll"><table class="pl-tbl"><thead><tr><th class="l">Tipo</th>${CANALES.map(c => `<th>${c.replace(' (orgánico)', '').replace('Facebook e Instagram', 'FB + IG')}</th>`).join('')}<th>Total</th><th>Publicadas</th>${cmp ? '<th>Período anterior</th>' : ''}</tr></thead><tbody>`;
+    const tot = Array(CANALES.length).fill(0); let tT = 0, tP = 0, tA = 0;
+    TIPOS.forEach(t => {
+      const cnt = CANALES.map(c => it.filter(x => x.tipo === t && x.canal === c && inn(x, p)).length), n = cnt.reduce((a, b) => a + b, 0), pb = it.filter(x => x.tipo === t && x.pub && inn(x, p)).length, an = cmp ? it.filter(x => x.tipo === t && inn(x, cmp)).length : null;
+      cnt.forEach((v, i) => tot[i] += v); tT += n; tP += pb; tA += an || 0;
+      h += `<tr><td class="l">${t}</td>${cnt.map(v => `<td>${v || '—'}</td>`).join('')}<td><b>${n}</b></td><td>${pb || '—'}</td>${cmp ? `<td>${an}${delta(n, an)}</td>` : ''}</tr>`;
+    });
+    h += `<tr><td class="l"><b>Total</b></td>${tot.map(v => `<td><b>${v}</b></td>`).join('')}<td><b>${tT}</b></td><td><b>${tP}</b></td>${cmp ? `<td><b>${tA}</b>${delta(tT, tA)}</td>` : ''}</tr></tbody></table></div>`;
+    // por mes
+    const months = ['2026-10', '2026-11'].concat(ALLM);
+    h += '<p class="pl-sub">Contenido por tipo y mes (planificado)</p><div class="pl-scroll"><table class="pl-tbl"><thead><tr><th class="l">Tipo</th>' + months.map(m => `<th>${MES[+m.slice(5) - 1]} ${m.slice(2, 4)}</th>`).join('') + '<th>Total</th></tr></thead><tbody>';
+    TIPOS.forEach(t => {
+      const cnt = months.map(m => it.filter(x => x.tipo === t && x.fecha.slice(0, 7) === m).length);
+      h += `<tr><td class="l">${t}</td>${cnt.map((v, i) => `<td${!isR(p) && months[i] === p ? ' style="color:var(--orange-2);font-weight:800"' : ''}>${v || '—'}</td>`).join('')}<td><b>${cnt.reduce((a, b) => a + b, 0)}</b></td></tr>`;
+    });
+    h += '</tbody></table></div><p class="pl-note">Cuenta lo que hay en el Calendario de creación. 2027 solo trae los webinars del plan (uno cada dos meses); LinkedIn tiene 12 publicaciones planificadas por mes pero sin detalle por tipo.</p>';
+    return h;
+  }
+  function tablaMetas(c){
+    const keys = [['publicaciones','Publicaciones'], ['alcance','Alcance'], ['interacciones','Interacciones'], ['seguidores_nuevos','Seg. nuevos'], ['registros','Registros']];
+    let h = `<div class="pl-scroll"><table class="pl-tbl"><thead><tr><th class="l">Mes</th>${keys.map(k => `<th>${k[1]}</th>`).join('')}</tr></thead><tbody>`;
+    P.months.forEach((m, i) => {
+      const re = real(c, m);
+      h += `<tr class="${m === CUR ? 'cm-cur' : ''}"><td class="l">${MESL[i]}</td>${keys.map(k => { const mt = metaMes(c, k[0], i), rv = re ? re[k[0]] : null; return `<td>${fm(mt)}${re ? `<span class="r" style="color:var(--text-muted)">real ${fm(rv)}</span>` : ''}</td>`; }).join('')}</tr>`;
+    });
+    return h + '</tbody></table></div>';
+  }
+  function chartMetas(c){
+    const key = 'alcance', W0 = 720, H0 = 200, L0 = 44, B0 = 26, T0 = 12, wI = W0 - L0 - 8, hI = H0 - B0 - T0;
+    const plan = P.months.map((m, i) => metaMes(c, key, i)), reals = P.months.map(m => { const r = real(c, m); return r ? r[key] : null; });
+    const mx = Math.max(1, ...plan.filter(v => v != null), ...reals.filter(v => v != null)) * 1.1, bw = wI / 12, y = v => T0 + hI - v / mx * hI;
+    let s = `<svg viewBox="0 0 ${W0} ${H0}" role="img" aria-label="Meta de alcance mensual contra real">`;
+    for (let g = 0; g <= 4; g++){ const v = mx / 4 * g; s += `<line x1="${L0}" x2="${W0 - 8}" y1="${y(v)}" y2="${y(v)}" stroke="rgba(255,255,255,.08)"/><text x="${L0 - 6}" y="${y(v) + 4}" text-anchor="end" font-size="10" fill="var(--text-muted)">${fm(v)}</text>`; }
+    P.months.forEach((m, i) => {
+      const x = L0 + i * bw + bw * .18, w = bw * .64, v = plan[i] || 0;
+      s += `<rect x="${x}" y="${y(v)}" width="${w}" height="${Math.max(0, T0 + hI - y(v))}" rx="4" fill="var(--purple-2)" opacity=".6"><title>${ymLabel(m)} · meta ${fm(v)}${reals[i] != null ? ' · real ' + fm(reals[i]) : ''}</title></rect>`;
+      if (reals[i] != null) s += `<circle cx="${x + w / 2}" cy="${y(reals[i])}" r="5.5" fill="#fff" stroke="var(--bg)" stroke-width="2"><title>${ymLabel(m)} · real ${fm(reals[i])}</title></circle>`;
+      s += `<text x="${L0 + i * bw + bw / 2}" y="${H0 - 8}" text-anchor="middle" font-size="10" fill="var(--text-muted)">${MES[+m.slice(5) - 1]}</text>`;
+    });
+    return `<p class="pl-sub">Alcance por mes: meta 2027 y real</p><div class="pl-chart">${s}</svg></div><p class="pl-legend"><span><i style="background:var(--purple-2);opacity:.6"></i>Meta</span><span><i style="background:#fff;border-radius:50%"></i>Real</span></p>`;
+  }
+  function controls(){
+    const p = per(), is7 = RANGE && RANGE.to === today && RANGE.from === addD(today, -6);
+    const a = RANGE ? RANGE.from : YM + '-01', b = RANGE ? RANGE.to : YM + '-' + String(dim(YM)).padStart(2, '0'), k = ALLM.indexOf(YM);
+    const lbl = RANGE ? fshort(RANGE.from) + ' – ' + fshort(RANGE.to) : ymLabel(YM);
+    return `<div class="pl-ctl"><div class="pl-nav"><button type="button" class="filter-btn" data-cmstep="-1" ${!RANGE && k === 0 ? 'disabled' : ''}>←</button><span class="lbl">${lbl}</span><button type="button" class="filter-btn" data-cmstep="1" ${!RANGE && k === ALLM.length - 1 ? 'disabled' : ''}>→</button><button type="button" class="filter-btn${RANGE ? '' : ' active'}" data-cmstep="0">Este mes</button><button type="button" class="filter-btn${is7 ? ' active' : ''}" data-cmmode="7">Últimos 7 días</button><button type="button" class="filter-btn${CMP ? ' active' : ''}" data-cmcmp="1">Comparar con el período anterior</button></div><div class="date-filter-bar"><div class="date-filter-inputs"><label>Desde <input type="date" data-cmfrom value="${a}"></label> <label>Hasta <input type="date" data-cmto value="${b}"></label></div></div></div>`;
+  }
+  function render(){
+    const p = per();
+    let h = `<div class="pl-head"><h2>Community Manager</h2>${controls()}</div><div class="chart-card">`;
+    h += '<p class="cm-prop"><b>Metas en propuesta.</b> Las metas del año son un borrador para validar con Javier: salen del plan 2027 y de supuestos que se ven abajo. Se editan en el archivo cm_metas.json. LinkedIn: sus números reales se cargan en cm_manual.json porque aún no hay conexión.</p>';
+    h += '<div class="cm-chs">' + ['instagram', 'facebook', 'linkedin', 'todos'].map(c => `<button type="button" class="filter-btn${CH === c ? ' active' : ''}" data-cmch="${c}">${CHN[c]}</button>`).join('') + '</div>';
+    h += tiles(CH, p) + `<p class="pl-sub">Embudo de Community Manager · ${CHN[CH]} · ${pLabel(p)}</p>` + funnel(CH, p);
+    const notes = [];
+    if (CMP) notes.push(`Se compara con ${pLabel(prevP(p))}.`);
+    if (MET && metaP(CH, 'alcance', p) == null) notes.push('Las metas empiezan en enero 2027, por eso este período se ve solo con lo real.');
+    if (RANGE) notes.push('En un rango de fechas la meta se calcula proporcional a los días de cada mes.');
+    if (CH === 'linkedin' || CH === 'todos') notes.push('LinkedIn solo trae datos de un mes completo cuando se cargan a mano en cm_manual.json.');
+    if (!MET) notes.push('No se pudieron leer las metas.');
+    if (notes.length) h += `<p class="pl-note">${notes.join(' ')}</p>`;
+    h += conteo(p);
+    h += `<p class="pl-sub">Metas 2027 · ${CHN[CH]}</p>` + tablaMetas(CH) + chartMetas(CH);
+    const sup = MET && MET.supuestos ? (CH === 'todos' ? [] : (MET.supuestos[CH] || [])) : [];
+    if (sup.length) h += `<p class="pl-sub">Supuestos de las metas de ${CHN[CH]}</p><ul class="cm-sup">${sup.map(s => `<li>${esc(s)}</li>`).join('')}</ul>`;
+    root.innerHTML = h + '</div>';
+  }
+
+  document.addEventListener('click', e => {
+    const t = e.target.closest('#cm-root [data-cmch],#cm-root [data-cmstep],#cm-root [data-cmmode],#cm-root [data-cmcmp]'); if (!t) return;
+    if (t.dataset.cmch){ CH = t.dataset.cmch; }
+    else if (t.dataset.cmmode){ RANGE = {from: addD(today, -6), to: today}; CMP = true; }
+    else if (t.dataset.cmcmp){ CMP = !CMP; }
+    else { const s = +t.dataset.cmstep; RANGE = null; YM = s === 0 ? (ALLM.indexOf(CUR) >= 0 ? CUR : P.months[0]) : ALLM[Math.max(0, Math.min(ALLM.length - 1, ALLM.indexOf(YM) + s))]; }
+    render();
+  });
+  document.addEventListener('change', e => {
+    const t = e.target; if (!t.matches || !t.matches('#cm-root [data-cmfrom],#cm-root [data-cmto]')) return;
+    let f = root.querySelector('[data-cmfrom]').value, u = root.querySelector('[data-cmto]').value;
+    if (!f && !u) return; if (!f) f = u; if (!u) u = f;
+    if (f > u){ if (t.matches('[data-cmfrom]')) u = f; else f = u; }
+    RANGE = {from: f, to: u}; render();
+  });
+  document.addEventListener('xsell-cal', render);
+  render();
+  const getJ = u => fetch(u + '?_=' + Date.now()).then(r => r.ok ? r.json() : null).catch(() => null);
+  Promise.all([getJ('./cm_metas.json'), getJ('./cm_manual.json'), getJ('./organic_data.json'), getJ('./web_leads.json')]).then(([m, man, o, wl]) => {
+    MET = m; if (man && man.linkedin) MAN = man; ORG = o; LEADS = (wl && wl.registros) || [];
+    Object.keys(cache).forEach(k => delete cache[k]); render();
+  });
+})();
+</script>
+<!-- #endregion cm-script -->
 
 <!-- #region web-look -->
 <style>
