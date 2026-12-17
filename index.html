@@ -6613,12 +6613,12 @@ window.PLAN_GOAL = function(canal, key, ym){
     ];
     let h = '<p class="pl-sub">Cómo vamos</p><div class="pl-tiles">' + T.map(t => `<div class="pl-tile"><p class="t">${t[0]}</p><p class="v">${t[1]}</p><p class="p">${t[2]}</p></div>`).join('') + '</div>';
     const cols = [['seguidores', 'Seguidores al cierre'], ['seguidores_nuevos', 'Seguidores nuevos'], ['publicaciones', 'Publicaciones'], ['alcance', 'Alcance'], ['interacciones', 'Interacciones']];
-    const months = ['2026-07', '2026-08', '2026-09', '2026-10', '2026-11'].concat(ALLM);
+    const months = ALLM.slice();
     h += `<p class="pl-sub">Mes a mes · ${CHN[c]} · real contra meta</p><div class="pl-scroll"><table class="pl-tbl"><thead><tr><th class="l">Mes</th>${cols.map(k => `<th>${k[1]}</th>`).join('')}</tr></thead><tbody>`;
     months.forEach(m => {
       h += `<tr class="${m === CUR ? 'cm-cur' : ''}"><td class="l">${ymLabel(m)}${m === CUR ? ' <span style="color:var(--text-muted)">(en curso)</span>' : ''}</td>${cols.map(k => celdaMV(c, k[0], m)).join('')}</tr>`;
     });
-    return h + '</tbody></table></div><p class="pl-note">Cada celda: real, de cuánto era la meta y el % de cumplimiento (verde desde 100%, amarillo desde 70%). Antes de enero 2027 no hay meta, solo real. Meses futuros muestran la meta. Un guion es que ese mes no hay dato.</p>';
+    return h + '</tbody></table></div><p class="pl-note">Cada celda: real, de cuánto era la meta y el % de cumplimiento (verde desde 100%, amarillo desde 70%). Antes de enero 2027 no hay meta, solo real. Meses futuros muestran la meta.</p>';
   }
   function controls(){
     const p = per(), is7 = RANGE && RANGE.to === today && RANGE.from === addD(today, -6);
