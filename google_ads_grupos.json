@@ -36,12 +36,42 @@
   ],
   "Retail y ecommerce": [
    {
+    "t": "aumentar ventas tienda online",
+    "m": "PHRASE",
+    "s": "ENABLED"
+   },
+   {
+    "t": "atención al cliente ecommerce",
+    "m": "PHRASE",
+    "s": "ENABLED"
+   },
+   {
+    "t": "carrito abandonado",
+    "m": "PHRASE",
+    "s": "ENABLED"
+   },
+   {
     "t": "aumentar ventas ecommerce",
     "m": "PHRASE",
     "s": "ENABLED"
    },
    {
+    "t": "atención al cliente por whatsapp",
+    "m": "PHRASE",
+    "s": "ENABLED"
+   },
+   {
+    "t": "recuperar carritos abandonados",
+    "m": "PHRASE",
+    "s": "ENABLED"
+   },
+   {
     "t": "fuerza de ventas retail",
+    "m": "PHRASE",
+    "s": "ENABLED"
+   },
+   {
+    "t": "recuperación de carritos abandonados",
     "m": "PHRASE",
     "s": "ENABLED"
    },
@@ -69,39 +99,14 @@
     "t": "seguimiento carritos abandonados",
     "m": "PHRASE",
     "s": "ENABLED"
-   },
-   {
-    "t": "atención al cliente por whatsapp",
-    "m": "PHRASE",
-    "s": "ENABLED"
-   },
-   {
-    "t": "recuperación de carritos abandonados",
-    "m": "PHRASE",
-    "s": "ENABLED"
-   },
-   {
-    "t": "recuperar carritos abandonados",
-    "m": "PHRASE",
-    "s": "ENABLED"
-   },
-   {
-    "t": "atención al cliente ecommerce",
-    "m": "PHRASE",
-    "s": "ENABLED"
-   },
-   {
-    "t": "aumentar ventas tienda online",
-    "m": "PHRASE",
-    "s": "ENABLED"
-   },
-   {
-    "t": "carrito abandonado",
-    "m": "PHRASE",
-    "s": "ENABLED"
    }
   ],
   "General": [
+   {
+    "t": "outsourcing call center",
+    "m": "PHRASE",
+    "s": "ENABLED"
+   },
    {
     "t": "fuerza de ventas",
     "m": "PHRASE",
@@ -110,7 +115,17 @@
    {
     "t": "empresas de call center",
     "m": "PHRASE",
-    "s": "PAUSED"
+    "s": "ENABLED"
+   },
+   {
+    "t": "fuerza de ventas externa",
+    "m": "PHRASE",
+    "s": "ENABLED"
+   },
+   {
+    "t": "empresa de contact center",
+    "m": "PHRASE",
+    "s": "ENABLED"
    },
    {
     "t": "equipo de ventas",
@@ -118,7 +133,17 @@
     "s": "ENABLED"
    },
    {
+    "t": "consultoría comercial",
+    "m": "PHRASE",
+    "s": "ENABLED"
+   },
+   {
     "t": "outsourcing comercial",
+    "m": "PHRASE",
+    "s": "ENABLED"
+   },
+   {
+    "t": "outsourcing ventas",
     "m": "PHRASE",
     "s": "ENABLED"
    },
@@ -133,7 +158,22 @@
     "s": "ENABLED"
    },
    {
+    "t": "contact center para empresas",
+    "m": "PHRASE",
+    "s": "ENABLED"
+   },
+   {
     "t": "equipo comercial",
+    "m": "PHRASE",
+    "s": "ENABLED"
+   },
+   {
+    "t": "tercerizar call center",
+    "m": "PHRASE",
+    "s": "ENABLED"
+   },
+   {
+    "t": "empresas de outsourcing comercial",
     "m": "PHRASE",
     "s": "ENABLED"
    },
@@ -145,7 +185,7 @@
    {
     "t": "call center ventas",
     "m": "PHRASE",
-    "s": "PAUSED"
+    "s": "ENABLED"
    },
    {
     "t": "bpo peru",
@@ -163,6 +203,16 @@
     "s": "ENABLED"
    },
    {
+    "t": "consultoría de ventas",
+    "m": "PHRASE",
+    "s": "ENABLED"
+   },
+   {
+    "t": "venta consultiva b2b",
+    "m": "PHRASE",
+    "s": "ENABLED"
+   },
+   {
     "t": "contratar equipo comercial",
     "m": "PHRASE",
     "s": "ENABLED"
@@ -174,6 +224,16 @@
    },
    {
     "t": "tercerizar fuerza de ventas",
+    "m": "PHRASE",
+    "s": "ENABLED"
+   },
+   {
+    "t": "tercerizar ventas",
+    "m": "PHRASE",
+    "s": "ENABLED"
+   },
+   {
+    "t": "calificación de leads",
     "m": "PHRASE",
     "s": "ENABLED"
    },
@@ -213,6 +273,11 @@
     "s": "ENABLED"
    },
    {
+    "t": "perfilamiento de leads",
+    "m": "PHRASE",
+    "s": "ENABLED"
+   },
+   {
     "t": "seguimiento de leads b2b",
     "m": "PHRASE",
     "s": "ENABLED"
@@ -234,16 +299,6 @@
    },
    {
     "t": "necesito vendedores para mi empresa",
-    "m": "PHRASE",
-    "s": "ENABLED"
-   },
-   {
-    "t": "perfilamiento de leads",
-    "m": "PHRASE",
-    "s": "ENABLED"
-   },
-   {
-    "t": "calificación de leads",
     "m": "PHRASE",
     "s": "ENABLED"
    }

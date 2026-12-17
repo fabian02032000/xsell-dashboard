@@ -5114,7 +5114,7 @@ window.PLAN_GOAL = function(canal, key, ym){
     ['tiendas', 'Tiendas grandes', 'Búsquedas de B2B con el nombre de una tienda o cadena.', 'Sugerencia: revisar; suelen ser proveedores que buscan vender a esa tienda, no empresas que nos contratan.'],
     ['compra', 'Compra y venta de empresas', 'Quieren comprar o vender una empresa, no contratar ventas.', 'Sugerencia: excluir.'],
     ['como', 'Cómo vender (estudiantes y curiosos)', 'Buscan consejos o estrategias, no un proveedor.', 'Sugerencia: excluir, o crear contenido para ellas.'],
-    ['call', 'Call center', 'Nos llegan por nuestras palabras de call center.', 'Sugerencia: decidir si vendemos call center; hoy está excluida.']
+    ['call', 'Call center', 'Búsquedas de call center o contact center.', 'Sugerencia: revisar si son empresas que contratan o gente que busca trabajo.']
   ];
   function theme(t){
     const n = norm(t);
@@ -5235,7 +5235,7 @@ window.PLAN_GOAL = function(canal, key, ym){
     }
 
     // ---- Por grupo de anuncios ----
-    const kwVer = a => NEG.palabras.some(x => norm(a.t).includes(norm(x.palabra))) ? pill('ga-mute', 'Excluida') : a.paused ? pill('ga-mute', 'En pausa') : a.conv > 0 ? pill('ga-good', 'Trae registros') : a.cost >= 15 ? pill('ga-bad', 'Gasta sin registros') : a.clk > 0 ? pill('ga-warn', 'Clics sin registros') : a.imp > 0 ? pill('ga-mute', 'Se muestra, sin clics') : pill('ga-mute', 'Nadie la busca');
+    const kwVer = a => NEG.palabras.some(x => norm(a.t).includes(norm(x.palabra))) ? pill('ga-mute', 'Excluida') : a.paused ? pill('ga-mute', 'En pausa') : a.conv > 0 ? pill('ga-good', 'Trae registros') : a.cost >= 15 ? pill('ga-bad', 'Gasta sin registros') : a.clk > 0 ? pill('ga-warn', 'Clics sin registros') : a.imp > 0 ? pill('ga-mute', 'Se muestra, sin clics') : pill('ga-mute', 'Sin impresiones aún');
     const gs = group(D.grupos_dia, [2], 3, from, to), gMap = new Map(gs.map(a => [a.key[0], a]));
     Object.keys(GCFG).forEach(n => { if (!gMap.has(n)) gMap.set(n, {key:[n], imp:0, clk:0, cost:0, conv:0}); });
     const kAll = group(D.palabras_dia, [1, 2, 3], 4, from, to);

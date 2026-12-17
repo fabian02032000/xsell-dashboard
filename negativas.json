@@ -52,11 +52,6 @@
    "motivo": "Nombre de la competencia: no es cliente"
   },
   {
-   "palabra": "contact center",
-   "fecha": "2026-12-02",
-   "motivo": "Imagen de call center: Xsell no es call center"
-  },
-  {
    "palabra": "software",
    "fecha": "2026-11-24",
    "motivo": "Configuración inicial de la campaña"
@@ -620,6 +615,121 @@
    "palabra": "tienda nube",
    "fecha": "2026-12-17",
    "motivo": "Buscan aprender o configurar su tienda, no contratar"
+  },
+  {
+   "palabra": "genesys",
+   "fecha": "2026-12-17",
+   "motivo": "Nombres de la competencia (BPO)"
+  },
+  {
+   "palabra": "talent hunters",
+   "fecha": "2026-12-17",
+   "motivo": "Nombres de la competencia (BPO)"
+  },
+  {
+   "palabra": "red volution",
+   "fecha": "2026-12-17",
+   "motivo": "Nombres de la competencia (BPO)"
+  },
+  {
+   "palabra": "qubos",
+   "fecha": "2026-12-17",
+   "motivo": "Nombres de la competencia (BPO)"
+  },
+  {
+   "palabra": "oechsle",
+   "fecha": "2026-12-17",
+   "motivo": "Tiendas grandes: suelen ser proveedores que buscan venderles"
+  },
+  {
+   "palabra": "cencosud",
+   "fecha": "2026-12-17",
+   "motivo": "Tiendas grandes: suelen ser proveedores que buscan venderles"
+  },
+  {
+   "palabra": "cencoline",
+   "fecha": "2026-12-17",
+   "motivo": "Tiendas grandes: suelen ser proveedores que buscan venderles"
+  },
+  {
+   "palabra": "cobranza",
+   "fecha": "2026-12-17",
+   "motivo": "Cobranzas: servicio que no ofrecemos"
+  },
+  {
+   "palabra": "cobranzas",
+   "fecha": "2026-12-17",
+   "motivo": "Cobranzas: servicio que no ofrecemos"
+  },
+  {
+   "palabra": "part time",
+   "fecha": "2026-12-17",
+   "motivo": "Buscan trabajo, no contratar"
+  },
+  {
+   "palabra": "sin experiencia",
+   "fecha": "2026-12-17",
+   "motivo": "Buscan trabajo, no contratar"
+  },
+  {
+   "palabra": "teleoperadora",
+   "fecha": "2026-12-17",
+   "motivo": "Buscan trabajo, no contratar"
+  },
+  {
+   "palabra": "teleoperador",
+   "fecha": "2026-12-17",
+   "motivo": "Buscan trabajo, no contratar"
+  },
+  {
+   "palabra": "agente de call center",
+   "fecha": "2026-12-17",
+   "motivo": "Buscan trabajo, no contratar"
+  },
+  {
+   "palabra": "asesor de call center",
+   "fecha": "2026-12-17",
+   "motivo": "Buscan trabajo, no contratar"
+  },
+  {
+   "palabra": "venta de empresas",
+   "fecha": "2026-12-17",
+   "motivo": "Compra y venta de empresas"
+  },
+  {
+   "palabra": "empresas en venta",
+   "fecha": "2026-12-17",
+   "motivo": "Compra y venta de empresas"
+  },
+  {
+   "palabra": "empresa en venta",
+   "fecha": "2026-12-17",
+   "motivo": "Compra y venta de empresas"
+  },
+  {
+   "palabra": "vendo empresa",
+   "fecha": "2026-12-17",
+   "motivo": "Compra y venta de empresas"
+  },
+  {
+   "palabra": "se vende empresa",
+   "fecha": "2026-12-17",
+   "motivo": "Compra y venta de empresas"
+  },
+  {
+   "palabra": "como vender",
+   "fecha": "2026-12-17",
+   "motivo": "Buscan aprender o configurar su tienda, no contratar"
+  },
+  {
+   "palabra": "estrategias para ventas",
+   "fecha": "2026-12-17",
+   "motivo": "Buscan aprender o configurar su tienda, no contratar"
+  },
+  {
+   "palabra": "como motivar",
+   "fecha": "2026-12-17",
+   "motivo": "Buscan aprender o configurar su tienda, no contratar"
   }
  ],
  "quitadas": [
@@ -647,6 +757,11 @@
    "palabra": "call center ventas",
    "fecha": "2026-12-07",
    "motivo": "Se volvió a permitir call center (7 dic)"
+  },
+  {
+   "palabra": "contact center",
+   "fecha": "2026-12-17",
+   "motivo": "Se volvió a permitir contact center (17 dic)"
   }
  ]
 }
