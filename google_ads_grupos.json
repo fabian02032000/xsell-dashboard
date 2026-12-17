@@ -69,6 +69,36 @@
     "t": "seguimiento carritos abandonados",
     "m": "PHRASE",
     "s": "ENABLED"
+   },
+   {
+    "t": "atención al cliente por whatsapp",
+    "m": "PHRASE",
+    "s": "ENABLED"
+   },
+   {
+    "t": "recuperación de carritos abandonados",
+    "m": "PHRASE",
+    "s": "ENABLED"
+   },
+   {
+    "t": "recuperar carritos abandonados",
+    "m": "PHRASE",
+    "s": "ENABLED"
+   },
+   {
+    "t": "atención al cliente ecommerce",
+    "m": "PHRASE",
+    "s": "ENABLED"
+   },
+   {
+    "t": "aumentar ventas tienda online",
+    "m": "PHRASE",
+    "s": "ENABLED"
+   },
+   {
+    "t": "carrito abandonado",
+    "m": "PHRASE",
+    "s": "ENABLED"
    }
   ],
   "General": [
@@ -255,7 +285,7 @@
   "General": {
    "titulos": [
     "Fuerza de Ventas Tercerizada",
-    "Atendemos y Perfilamos Leads",
+    "Perfilamos Tus Leads",
     "Validamos Presupuesto y Plazo",
     "Agendamos Citas con Decisores",
     "Tu Equipo Recibe Solo Citas",
@@ -284,7 +314,7 @@
   "Automotriz": {
    "titulos": [
     "Fuerza de Ventas Tercerizada",
-    "Atendemos y Perfilamos Leads",
+    "Perfilamos Tus Leads",
     "Validamos Presupuesto y Plazo",
     "Agendamos Citas con Decisores",
     "Tu Equipo Recibe Solo Citas",
@@ -294,7 +324,7 @@
     "Diagnóstico Comercial Gratis",
     "Modelo con Pago por Resultado",
     "Ventas para Concesionarias",
-    "Perfilamos Leads de Autos",
+    "Atendemos Interesados en Autos",
     "Agendamos Visitas al Showroom",
     "Equipo de Ventas Automotriz",
     "Para Concesionarias y Talleres"
@@ -342,7 +372,7 @@
   "Inmobiliaria": {
    "titulos": [
     "Fuerza de Ventas Tercerizada",
-    "Atendemos y Perfilamos Leads",
+    "Perfilamos Tus Leads",
     "Validamos Presupuesto y Plazo",
     "Agendamos Citas con Decisores",
     "Tu Equipo Recibe Solo Citas",
@@ -352,10 +382,10 @@
     "Diagnóstico Comercial Gratis",
     "Modelo con Pago por Resultado",
     "Ventas para Inmobiliarias",
-    "Perfilamos Leads Inmobiliarios",
+    "Atendemos a Tus Interesados",
     "Agendamos Visitas a Proyectos",
     "Equipo de Ventas Inmobiliario",
-    "Leads Inmobiliarios Atendidos"
+    "Seguimiento a Tus Interesados"
    ],
    "descripciones": [
     "Perfilamos a cada interesado en tu proyecto y agendamos visitas con tu equipo.",
