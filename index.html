@@ -847,30 +847,9 @@
   </section>
 
   <section>
-    <div class="section-head"><h2>Por grupo de anuncios (sector)</h2><span class="hint" id="gaGrpHint">Siguen las fechas de arriba · haz clic en un grupo para ver sus palabras clave</span></div>
-    <div class="chart-card"><div class="table-wrap"><table>
-      <thead><tr><th>Grupo</th><th>Impr.</th><th>Clics</th><th>CTR</th><th>Gasto</th><th>CPC</th><th>Registros</th><th>Costo por registro</th><th>Veredicto</th></tr></thead>
-      <tbody id="gaGroups"></tbody></table></div>
-      <p class="hint" style="margin-top:10px;">Cada grupo tiene su propio anuncio y su propia lista de palabras clave. Si un grupo no tiene impresiones, nadie está buscando sus palabras: hay que cambiarlas.</p>
-    </div>
-  </section>
-
-  <section>
-    <div class="section-head"><h2>Cómo se ven los anuncios</h2><span class="hint">Google arma cada anuncio combinando 3 títulos y 2 descripciones de la lista del grupo</span></div>
-    <div class="chart-card">
-      <div class="date-filter-presets" id="gaPrevGrp" style="margin-bottom:14px;"></div>
-      <div class="ga-ad" id="gaAd"></div>
-      <div style="display:flex; align-items:center; gap:12px; margin-top:12px; flex-wrap:wrap;">
-        <button type="button" class="filter-btn active" id="gaAdNext">Ver otro</button>
-        <span class="hint" id="gaAdInfo"></span>
-      </div>
-    </div>
-  </section>
-
-  <section>
     <div class="section-head"><h2>1 · Las palabras clave que usamos</h2><span class="hint" id="gaKwHint">Lo que le pedimos a Google que muestre nuestro anuncio</span></div>
     <div class="chart-card"><div class="table-wrap"><table>
-      <thead><tr><th>Palabra clave</th><th>Grupo</th><th>Cómo coincide</th><th>Impr.</th><th>Clics</th><th>Gasto</th><th>Registros</th><th>Costo por registro</th><th>Veredicto</th></tr></thead>
+      <thead><tr><th>Palabra clave</th><th>Cómo coincide</th><th>Impr.</th><th>Clics</th><th>Gasto</th><th>Registros</th><th>Costo por registro</th><th>Veredicto</th></tr></thead>
       <tbody id="gaKeywords"></tbody></table></div>
       <p class="hint" style="margin-top:10px;"><b>Exacta</b>: solo esa búsqueda · <b>Frase</b>: esa frase con otras palabras alrededor · <b>Amplia</b>: Google decide qué se parece.</p>
     </div>
@@ -5035,20 +5014,6 @@ window.PLAN_GOAL = function(canal, key, ym){
   .ga-alert{background:rgba(250,178,25,.08); border:1px solid rgba(250,178,25,.35); border-radius:12px; padding:14px 16px; margin-top:14px; font-size:13px; line-height:1.5;}
   .ga-alert b{color:var(--warning);}
   .ga-themes{display:grid; grid-template-columns:repeat(auto-fit, minmax(260px,1fr)); gap:14px;}
-  .ga-grow{cursor:pointer;} .ga-grow:hover td{background:rgba(255,255,255,.03);}
-  .ga-grow .ga-caret{display:inline-block; width:14px; color:var(--text-muted); transition:transform .15s;}
-  .ga-grow.open .ga-caret{transform:rotate(90deg);}
-  .ga-gdet td{background:rgba(255,255,255,.02); padding:0 !important;}
-  .ga-gdet table{width:100%; margin:0;} .ga-gdet th, .ga-gdet td td{font-size:12px;}
-  .ga-ad{background:#fff; color:#202124; border-radius:12px; padding:18px 20px; font-family:Arial, sans-serif; max-width:720px; transition:opacity .2s;}
-  .ga-ad.fade{opacity:.15;}
-  .ga-ad .top{display:flex; align-items:center; gap:10px; margin-bottom:6px;}
-  .ga-ad .ico{width:28px; height:28px; border-radius:50%; background:#e8f0fe; color:#1a0dab; display:flex; align-items:center; justify-content:center; font-size:12px; font-weight:700;}
-  .ga-ad .sp{font-size:13px; line-height:1.3;} .ga-ad .sp b{font-weight:700;} .ga-ad .url{font-size:12px; color:#4d5156;}
-  .ga-ad h3{font-size:20px; color:#1a0dab; font-weight:400; margin:4px 0 4px; line-height:1.3;}
-  .ga-ad p{font-size:14px; color:#4d5156; line-height:1.55; margin:0 0 4px;}
-  .ga-ad .sl{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px 24px; margin-top:10px; border-top:1px solid #ebebeb; padding-top:10px;}
-  .ga-ad .sl b{display:block; font-weight:400; color:#1a0dab; font-size:15px;} .ga-ad .sl span{font-size:13px; color:#4d5156;}
   .ga-theme{background:var(--surface-2); border:1px solid var(--border); border-radius:12px; padding:14px;}
   .ga-theme h4{margin:0 0 2px; font-size:14px;}
   .ga-theme .sub{font-size:12px; color:var(--text-muted); margin:0 0 10px;}
@@ -5070,7 +5035,7 @@ window.PLAN_GOAL = function(canal, key, ym){
   const iso = d => d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
   const pill = (cls, t) => `<span class="ga-pill ${cls}">${t}</span>`;
   const MATCH = {EXACT:'Exacta', PHRASE:'Frase', BROAD:'Amplia'};
-  let WEB = null, D = null, LEADS = [], NEG = {palabras:[], quitadas:[]}, GOALS = {registros:400, leads_calidad:120, reuniones:12, ventas:2}, sFilter = 'all', GCFG = {}, GADS = {}, openG = new Set();
+  let WEB = null, D = null, LEADS = [], NEG = {palabras:[], quitadas:[]}, GOALS = {registros:400, leads_calidad:120, reuniones:12, ventas:2}, sFilter = 'all';
 
   function setRange(p){
     const today = new Date(); let from;
@@ -5114,7 +5079,7 @@ window.PLAN_GOAL = function(canal, key, ym){
     ['tiendas', 'Tiendas grandes', 'Búsquedas de B2B con el nombre de una tienda o cadena.', 'Sugerencia: revisar; suelen ser proveedores que buscan vender a esa tienda, no empresas que nos contratan.'],
     ['compra', 'Compra y venta de empresas', 'Quieren comprar o vender una empresa, no contratar ventas.', 'Sugerencia: excluir.'],
     ['como', 'Cómo vender (estudiantes y curiosos)', 'Buscan consejos o estrategias, no un proveedor.', 'Sugerencia: excluir, o crear contenido para ellas.'],
-    ['call', 'Call center', 'Búsquedas de call center o contact center.', 'Sugerencia: revisar si son empresas que contratan o gente que busca trabajo.']
+    ['call', 'Call center', 'Nos llegan por nuestras palabras de call center.', 'Sugerencia: decidir si vendemos call center; hoy está excluida.']
   ];
   function theme(t){
     const n = norm(t);
@@ -5234,34 +5199,20 @@ window.PLAN_GOAL = function(canal, key, ym){
       $('gaChart').innerHTML = s + '</svg>';
     }
 
-    // ---- Por grupo de anuncios ----
-    const kwVer = a => NEG.palabras.some(x => norm(a.t).includes(norm(x.palabra))) ? pill('ga-mute', 'Excluida') : a.paused ? pill('ga-mute', 'En pausa') : a.conv > 0 ? pill('ga-good', 'Trae registros') : a.cost >= 15 ? pill('ga-bad', 'Gasta sin registros') : a.clk > 0 ? pill('ga-warn', 'Clics sin registros') : a.imp > 0 ? pill('ga-mute', 'Se muestra, sin clics') : pill('ga-mute', 'Sin impresiones aún');
-    const gs = group(D.grupos_dia, [2], 3, from, to), gMap = new Map(gs.map(a => [a.key[0], a]));
-    Object.keys(GCFG).forEach(n => { if (!gMap.has(n)) gMap.set(n, {key:[n], imp:0, clk:0, cost:0, conv:0}); });
-    const kAll = group(D.palabras_dia, [1, 2, 3], 4, from, to);
-    const gl = [...gMap.values()].sort((a, b) => b.cost - a.cost || b.imp - a.imp);
-    $('gaGroups').innerHTML = gl.length ? gl.map(a => {
-      const n = a.key[0], v = a.conv > 0 ? pill('ga-good', 'Trae registros') : a.imp === 0 ? pill('ga-bad', 'No sale: nadie busca sus palabras') : a.cost >= 30 ? pill('ga-bad', 'Gasta sin registros') : a.clk > 0 ? pill('ga-warn', 'Clics sin registros') : pill('ga-mute', 'Se muestra, sin clics');
-      const kw = new Map(kAll.filter(k => k.key[0] === n).map(k => [k.key[1] + '\u0001' + k.key[2], {t:k.key[1], m:k.key[2], imp:k.imp, clk:k.clk, cost:k.cost, conv:k.conv}]));
-      (GCFG[n] || []).forEach(c => { const id = c.t + '\u0001' + c.m, o = kw.get(id); if (o) o.paused = c.s === 'PAUSED'; else kw.set(id, {t:c.t, m:c.m, imp:0, clk:0, cost:0, conv:0, paused:c.s === 'PAUSED'}); });
-      const kl = [...kw.values()].sort((x, y) => y.cost - x.cost || y.imp - x.imp || x.t.localeCompare(y.t));
-      const open = openG.has(n);
-      const det = open ? `<tr class="ga-gdet"><td colspan="9"><table class="compact"><thead><tr><th>Palabra clave</th><th>Cómo coincide</th><th>Impr.</th><th>Clics</th><th>Gasto</th><th>Registros</th><th>Veredicto</th></tr></thead><tbody>${kl.length ? kl.map(k => `<tr><td class="table-name">${esc(k.t)}</td><td>${MATCH[k.m] || esc(k.m)}</td><td>${n0(k.imp)}</td><td>${n0(k.clk)}</td><td>${money(k.cost)}</td><td>${n0(k.conv)}</td><td>${kwVer(k)}</td></tr>`).join('') : '<tr><td colspan="7" class="table-sub">Sin palabras clave registradas.</td></tr>'}</tbody></table></td></tr>` : '';
-      return `<tr class="ga-grow${open ? ' open' : ''}" data-g="${esc(n)}"><td class="table-name"><span class="ga-caret">›</span>${esc(n)} <span class="table-sub">· ${kl.length} palabras</span></td><td>${n0(a.imp)}</td><td>${n0(a.clk)}</td><td>${pct(a.clk, a.imp)}</td><td>${money(a.cost)}</td><td>${a.clk ? money(a.cost / a.clk) : '—'}</td><td>${n0(a.conv)}</td><td>${cpl(a.cost, a.conv)}</td><td>${v}</td></tr>` + det;
-    }).join('') : empty('gaGroups', 9, 'Sin datos en este rango.');
-
     // ---- 1. Palabras clave ----
-    const ks = group(D.palabras_dia, [2, 3, 1], 4, from, to).sort((a, b) => b.cost - a.cost || b.imp - a.imp);
+    const ks = group(D.palabras_dia, [2, 3], 4, from, to).sort((a, b) => b.cost - a.cost || b.imp - a.imp);
     $('gaKwHint').textContent = ks.length + ' palabras clave activas en el período · ordenadas por gasto';
     ks.length ? $('gaKeywords').innerHTML = ks.map(a => {
       const v = NEG.palabras.some(x => norm(a.key[0]).includes(norm(x.palabra))) ? pill('ga-mute', 'Excluida') : a.conv > 0 ? pill('ga-good', 'Trae registros') : a.cost >= 15 ? pill('ga-bad', 'Gasta sin registros') : a.clk > 0 ? pill('ga-warn', 'Clics sin registros') : pill('ga-mute', 'Aún sin clics');
-      return `<tr><td class="table-name">${esc(a.key[0])}</td><td>${esc(a.key[2])}</td><td>${MATCH[a.key[1]] || esc(a.key[1])}</td><td>${n0(a.imp)}</td><td>${n0(a.clk)}</td><td>${money(a.cost)}</td><td>${n0(a.conv)}</td><td>${cpl(a.cost, a.conv)}</td><td>${v}</td></tr>`;
-    }).join('') : empty('gaKeywords', 9, 'Sin datos en este rango.');
+      return `<tr><td class="table-name">${esc(a.key[0])}</td><td>${MATCH[a.key[1]] || esc(a.key[1])}</td><td>${n0(a.imp)}</td><td>${n0(a.clk)}</td><td>${money(a.cost)}</td><td>${n0(a.conv)}</td><td>${cpl(a.cost, a.conv)}</td><td>${v}</td></tr>`;
+    }).join('') : empty('gaKeywords', 8, 'Sin datos en este rango.');
 
     // ---- 2. Búsquedas ----
     const ss = group(D.busquedas_dia, [1], 3, from, to).map(a => Object.assign(a, {st: status(a.key[0])})).sort((a, b) => b.imp - a.imp);
     const cnt = {all: ss.length, lista: 0, exc: 0, no: 0}; ss.forEach(a => cnt[a.st]++);
-    document.querySelectorAll('[data-gas]').forEach(b => {
+    $('gaMPrev').addEventListener('click', () => { if (mIdx > 0){ mIdx--; drawMes(); } });
+  $('gaMNext').addEventListener('click', () => { mIdx++; drawMes(); });
+  document.querySelectorAll('[data-gas]').forEach(b => {
       b.classList.toggle('active', b.dataset.gas === sFilter);
       const base = b.dataset.gas === 'all' ? 'Todas' : b.dataset.gas === 'lista' ? 'Ya tenemos la palabra' : b.dataset.gas === 'exc' ? 'Excluidas' : 'No las estamos considerando';
       b.textContent = base + ' (' + cnt[b.dataset.gas] + ')';
@@ -5290,39 +5241,12 @@ window.PLAN_GOAL = function(canal, key, ym){
     }).join('') + `</div>` : '<p class="ga-empty">No hay búsquedas sin tratar en este rango.</p>';
   }
 
-  $('gaMPrev').addEventListener('click', () => { if (mIdx > 0){ mIdx--; drawMes(); } });
-  $('gaMNext').addEventListener('click', () => { mIdx++; drawMes(); });
-  // ---- Vista previa de anuncios ----
-  let adG = null;
-  const pick = (arr, n) => { const a = arr.slice(); for (let i = a.length - 1; i > 0; i--){ const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a.slice(0, n); };
-  function drawAd(){
-    const A = (GADS.anuncios || {}), names = Object.keys(A);
-    if (!names.length){ $('gaAd').innerHTML = '<p>Sin anuncios cargados.</p>'; return; }
-    if (!adG || !A[adG]) adG = names[0];
-    $('gaPrevGrp').innerHTML = names.map(n => `<button type="button" class="filter-btn${n === adG ? ' active' : ''}" data-adg="${esc(n)}">${esc(n)}</button>`).join('');
-    const a = A[adG], X = GADS.extensiones || {}, t = pick(a.titulos, 3), d = pick(a.descripciones, 2), fr = pick(X.frases || [], 4);
-    const el = $('gaAd'); el.classList.add('fade');
-    setTimeout(() => {
-      el.innerHTML = `<div class="top"><div class="ico">X</div><div><div class="sp"><b>Patrocinado</b> · wexsell.co</div><div class="url">https://www.wexsell.co › ${esc(a.ruta[0])} › ${esc(a.ruta[1])}</div></div></div>
-        <h3>${t.map(esc).join(' | ')}</h3><p>${d.map(esc).join(' ')}</p>
-        ${fr.length ? `<p>${fr.map(esc).join(' · ')}</p>` : ''}
-        ${(X.servicios || []).length ? `<p>Servicios: ${X.servicios.map(esc).join(', ')}</p>` : ''}
-        ${(X.enlaces || []).length ? `<div class="sl">${X.enlaces.map(e => `<div><b>${esc(e[0])}</b><span>${esc(e[1])}</span></div>`).join('')}</div>` : ''}`;
-      el.classList.remove('fade');
-    }, 180);
-    $('gaAdInfo').textContent = `${a.titulos.length} títulos y ${a.descripciones.length} descripciones en este grupo · Google elige la combinación según la búsqueda`;
-  }
-  $('gaAdNext').addEventListener('click', drawAd);
-  $('gaPrevGrp').addEventListener('click', e => { const b = e.target.closest('[data-adg]'); if (!b) return; adG = b.dataset.adg; drawAd(); });
-  $('gaGroups').addEventListener('click', e => { const tr = e.target.closest('.ga-grow'); if (!tr) return; const g = tr.dataset.g; openG.has(g) ? openG.delete(g) : openG.add(g); render(); });
   document.querySelectorAll('[data-gapreset]').forEach(b => b.addEventListener('click', () => setRange(b.dataset.gapreset)));
   ['gaFrom', 'gaTo'].forEach(id => $(id).addEventListener('change', () => { document.querySelectorAll('[data-gapreset]').forEach(b => b.classList.remove('active')); render(); }));
   document.querySelectorAll('[data-gas]').forEach(b => b.addEventListener('click', () => { sFilter = b.dataset.gas; render(); }));
 
   const getJ = u => fetch(u + '?_=' + Date.now()).then(r => r.ok ? r.json() : null).catch(() => null);
-  Promise.all([getJ('./google_ads_data.json'), getJ('./negativas.json'), getJ('./web_goals.json'), getJ('./web_leads.json'), getJ('./web_data.json'), getJ('./google_ads_grupos.json')]).then(([j, neg, goals, wl, wd, gc]) => {
-    GCFG = (gc && gc.grupos) || {};
-    GADS = gc || {}; drawAd();
+  Promise.all([getJ('./google_ads_data.json'), getJ('./negativas.json'), getJ('./web_goals.json'), getJ('./web_leads.json'), getJ('./web_data.json')]).then(([j, neg, goals, wl, wd]) => {
     LEADS = (wl && wl.registros) || []; WEB = wd;
     if (neg) NEG = {palabras:neg.palabras || [], quitadas:neg.quitadas || []};
     if (goals && goals.registros) GOALS = goals;
@@ -6477,7 +6401,7 @@ window.PLAN_GOAL = function(canal, key, ym){
   const inP = (d, p) => { d = String(d || '').slice(0, 10); return isR(p) ? (d >= p.from && d <= p.to) : d.slice(0, 7) === p; };
   const prevP = p => { if (isR(p)){ const n = Math.round((new Date(p.to) - new Date(p.from)) / 864e5) + 1; return {from: addD(p.from, -n), to: addD(p.from, -1)}; } const y = +p.slice(0, 4), m = +p.slice(5, 7); return m === 1 ? (y - 1) + '-12' : y + '-' + String(m - 1).padStart(2, '0'); };
   const ALLM = ['2026-12'].concat(P.months);
-  let CH = 'instagram', RANGE = {from: addD(today, -6), to: today}, YM = ALLM.indexOf(CUR) >= 0 ? CUR : P.months[0], CMP = true;
+  let CH = 'instagram', RANGE = null, YM = ALLM.indexOf(CUR) >= 0 ? CUR : P.months[0], CMP = false;
   const per = () => RANGE || YM;
 
   let MET = null, MAN = {linkedin: {}}, ORG = null, LEADS = [];
@@ -6660,6 +6584,42 @@ window.PLAN_GOAL = function(canal, key, ym){
     });
     return `<p class="pl-sub">Alcance por mes: meta 2027 y real</p><div class="pl-chart">${s}</svg></div><p class="pl-legend"><span><i style="background:var(--purple-2);opacity:.6"></i>Meta</span><span><i style="background:#fff;border-radius:50%"></i>Real</span></p>`;
   }
+  // ---- Cómo vamos (meta contra real, mes a mes) ----
+  const shiftYM = (ym, n) => { const t = new Date(+ym.slice(0, 4), +ym.slice(5, 7) - 1 + n, 1); return t.getFullYear() + '-' + String(t.getMonth() + 1).padStart(2, '0'); };
+  function metaMesK(c, k, i){
+    if (k === 'seguidores' && c === 'todos') return sum([metaMes('facebook', 'seguidores', i), metaMes('instagram', 'seguidores', i)]);
+    return metaMes(c, k, i);
+  }
+  const pill = r => r == null ? '' : `<span class="ga-pill ${r >= 1 ? 'ga-good' : r >= .7 ? 'ga-warn' : 'ga-bad'}">${Math.round(r * 100)}%</span>`;
+  function celdaMV(c, k, m){
+    const i = P.months.indexOf(m), mt = i < 0 ? null : metaMesK(c, k, i), re = real(c, m), rv = re ? re[k] : null;
+    if (rv == null && mt == null) return '<td>—</td>';
+    if (rv == null) return `<td><span style="color:var(--text-muted)">meta ${fm(mt)}</span></td>`;
+    if (mt == null) return `<td><b>${fm(rv)}</b></td>`;
+    return `<td><b>${fm(rv)}</b> <span style="color:var(--text-muted)">de ${fm(mt)}</span> ${pill(div(rv, mt))}</td>`;
+  }
+  function comoVamos(c){
+    const closed = shiftYM(CUR, -1), from3 = shiftYM(CUR, -4);
+    const sNow = (real(c, CUR) || {}).seguidores, goal = metaMesK(c, 'seguidores', 11), base = MET && MET.base ? (c === 'instagram' ? MET.base.ig_seguidores : c === 'facebook' ? MET.base.fb_seguidores : c === 'todos' ? sum([MET.base.ig_seguidores, MET.base.fb_seguidores]) : null) : null;
+    const a = (real(c, closed) || {}).seguidores, b = (real(c, from3) || {}).seguidores;
+    const ritmo = (a != null && b != null) ? (a - b) / 3 : null, ritmoMeta = metaMesK(c, 'seguidores_nuevos', 0);
+    const rNow = real(c, CUR) || {}, iCur = P.months.indexOf(CUR);
+    const mSegN = iCur < 0 ? null : metaMesK(c, 'seguidores_nuevos', iCur), mPub = iCur < 0 ? null : metaMesK(c, 'publicaciones', iCur);
+    const T = [
+      ['Seguidores hoy' + (c === 'todos' ? ' (FB + IG)' : ''), fm(sNow), goal != null ? `Meta dic 2027 <b>${fm(goal)}</b> · ${pctf(div(sNow, goal))} de la meta` : 'Sin meta de seguidores'],
+      ['Ritmo de seguidores por mes', ritmo == null ? '—' : (ritmo >= 0 ? '+' : '') + fm(ritmo), ritmoMeta != null ? `Meta <b>+${fm(ritmoMeta)}</b> por mes ${pill(ritmo == null ? null : div(ritmo, ritmoMeta))}` : 'Promedio de los últimos 3 meses cerrados'],
+      ['Seguidores nuevos · ' + ymLabel(CUR), fm(rNow.seguidores_nuevos), mSegN != null ? `Meta <b>${fm(mSegN)}</b> ${pill(div(rNow.seguidores_nuevos, mSegN))}` : 'Las metas empiezan en enero 2027'],
+      ['Publicaciones · ' + ymLabel(CUR), fm(rNow.publicaciones), mPub != null ? `Meta <b>${fm(mPub)}</b> ${pill(div(rNow.publicaciones, mPub))}` : 'Las metas empiezan en enero 2027']
+    ];
+    let h = '<p class="pl-sub">Cómo vamos</p><div class="pl-tiles">' + T.map(t => `<div class="pl-tile"><p class="t">${t[0]}</p><p class="v">${t[1]}</p><p class="p">${t[2]}</p></div>`).join('') + '</div>';
+    const cols = [['seguidores', 'Seguidores al cierre'], ['seguidores_nuevos', 'Seguidores nuevos'], ['publicaciones', 'Publicaciones'], ['alcance', 'Alcance'], ['interacciones', 'Interacciones']];
+    const months = ['2026-07', '2026-08', '2026-09', '2026-10', '2026-11'].concat(ALLM);
+    h += `<p class="pl-sub">Mes a mes · ${CHN[c]} · real contra meta</p><div class="pl-scroll"><table class="pl-tbl"><thead><tr><th class="l">Mes</th>${cols.map(k => `<th>${k[1]}</th>`).join('')}</tr></thead><tbody>`;
+    months.forEach(m => {
+      h += `<tr class="${m === CUR ? 'cm-cur' : ''}"><td class="l">${ymLabel(m)}${m === CUR ? ' <span style="color:var(--text-muted)">(en curso)</span>' : ''}</td>${cols.map(k => celdaMV(c, k[0], m)).join('')}</tr>`;
+    });
+    return h + '</tbody></table></div><p class="pl-note">Cada celda: real, de cuánto era la meta y el % de cumplimiento (verde desde 100%, amarillo desde 70%). Antes de enero 2027 no hay meta, solo real. Meses futuros muestran la meta. Un guion es que ese mes no hay dato.</p>';
+  }
   function controls(){
     const p = per(), is7 = RANGE && RANGE.to === today && RANGE.from === addD(today, -6);
     const a = RANGE ? RANGE.from : YM + '-01', b = RANGE ? RANGE.to : YM + '-' + String(dim(YM)).padStart(2, '0'), k = ALLM.indexOf(YM);
@@ -6671,7 +6631,7 @@ window.PLAN_GOAL = function(canal, key, ym){
     let h = `<div class="pl-head"><h2>Community Manager</h2>${controls()}</div><div class="chart-card">`;
     h += '<p class="cm-prop"><b>Metas en propuesta.</b> Las metas del año son un borrador para validar con Javier: salen del plan 2027 y de supuestos que se ven abajo. Se editan en el archivo cm_metas.json. LinkedIn: sus números reales se cargan en cm_manual.json porque aún no hay conexión.</p>';
     h += '<div class="cm-chs">' + ['instagram', 'facebook', 'linkedin', 'todos'].map(c => `<button type="button" class="filter-btn${CH === c ? ' active' : ''}" data-cmch="${c}">${CHN[c]}</button>`).join('') + '</div>';
-    h += tiles(CH, p) + (CMP ? escenariosCM(CH, p) : '') + `<p class="pl-sub">Embudo de Community Manager · ${CHN[CH]} · ${pLabel(p)}</p>` + funnel(CH, p);
+    h += comoVamos(CH) + `<p class="pl-sub">Detalle del período · ${pLabel(p)}</p>` + tiles(CH, p) + (CMP ? escenariosCM(CH, p) : '') + `<p class="pl-sub">Embudo de Community Manager · ${CHN[CH]} · ${pLabel(p)}</p>` + funnel(CH, p);
     const notes = [];
     if (CMP) notes.push(`Se compara con ${pLabel(prevP(p))}.`);
     if (MET && metaP(CH, 'alcance', p) == null) notes.push('Las metas empiezan en enero 2027, por eso este período se ve solo con lo real.');
