@@ -250,5 +250,158 @@
     "s": "ENABLED"
    }
   ]
+ },
+ "anuncios": {
+  "General": {
+   "titulos": [
+    "Fuerza de Ventas Tercerizada",
+    "Atendemos y Perfilamos Leads",
+    "Validamos Presupuesto y Plazo",
+    "Agendamos Citas con Decisores",
+    "Tu Equipo Recibe Solo Citas",
+    "Seguimiento Hasta la Venta",
+    "WhatsApp, Llamada y Correo",
+    "14 Años en Ventas B2B",
+    "Diagnóstico Comercial Gratis",
+    "Modelo con Pago por Resultado",
+    "Somos tu Agencia de Ventas",
+    "Outsourcing de Ventas en Perú",
+    "Vendedores para Tu Empresa",
+    "Equipo de Ventas Externo",
+    "Del Lead a la Cita Agendada"
+   ],
+   "descripciones": [
+    "Atendemos tus leads por WhatsApp, llamada y correo, los perfilamos y agendamos citas.",
+    "Perfilamos cada lead: presupuesto, necesidad, plazo y decisor. Tu equipo solo cierra.",
+    "Hacemos seguimiento a cada lead hasta la cita o la venta. Sin leads abandonados.",
+    "Fuerza de ventas tercerizada con 14 años en Perú. Pide tu diagnóstico comercial gratis."
+   ],
+   "ruta": [
+    "ventas",
+    "empresas"
+   ]
+  },
+  "Automotriz": {
+   "titulos": [
+    "Fuerza de Ventas Tercerizada",
+    "Atendemos y Perfilamos Leads",
+    "Validamos Presupuesto y Plazo",
+    "Agendamos Citas con Decisores",
+    "Tu Equipo Recibe Solo Citas",
+    "Seguimiento Hasta la Venta",
+    "WhatsApp, Llamada y Correo",
+    "14 Años en Ventas B2B",
+    "Diagnóstico Comercial Gratis",
+    "Modelo con Pago por Resultado",
+    "Ventas para Concesionarias",
+    "Perfilamos Leads de Autos",
+    "Agendamos Visitas al Showroom",
+    "Equipo de Ventas Automotriz",
+    "Para Concesionarias y Talleres"
+   ],
+   "descripciones": [
+    "Perfilamos a cada interesado en autos y agendamos su visita al concesionario.",
+    "Perfilamos cada lead: presupuesto, necesidad, plazo y decisor. Tu equipo solo cierra.",
+    "Hacemos seguimiento a cada lead hasta la cita o la venta. Sin leads abandonados.",
+    "Fuerza de ventas tercerizada con 14 años en Perú. Pide tu diagnóstico comercial gratis."
+   ],
+   "ruta": [
+    "ventas",
+    "automotriz"
+   ]
+  },
+  "Retail y ecommerce": {
+   "titulos": [
+    "Fuerza de Ventas Tercerizada",
+    "Atendemos y Perfilamos Leads",
+    "Validamos Presupuesto y Plazo",
+    "Agendamos Citas con Decisores",
+    "Tu Equipo Recibe Solo Citas",
+    "Seguimiento Hasta la Venta",
+    "WhatsApp, Llamada y Correo",
+    "14 Años en Ventas B2B",
+    "Diagnóstico Comercial Gratis",
+    "Modelo con Pago por Resultado",
+    "Ventas para Retail y Ecommerce",
+    "Leads de Ecommerce Atendidos",
+    "Ventas por WhatsApp y Redes",
+    "Seguimos Carritos Abandonados",
+    "Seguimiento a Tus Clientes"
+   ],
+   "descripciones": [
+    "Atendemos y perfilamos a tus leads de ecommerce por WhatsApp, redes, llamada y correo.",
+    "Perfilamos cada lead: presupuesto, necesidad, plazo y decisor. Tu equipo solo cierra.",
+    "Hacemos seguimiento a cada lead hasta la cita o la venta. Sin leads abandonados.",
+    "Fuerza de ventas tercerizada con 14 años en Perú. Pide tu diagnóstico comercial gratis."
+   ],
+   "ruta": [
+    "ventas",
+    "ecommerce"
+   ]
+  },
+  "Inmobiliaria": {
+   "titulos": [
+    "Fuerza de Ventas Tercerizada",
+    "Atendemos y Perfilamos Leads",
+    "Validamos Presupuesto y Plazo",
+    "Agendamos Citas con Decisores",
+    "Tu Equipo Recibe Solo Citas",
+    "Seguimiento Hasta la Venta",
+    "WhatsApp, Llamada y Correo",
+    "14 Años en Ventas B2B",
+    "Diagnóstico Comercial Gratis",
+    "Modelo con Pago por Resultado",
+    "Ventas para Inmobiliarias",
+    "Perfilamos Leads Inmobiliarios",
+    "Agendamos Visitas a Proyectos",
+    "Equipo de Ventas Inmobiliario",
+    "Leads Inmobiliarios Atendidos"
+   ],
+   "descripciones": [
+    "Perfilamos a cada interesado en tu proyecto y agendamos visitas con tu equipo.",
+    "Perfilamos cada lead: presupuesto, necesidad, plazo y decisor. Tu equipo solo cierra.",
+    "Hacemos seguimiento a cada lead hasta la cita o la venta. Sin leads abandonados.",
+    "Fuerza de ventas tercerizada con 14 años en Perú. Pide tu diagnóstico comercial gratis."
+   ],
+   "ruta": [
+    "ventas",
+    "inmobiliaria"
+   ]
+  }
+ },
+ "extensiones": {
+  "enlaces": [
+   [
+    "Fotografía Comercial",
+    "Gratis y en 3 minutos"
+   ],
+   [
+    "Cómo Trabajamos",
+    "Atención omnicanal de leads"
+   ],
+   [
+    "Sectores",
+    "Automotriz, retail e inmobiliaria"
+   ],
+   [
+    "Contáctanos",
+    "Pide tu diagnóstico gratis"
+   ]
+  ],
+  "frases": [
+   "Perfilamiento de leads",
+   "Seguimiento a cada lead",
+   "Equipo comercial a medida",
+   "Atención omnicanal",
+   "14 años en el mercado",
+   "Agendamos visitas"
+  ],
+  "servicios": [
+   "Perfilamiento de leads",
+   "Atención de leads",
+   "Seguimiento comercial",
+   "Agenda de visitas",
+   "Cierre de ventas"
+  ]
  }
 }
