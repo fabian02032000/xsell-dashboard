@@ -1,0 +1,254 @@
+{
+ "actualizado": "2026-12-17",
+ "nota": "Lista de palabras clave por grupo (incluye las que aún no tienen impresiones). Se actualiza a mano cuando cambian las palabras en Google Ads.",
+ "grupos": {
+  "Automotriz": [
+   {
+    "t": "ventas para concesionarias",
+    "m": "PHRASE",
+    "s": "ENABLED"
+   },
+   {
+    "t": "seguimiento de leads automotriz",
+    "m": "PHRASE",
+    "s": "ENABLED"
+   },
+   {
+    "t": "fuerza de ventas automotriz",
+    "m": "PHRASE",
+    "s": "ENABLED"
+   },
+   {
+    "t": "asesores de venta para concesionaria",
+    "m": "PHRASE",
+    "s": "ENABLED"
+   },
+   {
+    "t": "aumentar ventas concesionaria",
+    "m": "PHRASE",
+    "s": "ENABLED"
+   },
+   {
+    "t": "outsourcing ventas automotriz",
+    "m": "EXACT",
+    "s": "ENABLED"
+   }
+  ],
+  "Retail y ecommerce": [
+   {
+    "t": "aumentar ventas ecommerce",
+    "m": "PHRASE",
+    "s": "ENABLED"
+   },
+   {
+    "t": "fuerza de ventas retail",
+    "m": "PHRASE",
+    "s": "ENABLED"
+   },
+   {
+    "t": "ventas por whatsapp para empresas",
+    "m": "PHRASE",
+    "s": "ENABLED"
+   },
+   {
+    "t": "atención de leads ecommerce",
+    "m": "PHRASE",
+    "s": "ENABLED"
+   },
+   {
+    "t": "equipo de ventas para tienda online",
+    "m": "PHRASE",
+    "s": "ENABLED"
+   },
+   {
+    "t": "seguimiento a clientes ecommerce",
+    "m": "PHRASE",
+    "s": "ENABLED"
+   },
+   {
+    "t": "seguimiento carritos abandonados",
+    "m": "PHRASE",
+    "s": "ENABLED"
+   }
+  ],
+  "General": [
+   {
+    "t": "fuerza de ventas",
+    "m": "PHRASE",
+    "s": "ENABLED"
+   },
+   {
+    "t": "empresas de call center",
+    "m": "PHRASE",
+    "s": "PAUSED"
+   },
+   {
+    "t": "equipo de ventas",
+    "m": "PHRASE",
+    "s": "ENABLED"
+   },
+   {
+    "t": "outsourcing comercial",
+    "m": "PHRASE",
+    "s": "ENABLED"
+   },
+   {
+    "t": "outsourcing de ventas",
+    "m": "PHRASE",
+    "s": "ENABLED"
+   },
+   {
+    "t": "empresas bpo",
+    "m": "PHRASE",
+    "s": "ENABLED"
+   },
+   {
+    "t": "equipo comercial",
+    "m": "PHRASE",
+    "s": "ENABLED"
+   },
+   {
+    "t": "empresa de ventas",
+    "m": "PHRASE",
+    "s": "ENABLED"
+   },
+   {
+    "t": "call center ventas",
+    "m": "PHRASE",
+    "s": "PAUSED"
+   },
+   {
+    "t": "bpo peru",
+    "m": "PHRASE",
+    "s": "ENABLED"
+   },
+   {
+    "t": "agencia de ventas",
+    "m": "EXACT",
+    "s": "ENABLED"
+   },
+   {
+    "t": "ventas por whatsapp",
+    "m": "PHRASE",
+    "s": "ENABLED"
+   },
+   {
+    "t": "contratar equipo comercial",
+    "m": "PHRASE",
+    "s": "ENABLED"
+   },
+   {
+    "t": "seguimiento de leads",
+    "m": "PHRASE",
+    "s": "ENABLED"
+   },
+   {
+    "t": "tercerizar fuerza de ventas",
+    "m": "PHRASE",
+    "s": "ENABLED"
+   },
+   {
+    "t": "contratar vendedores a comisión",
+    "m": "PHRASE",
+    "s": "ENABLED"
+   },
+   {
+    "t": "atención de clientes por whatsapp",
+    "m": "PHRASE",
+    "s": "ENABLED"
+   },
+   {
+    "t": "equipo de ventas externo",
+    "m": "PHRASE",
+    "s": "ENABLED"
+   },
+   {
+    "t": "tercerización de ventas",
+    "m": "PHRASE",
+    "s": "ENABLED"
+   },
+   {
+    "t": "outsourcing comercial b2b",
+    "m": "PHRASE",
+    "s": "ENABLED"
+   },
+   {
+    "t": "fuerza de ventas tercerizada",
+    "m": "PHRASE",
+    "s": "ENABLED"
+   },
+   {
+    "t": "empresa de ventas b2b",
+    "m": "PHRASE",
+    "s": "ENABLED"
+   },
+   {
+    "t": "seguimiento de leads b2b",
+    "m": "PHRASE",
+    "s": "ENABLED"
+   },
+   {
+    "t": "tercerización comercial empresas",
+    "m": "PHRASE",
+    "s": "ENABLED"
+   },
+   {
+    "t": "equipo comercial tercerizado",
+    "m": "PHRASE",
+    "s": "ENABLED"
+   },
+   {
+    "t": "vendedores para mi negocio",
+    "m": "PHRASE",
+    "s": "ENABLED"
+   },
+   {
+    "t": "necesito vendedores para mi empresa",
+    "m": "PHRASE",
+    "s": "ENABLED"
+   },
+   {
+    "t": "perfilamiento de leads",
+    "m": "PHRASE",
+    "s": "ENABLED"
+   },
+   {
+    "t": "calificación de leads",
+    "m": "PHRASE",
+    "s": "ENABLED"
+   }
+  ],
+  "Inmobiliaria": [
+   {
+    "t": "aumentar ventas inmobiliaria",
+    "m": "PHRASE",
+    "s": "ENABLED"
+   },
+   {
+    "t": "agendar visitas inmobiliaria",
+    "m": "PHRASE",
+    "s": "ENABLED"
+   },
+   {
+    "t": "seguimiento de leads inmobiliaria",
+    "m": "PHRASE",
+    "s": "ENABLED"
+   },
+   {
+    "t": "fuerza de ventas inmobiliaria",
+    "m": "PHRASE",
+    "s": "ENABLED"
+   },
+   {
+    "t": "asesores inmobiliarios tercerizados",
+    "m": "PHRASE",
+    "s": "ENABLED"
+   },
+   {
+    "t": "equipo de ventas proyectos inmobiliarios",
+    "m": "PHRASE",
+    "s": "ENABLED"
+   }
+  ]
+ }
+}
