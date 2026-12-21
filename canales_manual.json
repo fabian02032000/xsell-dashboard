@@ -1,5 +1,5 @@
 {
- "_nota": "Datos reales que todavía no llegan solos. Reemplaza null por el número del mes (sin comillas). LinkedIn: publicaciones, impresiones (de las publicaciones), invitaciones enviadas, aceptan, registros (formulario en la web) y leads (de calidad). Webinar: inversion (S/), inscritos, ingresan (conectados en vivo) y leads (de calidad). Si dejas null el dashboard muestra un guion.",
+ "_nota": "Datos reales que todavía no llegan solos. Se editan desde el dashboard (Modo edición → Resultados a mano). LinkedIn: publicaciones, impresiones, invitaciones enviadas, aceptan, registros y leads de calidad. Podcast (clave \"webinar\"): inversion (S/), inscritos = registros, ingresan = escucharon completo, leads de calidad. null = sin dato.",
  "linkedin": {
   "2026-12": {
    "publicaciones": null,
@@ -107,37 +107,37 @@
   }
  },
  "webinar": {
-  "2027-01": {
+  "2027-02": {
    "inversion": null,
    "inscritos": null,
    "ingresan": null,
    "leads": null
   },
-  "2027-03": {
+  "2027-04": {
    "inversion": null,
    "inscritos": null,
    "ingresan": null,
    "leads": null
   },
-  "2027-05": {
+  "2027-06": {
    "inversion": null,
    "inscritos": null,
    "ingresan": null,
    "leads": null
   },
-  "2027-07": {
+  "2027-08": {
    "inversion": null,
    "inscritos": null,
    "ingresan": null,
    "leads": null
   },
-  "2027-09": {
+  "2027-10": {
    "inversion": null,
    "inscritos": null,
    "ingresan": null,
    "leads": null
   },
-  "2027-11": {
+  "2027-12": {
    "inversion": null,
    "inscritos": null,
    "ingresan": null,
