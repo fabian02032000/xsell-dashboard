@@ -4430,6 +4430,19 @@ body:not(.xs-edit) #calAdd, body:not(.xs-edit) .cal-edit-btn{display:none;}
     $('xmSave').disabled = false;
   };
   paint();
+  // Si la clave guardada ya no sirve (vencida o borrada), se apaga el modo edición y se avisa.
+  (async () => {
+    const c = cfg(); if (!c) return;
+    try {
+      const r = await fetch(`https://api.github.com/repos/${c.owner}/${c.repo}`, { headers: hd(c) });
+      const j = await r.json().catch(() => ({}));
+      if (r.status === 401 || r.status === 403 || r.status === 404 || (j.permissions && !j.permissions.push)){
+        try { localStorage.removeItem(KEY); } catch (e) {}
+        paint(); $('xeBtn').textContent = '✎ Modo edición (la clave venció)';
+        if (window.XSELL_CAL_RELOAD) window.XSELL_CAL_RELOAD();
+      }
+    } catch (e) {}
+  })();
 })();
 </script>
 <script>
@@ -4496,7 +4509,7 @@ body:not(.xs-edit) #calAdd, body:not(.xs-edit) .cal-edit-btn{display:none;}
     } else {
       const saved = lsGet(); gone = new Set(delGet());
       items = saved ? mergeSeed(saved, seed).merged : seed;
-      if (XE()) queueSave();   // primera vez: sube lo que había en este navegador
+      if (XE() && saved) queueSave();   // primera vez: sube lo que había en este navegador
     }
     readHint();
     if (!view){ const t = limaToday(); view = { y: +t.slice(0, 4), m: +t.slice(5, 7) - 1 }; }
